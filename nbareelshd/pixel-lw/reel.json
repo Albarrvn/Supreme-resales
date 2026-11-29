@@ -1,0 +1,62 @@
+{
+"title": "Luka vs Wemby",
+"no": "P3",
+"lines": [
+{
+"id": "w0",
+"text": "Luka contra Wemby. El número 1 contra el número 2 del MVP. Y un pase en la Copa en juego.",
+"say": "¡Luka contra Uemby! ¡El número uno contra el número dos del MVP! ¡Y un pase en la Copa en juego!",
+"scene": {
+"type": "intro"
+}
+},
+{
+"id": "w1",
+"text": "Round 1: primera mitad. Luka mete 19 puntos y los Lakers se van 20 arriba.",
+"say": "¡Round uno! ¡primera mitad! ¡Luka mete diecinueve puntos y los Lakers se van veinte arriba!",
+"scene": {
+"type": "r1"
+}
+},
+{
+"id": "w2",
+"text": "Round 2: tercer cuarto. Los Spurs responden con un 30 a 14. Wemby despierta.",
+"say": "¡Round dos! ¡tercer cuarto! ¡Los Spurs responden con un treinta a catorce! ¡Uemby despierta!",
+"scene": {
+"type": "r2"
+}
+},
+{
+"id": "w3",
+"text": "Round 3: último cuarto. Wemby pone a los Spurs arriba con una suspensión.",
+"say": "¡Round tres! ¡último cuarto! ¡Uemby pone a los Spurs arriba con una suspensión!",
+"scene": {
+"type": "r3"
+}
+},
+{
+"id": "w4",
+"text": "Ocho segundos. 96 a 95. Los Lakers, a un solo punto.",
+"say": "¡Ocho segundos! ¡Noventa y seis a noventa y cinco! ¡Los Lakers, a un solo punto!",
+"scene": {
+"type": "r4"
+}
+},
+{
+"id": "w5",
+"text": "Final: 99 a 96. Wemby, 25 puntos y 16 rebotes. Luka, 31… y eliminado.",
+"say": "¡Final! ¡noventa y nueve a noventa y seis! ¡Uemby, veinticinco puntos y dieciséis rebotes! ¡Luka, treinta y uno! ¡Y eliminado!",
+"scene": {
+"type": "ko"
+}
+},
+{
+"id": "w6",
+"text": "¿Quién es el mejor ahora mismo? Comenta LUKA o WEMBY.",
+"say": "¿Quién es el mejor ahora mismo? ¡Comenta Luka o Uemby!",
+"scene": {
+"type": "end"
+}
+}
+]
+}
