@@ -1,6 +1,6 @@
 // MJ vs LBJ — fighting-game reel in chunky big-head pixel art. 180×320 indexed framebuffer ×6; the voice drives the rounds.
 import { W, H, FB, C, T, LUT, makeOut, hash, clamp, eo } from './px.js';
-import { text, textW, textES } from './font.js';
+import { text, textW, textES, wrap } from './font.js';
 
 const fb = new FB(), out = makeOut(document.getElementById('c'));
 const FLOOR = 262;
@@ -167,6 +167,26 @@ function fighter(look, x, flip, t, foe) {   // pose and knockback from the round
   if (t < .3) dx = Math.round((1 - eo(t / .3)) * 90);   // slides in from its side
   player(pose, look, pose !== 'guard' || Math.floor(t * 3) % 2 === 0, flip); blitPlayer(x + (flip ? dx : -dx), FLOOR - (pose === 'guard' ? bob : 0), flip, flash);
 }
+// subtitles: big 2× chunks of 2–4 words, one line, swapped with the voice (word timing by length); numbers in yellow; above Instagram's caption zone
+const CHUNKS = {};
+function chunks(l) {
+  if (CHUNKS[l.id]) return CHUNKS[l.id];
+  const words = l.text.split(' '), total = words.reduce((n, w) => n + w.length + 1, 0), out = []; let cur = [], acc = 0;
+  for (const w of words) {
+    if (cur.length && textW([...cur, w].join(' '), 2) > W - 16) { out.push({ words: cur, t0: acc0 }); cur = []; }
+    if (!cur.length) var acc0 = acc / total;
+    cur.push(w); acc += w.length + 1;
+  }
+  out.push({ words: cur, t0: acc0 });
+  return (CHUNKS[l.id] = out);
+}
+function subtitle(t) {
+  const l = L.find(x => t >= x.v - .05 && t < x.v + x.d + .25); if (!l) return;
+  const u = clamp((t - l.v) / (l.d * .95), 0, 1), cs = chunks(l), c = [...cs].reverse().find(x => x.t0 <= u) || cs[0];
+  const line = c.words.join(' '), w = textW(line, 2), x0 = Math.round((W - w) / 2), y0 = 226;
+  fb.rect(x0 - 5, y0 - 4, w + 10, 22, C.ink);
+  let x = x0; for (const wd of c.words) { textES(fb, wd, x, y0, /\d/.test(wd) ? C.yellow : C.white, null, 2); x += textW(wd + ' ', 2); }
+}
 function render(t) {
   fb.clear(C.ink); arena(t); net(t, null);
   const l = L.find(x => t < x.v + x.d + .3) || END, k = l.scene.type;
@@ -186,6 +206,7 @@ function render(t) {
     else { big('COMENTA', 44, 3, C.yellow, l.v + l.d * .5, t); big('LUKA o WEMBY', 70, 2, C.white, l.v + l.d * .5 + .15, t); }
     textES(fb, '@NBAreelsHD · SÍGUENOS', Math.round((W - textW('@NBAreelsHD · SIGUENOS')) / 2), 94, C.silver, C.ink);
   }
+  subtitle(t);
   out.present(fb, LUT.full);
   const shakes = [[0, 3], ...L.filter(r => DMG[r.scene.type]).map(r => [r.hit, r.scene.type === 'ko' ? 5 : 3])];
   for (const [s0, m] of shakes) if (t >= s0 && t < s0 + .33) { const sh = Math.round(m * (1 - (t - s0) / .33)); if (sh) out.post(u => { const c = u.slice(); for (let i = 0; i < u.length; i++) u[i] = c[Math.max(0, i - sh * W - sh)]; }); }
