@@ -18,3 +18,5 @@ working files go in `work/`, and the finished shorts end up in
 - Cierre con CTA de una palabra para comentarios (p. ej. "Comenta TOMMY"), pregunta que invite a elegir bando y "sigue a Bori ViceCity".
 - Evitar riesgo de copyright: preferir material oficial de Rockstar (rockstargames.com/VI) o gameplay propio; nunca audio de trailers; clips de streamers solo con permiso escrito o campaña de clipping.
 - En la voz TTS escribir "Vais Siti" para que pronuncie bien "Vice City" (los subtítulos dicen "Vice City").
+- **Subtítulos siempre** en todos los vídeos (también los de motion graphics/tutorial): quemados en pantalla, sincronizados con la voz palabra por palabra (2–4 palabras a la vez), letra gruesa blanca con borde negro y la palabra activa en rosado/naranja, en la zona media-baja (sin tapar los gráficos ni la zona de botones de Reels/Shorts). Texto escrito correcto ("Vice City", "GTA 6"), aunque la voz use grafías fonéticas.
+- Caption: la invitación a seguir a @borivicecity va en la **primera línea** (antes del "más" de Instagram), con gancho de urgencia, y se repite al final.
