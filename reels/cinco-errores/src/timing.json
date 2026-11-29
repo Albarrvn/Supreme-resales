@@ -1,0 +1,59 @@
+{
+ "fps": 30,
+ "duration": 54.45,
+ "shots": [
+  {
+   "key": "hook",
+   "start": 0.15,
+   "end": 8.14,
+   "words": 19,
+   "text": "Este soldador tiene cinco errores… y uno de ellos lo puede mandar pa’l hospital. ¿Cuántos encuentras? Tienes cinco segundos."
+  },
+  {
+   "key": "e1",
+   "start": 13.44,
+   "end": 18.4,
+   "words": 16,
+   "text": "Error uno: chancletas. Una gota de metal caliente en el pie, y se acabó el día."
+  },
+  {
+   "key": "e2",
+   "start": 18.7,
+   "end": 25.71,
+   "words": 18,
+   "text": "Error dos: el galón de gasolina al lado. Las chispas vuelan más lejos de lo que tú crees."
+  },
+  {
+   "key": "e3",
+   "start": 26.01,
+   "end": 32.95,
+   "words": 19,
+   "text": "Error tres: la careta levantada cuando prende el arco. Esa luz te quema los ojos, aunque sea un segundito."
+  },
+  {
+   "key": "e4",
+   "start": 33.25,
+   "end": 40.11,
+   "words": 19,
+   "text": "Error cuatro: las mangas remangadas. La luz del arco quema la piel igualito que el sol, pero más rápido."
+  },
+  {
+   "key": "e5",
+   "start": 40.41,
+   "end": 47.59,
+   "words": 18,
+   "text": "Error cinco: la tierra conectada lejísimo. La corriente busca camino… y puede pasar por donde tú no quieres."
+  },
+  {
+   "key": "cierre",
+   "start": 47.89,
+   "end": 53.7,
+   "words": 15,
+   "text": "¿Cuántos encontraste? Comenta el número. Y etiqueta al pana que suelda en chancletas. Estamos activos."
+  }
+ ],
+ "countdown": [
+  8.290000000000001,
+  13.290000000000001
+ ]
+}

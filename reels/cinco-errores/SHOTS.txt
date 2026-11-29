@@ -1,0 +1,7 @@
+hook | Este soldador tiene cinco errores… y uno de ellos lo puede mandar pa’l hospital. ¿Cuántos encuentras? Tienes cinco segundos.
+e1 | Error uno: chancletas. Una gota de metal caliente en el pie, y se acabó el día.
+e2 | Error dos: el galón de gasolina al lado. Las chispas vuelan más lejos de lo que tú crees.
+e3 | Error tres: la careta levantada cuando prende el arco. Esa luz te quema los ojos, aunque sea un segundito.
+e4 | Error cuatro: las mangas remangadas. La luz del arco quema la piel igualito que el sol, pero más rápido.
+e5 | Error cinco: la tierra conectada lejísimo. La corriente busca camino… y puede pasar por donde tú no quieres.
+cierre | ¿Cuántos encontraste? Comenta el número. Y etiqueta al pana que suelda en chancletas. Estamos activos.
