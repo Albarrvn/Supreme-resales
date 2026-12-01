@@ -26,7 +26,7 @@ def pour(d): t = tt(d); return lp(rng.standard_normal(len(t)), .08) * (.7 + .3 *
 def crack(): t = tt(.25); return rng.standard_normal(len(t)) * env(.25, .0005, 30) + np.sin(2 * np.pi * 3000 * t) * env(.25, .0005, 60) * .3
 def ding(f=1318): t = tt(.9); return (np.sin(2 * np.pi * f * t) + .5 * np.sin(2 * np.pi * f * 1.5 * t)) * env(.9, dec=5) * .5
 def whooshes(): [add(cut(k) - .22, sweep(), .6) for k in KEYS[1:]]
-def write_mix(drops=()):
+def write_mix(drops=(), mutes=(), extra=None):  # mutes: (a, b) ranges with no music; extra: buffer mixed at full level (e.g. featured sounds)
     bpm = 100; beat = 60 / bpm; mt = lambda m: 440 * 2 ** ((m - 69) / 12); mel = [69, 72, 76, 74, 72, 76, 79, 76]; bass = [45, 45, 41, 43]
     click = lambda: rng.standard_normal(int(.05 * SR)) * env(.05, .001, 90) * .4
     for b in range(int(DUR / beat) + 1):
@@ -36,8 +36,9 @@ def write_mix(drops=()):
         if b % 2 == 0: tp = tt(.6); f = mt(mel[(b // 2) % 8]); add(t0 + beat / 2, (np.sin(2 * np.pi * f * tp) + .3 * np.sin(2 * np.pi * f * 4 * tp)) * env(.6, .002, 6), .22, mus)
     g = np.ones(len(mus)); tm = np.arange(len(g)) / SR
     for a in drops: g = np.minimum(g, 1 - .9 * np.clip(np.minimum((tm - a + .6) / .15, (a + .5 - tm) / .3), 0, 1))  # music drops out before each sting
+    for a, b in mutes: g *= 1 - np.clip(np.minimum((tm - a + .3) / .3, (b + .3 - tm) / .3), 0, 1)
     n = int(1.2 * SR); g[-n:] *= np.linspace(1, 0, n)
     with wave.open('voiceover.wav') as f: v = np.frombuffer(f.readframes(f.getnframes()), np.int16).astype(float) / 32767; ch = f.getnchannels(); assert f.getframerate() == SR
     v = v.reshape(-1, ch).mean(1); v = np.pad(v, (0, max(0, len(sfx) - len(v))))[:len(sfx)]
-    nrm = lambda x: x / max(1e-9, np.abs(x).max()); mix = nrm(v) + nrm(mus * g) * .22 + nrm(sfx) * .35; mix = mix / np.abs(mix).max() * .89
+    nrm = lambda x: x / max(1e-9, np.abs(x).max()); mix = nrm(v) + nrm(mus * g) * .22 + nrm(sfx) * .35 + (0 if extra is None else extra[:len(sfx)]); mix = mix / np.abs(mix).max() * .89
     with wave.open('mix.wav', 'wb') as f: f.setnchannels(1); f.setsampwidth(2); f.setframerate(SR); f.writeframes((mix * 32767).astype(np.int16).tobytes())

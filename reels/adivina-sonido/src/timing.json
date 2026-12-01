@@ -1,0 +1,94 @@
+{
+ "fps": 30,
+ "duration": 70.47,
+ "shots": [
+  {
+   "key": "hook",
+   "start": 0.15,
+   "end": 9.83,
+   "words": 25,
+   "text": "Cierra los ojos… y escucha. Uno de estos tres cordones está bien hecho. Los otros dos, no. ¿Puedes saber cuál es, solo por el sonido?"
+  },
+  {
+   "key": "s1",
+   "start": 10.13,
+   "end": 11.34,
+   "words": 2,
+   "text": "Sonido uno."
+  },
+  {
+   "key": "s2",
+   "start": 15.64,
+   "end": 16.689999999999998,
+   "words": 2,
+   "text": "Sonido dos."
+  },
+  {
+   "key": "s3",
+   "start": 20.990000000000002,
+   "end": 21.98,
+   "words": 2,
+   "text": "Sonido tres."
+  },
+  {
+   "key": "voto",
+   "start": 26.28,
+   "end": 30.71,
+   "words": 11,
+   "text": "¿Ya? Comenta uno, dos o tres… antes de ver las respuestas."
+  },
+  {
+   "key": "r1",
+   "start": 34.010000000000005,
+   "end": 41.57,
+   "words": 20,
+   "text": "El uno: ese chisporroteo fuerte y loco es amperaje muy alto. Salpica por todos lados, y se come el metal."
+  },
+  {
+   "key": "r2",
+   "start": 41.870000000000005,
+   "end": 49.33,
+   "words": 17,
+   "text": "El dos: suena como tocino friéndose en la sartén. Ese es el sonido perfecto. Parejito, sin brincos."
+  },
+  {
+   "key": "r3",
+   "start": 49.63,
+   "end": 57.52,
+   "words": 24,
+   "text": "Y el tres: ese zumbido seco es el arco muy largo. Se te separó el electrodo, y el cordón sale feo y con poros."
+  },
+  {
+   "key": "truco",
+   "start": 57.82,
+   "end": 62.52,
+   "words": 14,
+   "text": "Los soldadores con experiencia sueldan con el oído. Si suena a tocino, vas bien."
+  },
+  {
+   "key": "cierre",
+   "start": 62.82,
+   "end": 69.72,
+   "words": 22,
+   "text": "¿Acertaste? Dime en los comentarios si le diste al dos. Y compártelo con el pana que dice que suelda bien. Estamos activos."
+  }
+ ],
+ "gaps": {
+  "s1": [
+   11.49,
+   15.49
+  ],
+  "s2": [
+   16.84,
+   20.84
+  ],
+  "s3": [
+   22.130000000000003,
+   26.130000000000003
+  ],
+  "voto": [
+   30.86,
+   33.86
+  ]
+ }
+}
