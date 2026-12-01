@@ -1,0 +1,92 @@
+{
+"title": "Giannis parte 2",
+"no": "M4",
+"lines": [
+{
+"id": "m0",
+"text": "¿Funcionó el traspaso de Giannis? Hace 5 meses, los Bucks lo mandaron a Miami. Estos son los números.",
+"say": "¿Funcionó el traspaso de Giannis? Hace 5 meses, los Bucks lo mandaron a Miami. Estos son los números.",
+"scene": {
+"type": "term",
+"cmd": "¡REVÍSALO!",
+"ok": true
+}
+},
+{
+"id": "m1",
+"text": "Miami va 12 victorias y 7 derrotas. Séptimo en el ranking de poder de NBC Sports… y subiendo.",
+"say": "Miami va 12 victorias y 7 derrotas. Séptimo en el ranking de poder de NBC Sports… y subiendo.",
+"scene": {
+"type": "crayon",
+"cmd": "¡SUBE!",
+"ok": true
+}
+},
+{
+"id": "m2",
+"text": "Llegaron a ganar 7 partidos seguidos.",
+"say": "Llegaron a ganar 7 partidos seguidos.",
+"scene": {
+"type": "riso",
+"cmd": "¡GANA!",
+"ok": true
+}
+},
+{
+"id": "m3",
+"text": "Contra los Knicks, Giannis metió 22 puntos y agarró 23 rebotes.",
+"say": "Contra los Knicks, Giannis metió 22 puntos y agarró 23 rebotes.",
+"scene": {
+"type": "pixel",
+"cmd": "¡DOMINA!",
+"ok": true
+}
+},
+{
+"id": "m4",
+"text": "Y el domingo, con molestias en el tendón de Aquiles, salió desde el banquillo… y metió 36. Récord del Heat para un suplente.",
+"say": "Y el domingo, con molestias en el tendón de Aquiles, salió desde el banquillo… y metió 36. Récord del Heat para un suplente.",
+"scene": {
+"type": "blue",
+"cmd": "¡SAL DEL BANCO!",
+"ok": true
+}
+},
+{
+"id": "m5",
+"text": "¿Y Milwaukee? 3 victorias y 18 derrotas. De los peores de la liga.",
+"say": "¿Y Milwaukee? 3 victorias y 18 derrotas. De los peores de la liga.",
+"scene": {
+"type": "swiss",
+"cmd": "¡RESISTE!",
+"ok": false
+}
+},
+{
+"id": "m6",
+"text": "Miami tiene a Giannis. Milwaukee tiene a Herro, a Ware… y 3 primeras rondas.",
+"say": "Miami tiene a Giannis. Milwaukee tiene a Herro, a Ware… y 3 primeras rondas.",
+"scene": {
+"type": "term2",
+"cmd": "¡COMPARA!",
+"ok": true
+}
+},
+{
+"id": "m7",
+"text": "Entonces, ¿quién ganó el traspaso? Comenta MIAMI o MILWAUKEE.",
+"say": "Entonces, ¿quién ganó el traspaso? Comenta MIAMI o MILWAUKEE.",
+"scene": {
+"type": "end",
+"cmd": "",
+"ok": true,
+"cards": [
+[
+2.1,
+"COMENTA: MIA o MIL"
+]
+]
+}
+}
+]
+}
