@@ -383,9 +383,9 @@ function render(t) {
     front += `<rect x="620" y="1110" width="320" height="64" rx="12" fill="#14162D" stroke="${O}" stroke-width="5"/>` + txt(780, 1158, '?', 54, '#FFE066');   // bead hidden: no cheating
     over += `<g transform="translate(540 300) scale(${pop(t, T[k] + .05)})"><circle r="130" fill="${['#FFE066', '#FFE066', '#FFE066'][n - 1]}" stroke="${O}" stroke-width="10"/>${txt(0, 58, String(n), 170, '#E63946')}</g>`;
     over += txt(540, 500, 'SONIDO', 64, '#fff');
-    if (live) over += `<g opacity="${Math.min(1, (t - g[0]) * 4)}">${eq(140, 900, 800, 300 * (1 + e), a.b, '#38E1FF')}</g>` + `<g transform="translate(540 960)">${headphones(0, 0, .45)}</g>`;
+    if (live) over += `<g opacity="${Math.min(1, (t - g[0]) * 4)}">${eq(140, 820, 800, 260 + 80 * e, a.b, ['#FF6B6B', '#38E1FF', '#FFB347'][n - 1])}</g>`;
     else if (t < g[0]) over += pill(540, 760, pop(t, T[k] + .3), 'ESCUCHA…', '#14162D', 48);
-    if (live) over += `<rect x="140" y="${1000}" width="${800 * lin(t, g[0], g[1])}" height="14" rx="7" fill="#FFE066"/>`;
+    if (live) over += `<rect x="140" y="${850}" width="${800 * lin(t, g[0], g[1])}" height="14" rx="7" fill="#FFE066"/>`;
   } else if (k === 'voto') {
     bg = shop('#14505C'); pro.x = 200; pro.armR = -155; pro.expr = 'smug';
     over += `<g transform="translate(560 300) scale(${pop(t, T.voto + .05)})">${txt(0, 0, '¿CUÁL ES', 110, '#fff')}${txt(0, 120, 'EL BUENO?', 120, '#FFE066')}</g>`;
