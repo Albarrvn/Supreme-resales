@@ -12,7 +12,8 @@ Perfil de voz y tono: `.claude/youtube/voice.md` (léelo antes de escribir un gu
 - Escribirle al creador en español, corto y claro.
 
 ## Voz
-1. Audio que mande el creador (ElevenLabs o grabado) → usarlo tal cual.
+**Por defecto: su voz clonada.** No pedirle audio de ElevenLabs (no quiere gastar créditos); mandarle el guion solo si lo pide.
+1. Si aun así manda un audio (ElevenLabs o grabado) → usarlo tal cual.
 2. Si no, **su voz clonada**: `reels/_lemo/voz/` (Chatterbox, `referencia.flac`, `voz.py`, energía EX=1.0) y luego `shorts/build_voice.py --tempo 1.08`.
 3. Piper es_MX solo como último recurso.
 Timing: `SHOTS.txt` ("clave | texto") → `shorts/build_voice.py <dir> --gap 0.3` → `timing.json`.
