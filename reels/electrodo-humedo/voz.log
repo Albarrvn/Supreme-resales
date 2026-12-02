@@ -1,3 +1,0 @@
-Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Fetching 6 files:  67%|██████▋   | 4/6 [00:00<00:00, 14.78it/s]Fetching 6 files: 100%|██████████| 6/6 [00:00<00:00, 22.09it/s]
-/tmp/claude-0/-home-user-Supreme-resales/096bf603-c6ac-5647-b4ca-f427e54156b6/scratchpad/cbx/lib/python3.13/site-packages/diffusers/models/lora.py:393: FutureWarning: `LoRACompatibleLinear` is deprecated and will be removed in version 1.0.0. Use of `LoRACompatibleLinear` is deprecated. Please switch to PEFT backend by installing PEFT: `pip install peft`.
-  deprecate("LoRACompatibleLinear", "1.0.0", deprecation_message)
