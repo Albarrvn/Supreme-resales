@@ -368,14 +368,14 @@ function render(t) {
     over += stamp('¿POROS?', 760, 560, -8, pop(t, -.3), '#E63946');
     title = `<g transform="translate(540 240) scale(${pop(t, -.4)})"><text y="0" font-size="140" fill="#FFE066" text-anchor="middle" stroke="${O}" stroke-width="18" paint-order="stroke">7018</text><text y="96" font-size="64" fill="#fff" text-anchor="middle" stroke="${O}" stroke-width="12" paint-order="stroke">QUE HACE POROS</text></g>`;
     if (t > W('hook', 8)) over += pill(540, 1090, pop(t, W('hook', 8)), 'NO ES TU CULPA', '#2ECC71', 50);
-    if (t > W('hook', 12)) { over += rod(540, 1220, 560, 0, .7, '7018', t) + `<g opacity="${lin(t, W('hook', 12), W('hook', 13))}">${droplets(t, 1, 10)}</g>` + pill(800, 1340, pop(t, W('hook', 13)), 'ES EL AIRE', '#38E1FF', 40); }
+    if (t > W('hook', 12)) { over += rod(540, 1260, 560, 0, .7, '7018', t) + `<g opacity="${lin(t, W('hook', 12), W('hook', 13))}">${droplets(t, 1, 10)}</g>` + pill(800, 1390, pop(t, W('hook', 13)), 'ES EL AIRE', '#38E1FF', 40); }
     sh = shake(t, 0, 16, .5);
   } else if (k === 'esponja') {
     bg = shop('#2F8593'); title = bigTitle(0, 'UNA ESPONJA', pop(t, T.esponja + .05), 230);
     const wet = lin(t, W('esponja', 15), W('esponja', 34));
     over += rod(560, 700, 640, 0, wet, '7018', t) + droplets(t, lin(t, W('esponja', 15), W('esponja', 17)), 18);
     over += meter(960, 1180, 380, wet, 'HUMEDAD');
-    if (t > W('esponja', 9)) over += `<g transform="translate(300 1000) scale(${pop(t, W('esponja', 9))})" stroke="${O}" stroke-width="7"><path d="M-120 -60 L120 -60 L120 60 L-120 60Z" fill="#C98E5A"/><path d="M-120 -60 L-80 -110 L160 -110 L120 -60" fill="#E0A877"/>${txt(0, 15, 'ABIERTA', 36, '#fff')}</g>`;
+    if (t > W('esponja', 9)) over += `<g transform="translate(330 850) scale(${pop(t, W('esponja', 9))})" stroke="${O}" stroke-width="7"><path d="M-120 -60 L120 -60 L120 60 L-120 60Z" fill="#C98E5A"/><path d="M-120 -60 L-80 -110 L160 -110 L120 -60" fill="#E0A877"/>${txt(0, 15, 'ABIERTA', 36, '#fff')}</g>`;
     if (t > W('esponja', 25)) over += prFlag(470, 1060, pop(t, W('esponja', 25)) * .9) + `<circle cx="720" cy="1120" r="${70 * pop(t, W('esponja', 25))}" fill="#FFE066" stroke="${O}" stroke-width="6"/>` + pill(600, 1300, pop(t, W('esponja', 29)), 'CALOR HÚMEDO', '#F5A524', 40);
   } else if (k === 'hidro') {
     bg = shop('#7A2E2E'); title = bigTitle(0, 'HIDRÓGENO', pop(t, T.hidro + .05), 230); pro.expr = 'scared';

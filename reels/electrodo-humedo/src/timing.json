@@ -1,0 +1,55 @@
+{
+ "fps": 30,
+ "duration": 67.2,
+ "shots": [
+  {
+   "key": "hook",
+   "start": 0.15,
+   "end": 6.706,
+   "words": 20,
+   "text": "Si tu setenta dieciocho te está haciendo poros… no es tu culpa. Es el aire. Y casi nadie lo sabe."
+  },
+  {
+   "key": "esponja",
+   "start": 6.983,
+   "end": 17.881,
+   "words": 35,
+   "text": "El forro del setenta dieciocho es como una esponja. Lo dejas fuera de la caja, y se chupa la humedad del aire. Y aquí en Puerto Rico, con este calor húmedo… se la chupa rapidito."
+  },
+  {
+   "key": "hidro",
+   "start": 18.159,
+   "end": 27.178,
+   "words": 29,
+   "text": "Esa agua, con el calor del arco, se convierte en hidrógeno. Y el hidrógeno se mete en el cordón: poros… y peor, grietas por dentro que no se ven."
+  },
+  {
+   "key": "compara",
+   "start": 27.456,
+   "end": 37.15,
+   "words": 18,
+   "text": "Mira la diferencia. Electrodo seco: arco suavecito, cordón limpio. Electrodo húmedo: chisporrotea, salpica, y sale lleno de hoyitos."
+  },
+  {
+   "key": "horno",
+   "start": 37.428,
+   "end": 49.928,
+   "words": 30,
+   "text": "La solución: un horno de electrodos. Lo mantienes calientito, a unos doscientos cincuenta grados Fahrenheit, y sacas solo los que vas a usar. Fuera del horno, unas cuatro horas nomás."
+  },
+  {
+   "key": "ojo",
+   "start": 50.206,
+   "end": 56.863,
+   "words": 16,
+   "text": "Pero ojo: el sesenta once no va pa’l horno. Ese necesita su humedad pa’ trabajar bien."
+  },
+  {
+   "key": "cierre",
+   "start": 57.141,
+   "end": 66.446,
+   "words": 28,
+   "text": "¿Quieres el horno que te recomiendo? Comenta HORNO y te mando el link. Y dime: ¿tú guardas tus electrodos, o los dejas tirados en el taller? Estamos activos."
+  }
+ ]
+}
