@@ -1,0 +1,78 @@
+{
+"title": "LeBron vs El Tiempo",
+"no": "P4",
+"lines": [
+{
+"id": "w0",
+"text": "LeBron James tiene 41 años. Cambió de equipo… y sigue rompiendo récords.",
+"say": "LeBron James tiene 41 años. Cambió de equipo… y sigue rompiendo récords.",
+"scene": {
+"type": "intro"
+}
+},
+{
+"id": "w1",
+"text": "En julio dejó a los Lakers y firmó con los Sixers: 8 millones por 2 años. Venía de cobrar más de 50 millones por temporada.",
+"say": "En julio dejó a los Lakers y firmó con los Sixers: 8 millones por 2 años. Venía de cobrar más de 50 millones por temporada.",
+"scene": {
+"type": "r1"
+}
+},
+{
+"id": "w2",
+"text": "Hace una semana, contra el Heat, metió 25 puntos, 12 asistencias y 10 rebotes.",
+"say": "Hace una semana, contra el Heat, metió 25 puntos, 12 asistencias y 10 rebotes.",
+"scene": {
+"type": "r2"
+}
+},
+{
+"id": "w3",
+"text": "14 puntos seguidos en un solo cuarto. Y un triple desde más de 10 metros.",
+"say": "14 puntos seguidos en un solo cuarto. Y un triple desde más de 10 metros.",
+"scene": {
+"type": "r3"
+}
+},
+{
+"id": "w4",
+"text": "Con eso rompió su propio récord: el jugador más viejo de la historia en hacer un triple doble.",
+"say": "Con eso rompió su propio récord: el jugador más viejo de la historia en hacer un triple doble.",
+"scene": {
+"type": "r4"
+}
+},
+{
+"id": "w5",
+"text": "Ya tiene 126 triples dobles. Más que Bird, Jordan, Kobe y Pippen juntos.",
+"say": "Ya tiene 126 triples dobles. Más que Bird, Jordan, Kobe y Pippen juntos.",
+"scene": {
+"type": "r5"
+}
+},
+{
+"id": "w6",
+"text": "Su antiguo entrenador lo dijo así: el tiempo siempre gana… pero LeBron se lo está poniendo muy difícil.",
+"say": "Su antiguo entrenador lo dijo así: el tiempo siempre gana… pero LeBron se lo está poniendo muy difícil.",
+"scene": {
+"type": "r6"
+}
+},
+{
+"id": "w7",
+"text": "Los Sixers van 17 y 5. Y él cumple 42 el 30 de diciembre.",
+"say": "Los Sixers van 17 y 5. Y él cumple 42 el 30 de diciembre.",
+"scene": {
+"type": "r7"
+}
+},
+{
+"id": "w8",
+"text": "¿Hasta qué edad puede seguir jugando? Comenta un número.",
+"say": "¿Hasta qué edad puede seguir jugando? Comenta un número.",
+"scene": {
+"type": "end"
+}
+}
+]
+}
