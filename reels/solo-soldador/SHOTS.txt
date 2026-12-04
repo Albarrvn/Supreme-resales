@@ -1,0 +1,8 @@
+hook | Si te han pasado tres de estas cosas… eres soldador de verdad. Vamos a ver.
+c1 | Uno: cierras los ojos de noche… y todavía ves el arco.
+c2 | Dos: todas tus camisas tienen hoyitos. Todas. Hasta la de ir a la iglesia.
+c3 | Tres: la chispa que se te mete en la bota… y tú bailando en el taller.
+c4 | Cuatro: el vecino que llega con un tubo partido. Acho, ¿me lo sueldas rapidito? Rapidito… y gratis.
+c5 | Cinco: agarraste una pieza recién soldada… una sola vez. Nunca más.
+c6 | Y seis: hueles a quemao, aunque te hayas bañado dos veces.
+cierre | ¿Cuántas te han pasado? Comenta el número. Y etiqueta al pana soldador que le pasan todas. Estamos activos.

@@ -1,0 +1,21 @@
+import sys; sys.path.insert(0, '../_lemo')
+from sfx import *
+add(0, thud(), 1.); add(0.02, crack(), .5); add(0, ding(1318), .4)                                  # hook hits on frame 0
+add(W('hook', 7), clank(), .5); add(W('hook', 19), pop(), .6)
+whooshes()
+for i in range(5): add(W('puntos', 2) + i * (W('puntos', 6) - W('puntos', 2)) / 5, crackle(.25), .5)   # tack, tack, tack…
+for i in (7, 9, 13): add(W('puntos', i), pop(), .6)
+add(W('corrido', 3), crackle(W('corrido', 10) - W('corrido', 3)), .4)
+for i in (11, 13): add(W('corrido', i), pop(), .6)
+add(W('corrido', 19), ding(1568), .5)
+for i in (4, 5, 6): add(W('prueba', i), thud(), .7); add(W('prueba', i), pop(), .5)
+add(W('prueba', 7), sweep(1.2), .7); add(W('prueba', 7), clank(), .4)
+add(cut('rompe'), crack(), 1.); add(cut('rompe'), thud(), 1.); add(cut('rompe') + .05, clank(), .8)
+add(W('rompe', 10), pop(), .6); add(W('rompe', 21), pop(), .6)
+add(cut('gana') + .1, ding(1760), .7); add(W('gana', 4), pop(), .6); add(W('gana', 13), pop(), .6)
+add(W('pero', 6), crackle(W('pero', 12) - W('pero', 6)), .4); add(W('pero', 14), thud(), .8); add(W('pero', 14), clank(), .5)
+add(W('pero', 28), ding(1568), .6)
+for i in (3, 7, 13): add(W('regla', i), thud(), .6); add(W('regla', i), pop(), .6)
+add(W('regla', 18), thud(), .8)
+add(W('cierre', 5), pop(), .7); add(W('cierre', 7), pop(), .7); add(W('cierre', 17), thud(), .9); add(W('cierre', 17), ding(2093), .7)
+write_mix(drops=[cut('rompe'), W('pero', 14)])
