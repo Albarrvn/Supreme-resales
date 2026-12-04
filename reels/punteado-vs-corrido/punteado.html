@@ -376,11 +376,11 @@ function render(t) {
   } else if (k === 'prueba' || k === 'rompe' || k === 'gana') {
     bg = vsBg; pro.hide = true;
     const pull = k === 'prueba' ? eIn(lin(t, W('prueba', 7), SH.prueba.end + .3)) : 1, brk = k !== 'prueba';
-    const liftP = brk ? 40 + 900 * eIn(lin(t, T.rompe, T.rompe + .8)) : 14 * pull, liftC = 10 * pull + (brk ? 4 * Math.sin(t * 30) : 0);
+    const liftP = brk ? (t > T.rompe + 1 ? 3000 : 40 + 900 * eIn(lin(t, T.rompe, T.rompe + .8))) : 14 * pull, liftC = 10 * pull + (brk ? 4 * Math.sin(t * 30) : 0);
     over += `<g transform="translate(${brk && t < T.rompe + .8 ? (rnd(Math.floor(t * 40)) - .5) * 20 : 0} 0)">${joint(270, 1000, .95, 'p', 1, liftP, t, brk)}</g>` + joint(810, 1000, .95, 'c', 1, liftC, t);
     if (!brk || t < T.rompe + .6) over += chainUp(270, 1000, liftP, .95); over += chainUp(810, 1000, liftC, .95);
     over += txt(270, 1260, 'PUNTEADO', 56, '#fff') + txt(810, 1260, 'CORRIDO', 56, '#fff');
-    if (k === 'prueba') { ['1', '2', '3'].forEach((n, i) => { const t0 = W('prueba', 4 + i); if (t > t0 && t < t0 + .9) over += `<g transform="translate(540 600) scale(${pop(t, t0) * 1.4})">${txt(0, 60, n, 220, '#FFE066')}</g>`; });
+    if (k === 'prueba') { ['1', '2', '3'].forEach((n, i) => { const t0 = W('prueba', 4 + i); if (t > t0 && t < Math.min(t0 + .9, W('prueba', 7))) over += `<g transform="translate(540 600) scale(${pop(t, t0) * 1.4})">${txt(0, 60, n, 220, '#FFE066')}</g>`; });
       if (t > W('prueba', 7)) { over += `<g transform="translate(540 560) scale(${pop(t, W('prueba', 7))})">${txt(0, 0, '¡A JALAR!', 110, '#FFE066')}</g>`; sh = (rnd(Math.floor(t * 40)) - .5) * 14 * pull; } }
     if (k === 'rompe') { over += `<g transform="translate(270 760) scale(${pop(t, T.rompe) * (t < T.rompe + 1.4 ? 1 : 0)}) rotate(-8)">${star(0, 0, 170, '#FFE066', 0)}${txt(0, 30, 'CRACK', 80, '#E63946')}</g>`; sh = shake(t, T.rompe, 26, .6);
       over += redX(270, 1400, 50, pop(t, W('rompe', 2)));

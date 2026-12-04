@@ -382,7 +382,7 @@ function render(t) {
     pro.x = 260; pro.expr = t > W('c4', 14) ? 'smug' : 'happy'; pro.armL = 20;
     const nx = mix(1300, 780, eOut(lin(t, W('c4', 1), W('c4', 4))));
     back += character({ type: 'civ', x: nx, y: 1500, s: 1.2, expr: 'happy', armR: -80, armL: 20, hop: idle(t, 1) }, t);
-    if (t > W('c4', 6)) over += pipe(nx - 40, 1060, .9, -10);
+    if (t > W('c4', 6)) over += pipe(nx - 200, 1290, .8, -6);
     if (t > W('c4', 9) && t < W('c4', 14)) over += bubble(700, 560, pop(t, W('c4', 9)), '¿ME LO SOLDAS RAPIDITO?');
     if (t > W('c4', 14)) over += `<g transform="translate(540 600) scale(${pop(t, W('c4', 14))})">${txt(0, 0, 'RAPIDITO…', 100, '#fff')}</g>`;
     over += stamp('Y GRATIS', 600, 780, -8, pop(t, W('c4', 16)), '#E63946');
@@ -403,7 +403,7 @@ function render(t) {
     for (let i = 0; i < 6; i++) over += `<g transform="translate(${250 + (i % 3) * 200} ${600 + Math.floor(i / 3) * 170}) scale(${pop(t, W('cierre', 4) + i * .08)})"><circle r="70" fill="#FFE066" stroke="${O}" stroke-width="7"/>${txt(0, 28, String(i + 1), 80, '#E63946')}</g>`;
     if (t > W('cierre', 7) && t < W('cierre', 16)) over += pill(620, 980, pop(t, W('cierre', 8)), 'ETIQUETA AL PANA SOLDADOR', '#2ECC71', 38);
     for (let i = 0; i < 6; i++) { const q = ((t * .5) + rnd(i)) % 1; if (t > W('cierre', 4)) over += heart(150 + rnd(i + 3) * 800, 1400 - q * 900, 26, 1 - q); }
-    const wp = pop(t, W('cierre', 16)); if (wp > 0) over += `<g transform="translate(620 1100) scale(${wp * (1 + .05 * Math.sin(t * 12))}) rotate(-6)">${txt(0, 0, '¡ESTAMOS ACTIVOS!', 84, '#38E1FF')}</g>`;
+    const wp = pop(t, W('cierre', 16)); if (wp > 0) over += `<g transform="translate(660 1340) scale(${wp * (1 + .05 * Math.sin(t * 12))}) rotate(-6)">${txt(0, 0, '¡ESTAMOS ACTIVOS!', 76, '#38E1FF')}</g>`;
   }
   let svg = DEFS + `<g transform="translate(${sh} 0)">${bg}<g transform="translate(540 1500) scale(${z}) translate(-540 -1500)">${back}${pro.hide ? '' : character(pro, t)}${front}</g>${over}</g>`;
   if (k !== 'hook') svg += counter(t, done);
