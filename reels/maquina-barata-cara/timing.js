@@ -1,1 +1,48 @@
-window.TIMING={"shots": [{"key": "hook", "text": "Máquina de cien pesos contra máquina de mil. ¿De verdad vale la pena la cara? Vamos a ver.", "start": 0.15, "end": 6.63, "words": 18}, {"key": "barata", "text": "La de cien pesos sí suelda. Pa' arreglar un portón en la casa o una silla, te resuelve.", "start": 6.93, "end": 13.41, "words": 18}, {"key": "problema", "text": "Pero se calienta rápido y se apaga. Sueldas un ratito y tienes que esperar. Y el arco es más brincón.", "start": 13.71, "end": 20.91, "words": 20}, {"key": "cara", "text": "La de mil aguanta horas soldando, el arco es suavecito, y la puedes usar con varios electrodos, y hasta TIG.", "start": 21.21, "end": 28.41, "words": 20}, {"key": "regla", "text": "Regla de taller: si sueldas de vez en cuando, la barata. Si vives de esto, la buena. Porque la barata… la terminas pagando dos veces.", "start": 28.71, "end": 37.71, "words": 25}, {"key": "cierre", "text": "¿Y tú con cuál sueldas, la de cien o la de mil? Comenta. Estamos activos.", "start": 38.01, "end": 43.41, "words": 15}], "duration": 44.11};
+window.TIMING={
+ "fps": 30,
+ "duration": 46.54,
+ "shots": [
+  {
+   "key": "hook",
+   "start": 0.15,
+   "end": 6.354,
+   "words": 18,
+   "text": "Máquina de cien pesos contra máquina de mil. ¿De verdad vale la pena la cara? Vamos a ver."
+  },
+  {
+   "key": "barata",
+   "start": 6.631,
+   "end": 12.9,
+   "words": 18,
+   "text": "La de cien pesos sí suelda. Pa' arreglar un portón en la casa o una silla, te resuelve."
+  },
+  {
+   "key": "problema",
+   "start": 13.178,
+   "end": 20.446,
+   "words": 20,
+   "text": "Pero se calienta rápido y se apaga. Sueldas un ratito y tienes que esperar. Y el arco es más brincón."
+  },
+  {
+   "key": "cara",
+   "start": 20.724,
+   "end": 30.215,
+   "words": 22,
+   "text": "La de mil aguanta horas y horas soldando, el arco es suavecito, y la puedes usar con varios electrodos, y hasta TIG."
+  },
+  {
+   "key": "regla",
+   "start": 30.493,
+   "end": 38.798,
+   "words": 24,
+   "text": "Regla de taller: si sueldas de vez en cuando, la barata. Si vives de esto, la buena. Porque la barata… la pagas dos veces."
+  },
+  {
+   "key": "cierre",
+   "start": 39.076,
+   "end": 45.789,
+   "words": 15,
+   "text": "¿Y tú con cuál sueldas, la de cien o la de mil? Comenta. Estamos activos."
+  }
+ ]
+};

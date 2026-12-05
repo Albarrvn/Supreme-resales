@@ -384,11 +384,11 @@ function render(t) {
     if (t > W('problema', 13)) sh = Math.sin(t * 40) * 3;
   } else if (k === 'cara') {
     bg = shop('#14505C'); title = BT(0, 'LA DE $1,000', pop(t, T.cara + .05), 250);
-    over += mach(540, 900, 1.1, false, t);
+    over += mach(540, 920, .9, false, t);
     if (t > W('cara', 3)) over += pill(540, 420, pop(t, W('cara', 3)), 'AGUANTA HORAS', '#2ECC71', 48);
-    if (t > W('cara', 6)) over += arcLine(200, 880, 1000, 14, t, false) + pill(540, 1100, pop(t, W('cara', 7)), 'ARCO SUAVECITO', '#38E1FF', 46);
-    if (t > W('cara', 12)) over += icon('stick', 330, 1290, .9) + pill(330, 1420, pop(t, W('cara', 12)), 'ELECTRODOS', '#F5A524', 40);
-    if (t > W('cara', 17)) over += icon('tig', 750, 1290, .9) + pill(750, 1420, pop(t, W('cara', 17)), '+ TIG', '#C77DFF', 40);
+    if (t > W('cara', 8)) over += arcLine(200, 880, 1000, 14, t, false) + pill(540, 1100, pop(t, W('cara', 9)), 'ARCO SUAVECITO', '#38E1FF', 46);
+    if (t > W('cara', 14)) over += icon('stick', 330, 1290, .9) + pill(330, 1420, pop(t, W('cara', 14)), 'ELECTRODOS', '#F5A524', 40);
+    if (t > W('cara', 19)) over += icon('tig', 750, 1290, .9) + pill(750, 1420, pop(t, W('cara', 19)), '+ TIG', '#C77DFF', 40);
   } else if (k === 'regla') {
     bg = shop('#6B4A1E'); title = BT(0, 'REGLA DE TALLER', pop(t, T.regla + .05), 250);
     const row = (y, p, l, r, col) => p > 0 ? `<g transform="translate(540 ${y}) scale(${p})"><rect x="-420" y="-70" width="840" height="140" rx="30" fill="#fff" stroke="${O}" stroke-width="8"/>${txt(-210, 16, l, 40, '#1E1B3A', 'middle', 'stroke-width="0"')}${txt(10, 16, '→', 50, '#1E1B3A', 'middle', 'stroke-width="0"')}<rect x="60" y="-48" width="330" height="96" rx="20" fill="${col}" stroke="${O}" stroke-width="6"/>${txt(225, 16, r, 44, '#fff')}</g>` : '';
