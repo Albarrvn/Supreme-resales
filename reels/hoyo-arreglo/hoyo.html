@@ -415,7 +415,7 @@ function render(t) {
     if (n >= N) over += stamp('¡CERRADO!', 640, 1040, -6, pop(t, W('cierre', 6)), '#2ECC71');
     if (t > W('cierre', 8)) { over += bubble(620, 300, pop(t, W('cierre', 8)), '¿CÓMO LO TAPAS TÚ?');
       over += pill(470, 1260, pop(t, W('cierre', 12)), 'ASÍ', '#2ECC71', 56) + pill(800, 1260, pop(t, W('cierre', 16)), 'PARCHO', '#F5A524', 56); }
-    const wp = pop(t, W('cierre', 19)); if (wp > 0) over += `<g transform="translate(640 1420) scale(${wp * (1 + .05 * Math.sin(t * 12))}) rotate(-6)">${txt(0, 0, '¡ESTAMOS ACTIVOS!', 76, '#38E1FF')}</g>`;
+    const wp = pop(t, W('cierre', 19)); if (wp > 0) over += `<g transform="translate(580 1420) scale(${wp * (1 + .05 * Math.sin(t * 12))}) rotate(-6)">${txt(0, 0, '¡ESTAMOS ACTIVOS!', 76, '#38E1FF')}</g>`;
   }
   let svg = DEFS + `<g transform="translate(${sh} 0)">${bg}${back}${pro.hide ? '' : character(pro, t)}${front}${over}</g>`;
   svg += `<text x="1040" y="64" font-size="30" fill="#fff" text-anchor="end" stroke="${O}" stroke-width="6" paint-order="stroke">@luisgabb17</text>`;

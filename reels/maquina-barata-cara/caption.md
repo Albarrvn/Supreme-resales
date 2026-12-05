@@ -13,7 +13,7 @@ Máquina de $100 contra máquina de $1,000… ¿de verdad vale la pena la cara? 
 ❤️ La de $1,000: aguanta horas, el arco es suavecito y usa varios electrodos… y hasta TIG.
 
 📏 Regla de taller: si sueldas de vez en cuando, la barata. Si vives de esto, la buena.
-Porque la barata… la terminas pagando dos veces.
+Porque la barata… la pagas dos veces.
 
 👇 ¿Y tú con cuál sueldas: la de $100 o la de $1,000? Comenta
 

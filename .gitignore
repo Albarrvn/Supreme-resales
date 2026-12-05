@@ -42,3 +42,5 @@ reels/*/sin_cierre.mp4
 reels/*/*.part
 reels/*/finish.sh
 reels/*/voz.log
+reels/*/finish.log
+reels/*/raw_old.wav

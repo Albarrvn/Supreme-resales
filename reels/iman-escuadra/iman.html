@@ -393,7 +393,7 @@ function render(t) {
     over += bars(0) + magnet(CX + 80, CY - 80, 1, hot);
     const u = t, bx = CX + 250, by = CY - 120, pull = 70 + 30 * Math.sin(t * 11);
     over += icon('stick', bx + 30, by - 230, 1.1, 10) + bolt(bx, by - 120, bx - pull, by - 10, u) + arcAt(bx - pull, by - 10, t, 60);
-    if (t > W('ojo', 2)) over += pill(760, 480, pop(t, W('ojo', 2)), 'NO SUELDES PEGADO AL IMÁN', '#E63946', 38);
+    if (t > W('ojo', 2)) over += pill(540, 470, pop(t, W('ojo', 2)), 'NO SUELDES PEGADO AL IMÁN', '#E63946', 40);
     if (t > W('ojo', 8)) { const f = 1 - hot * .8; over += `<g transform="translate(760 600) scale(${pop(t, W('ojo', 8))})"><rect x="-160" y="-26" width="320" height="52" rx="18" fill="#14162D" stroke="${O}" stroke-width="6"/><rect x="-154" y="-20" width="${308 * f}" height="40" rx="14" fill="${f > .5 ? '#2ECC71' : '#E63946'}"/>${txt(0, 12, 'FUERZA', 30, '#fff')}</g>`; }
     if (t > W('ojo', 14)) over += pill(700, 1380, pop(t, W('ojo', 14)), 'EL ARCO SE VA DE LADO', '#F5A524', 44);
   } else {
@@ -402,7 +402,7 @@ function render(t) {
     over += h('ANTES', 270, pop(t, T.cierre + .05), '#E63946') + h('DESPUÉS', 810, pop(t, W('cierre', 2)), '#2ECC71');
     over += bars(8 * Math.sin(t * 3), .55, 120, 1060) + bars(0, .55, 660, 1060, 2);
     over += redX(270, 1180, 60, pop(t, W('cierre', 1))) + `<g transform="translate(810 1180) scale(${pop(t, W('cierre', 3))})"><circle r="60" fill="#2ECC71" stroke="${O}" stroke-width="8"/><path d="M-28 2 L-6 24 L30 -20" fill="none" stroke="#fff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></g>`;
-    if (t > W('cierre', 4)) over += pill(380, 1330, pop(t, W('cierre', 6)), 'IMÁN', '#2ECC71', 52) + pill(720, 1330, pop(t, W('cierre', 10)), 'MANO', '#F5A524', 52);
+    if (t > W('cierre', 4)) over += pill(300, 1330, pop(t, W('cierre', 6)), 'IMÁN', '#2ECC71', 52) + pill(780, 1330, pop(t, W('cierre', 10)), 'MANO', '#F5A524', 52);
     const wp = pop(t, W('cierre', 16)); if (wp > 0) over += `<g transform="translate(540 1460) scale(${wp * (1 + .05 * Math.sin(t * 12))}) rotate(-5)">${txt(0, 0, '¡ESTAMOS ACTIVOS!', 76, '#38E1FF')}</g>`;
   }
   let svg = DEFS + `<g transform="translate(${sh} 0)">${bg}${pro.hide ? '' : character(pro, t)}${over}</g>`;
