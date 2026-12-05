@@ -1,0 +1,6 @@
+hook | Abriste un hoyo soldando… y ahora lo estás haciendo más grande. Para. Mira este truco.
+porque | Ese hoyo sale por mucho amperaje, o por quedarte mucho rato en un mismo sitio. El metal se derrite y se cae.
+paso1 | Primero: bájale el amperaje un poquito.
+paso2 | Segundo: no le apuntes al hoyo. Suelda por la orillita, puntito por puntito, y déjalo enfriar entre cada uno.
+paso3 | Tercero: si es muy grande, ponle un pedazo de cobre detrás. La soldadura no se pega al cobre y te sirve de respaldo.
+cierre | Puntito, enfría, puntito… y el hoyo se cierra solito. ¿Tú lo tapas así o le metes un parcho? Comenta. Estamos activos.

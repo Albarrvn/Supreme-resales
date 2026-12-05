@@ -1,0 +1,6 @@
+hook | Máquina de cien pesos contra máquina de mil. ¿De verdad vale la pena la cara? Vamos a ver.
+barata | La de cien pesos sí suelda. Pa' arreglar un portón en la casa o una silla, te resuelve.
+problema | Pero se calienta rápido y se apaga. Sueldas un ratito y tienes que esperar. Y el arco es más brincón.
+cara | La de mil aguanta horas soldando, el arco es suavecito, y la puedes usar con varios electrodos, y hasta TIG.
+regla | Regla de taller: si sueldas de vez en cuando, la barata. Si vives de esto, la buena. Porque la barata… la terminas pagando dos veces.
+cierre | ¿Y tú con cuál sueldas, la de cien o la de mil? Comenta. Estamos activos.

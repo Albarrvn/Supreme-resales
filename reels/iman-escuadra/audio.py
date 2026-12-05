@@ -1,0 +1,12 @@
+import sys; sys.path.insert(0, '../_lemo')
+from sfx import *
+add(0, thud(), 1.); add(0.02, crack(), .5); add(0, ding(1318), .4)
+add(W('hook', 5), thud(), .9); add(W('hook', 8), pop(), .7)
+whooshes()
+add(W('problema', 4), pop(), .5); add(W('problema', 9), pop(), .6); add(W('problema', 12), pop(), .6); add(W('problema', 18), thud(), .9)
+add(W('iman', 3), sweep(.6), .6); add(W('iman', 5), clank(), .8); add(W('iman', 11), clank(), .6); add(W('iman', 11), ding(1760), .6); add(W('iman', 15), pop(), .7)
+add(W('punto', 3), crackle(.5), .6); add(W('punto', 6), crackle(.6), .6); add(W('punto', 9), sweep(.6), .5); add(W('punto', 10), ding(1568), .5)
+add(W('ojo', 1), thud(), .8); add(W('ojo', 2), crackle(S['ojo']['end'] - W('ojo', 2)), .35); add(W('ojo', 8), hiss(1.), .4); add(W('ojo', 14), pop(), .6)
+add(cut('cierre') + .05, thud(), .6); add(W('cierre', 3), ding(1760), .6); add(W('cierre', 6), pop(), .7); add(W('cierre', 10), pop(), .7)
+add(W('cierre', 16), thud(), .9); add(W('cierre', 16), ding(2093), .7)
+write_mix(drops=[W('hook', 5)])
