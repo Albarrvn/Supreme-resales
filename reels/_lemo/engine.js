@@ -170,7 +170,7 @@ function subs(t) { const ch = WORDS.find(c => t >= c[0].a - .05 && t < c[c.lengt
   const tw = parts.reduce((q, p) => q + ov.measureText(p).width, 0); let x = 700 - tw / 2;
   ch.forEach((it, i) => { ov.fillStyle = t >= it.a && t < it.b + .05 ? OR : INK; ov.fillText(parts[i], x, 1500); x += ov.measureText(parts[i]).width; }); }
 function brand() { ov.save(); ov.beginPath(); ov.arc(990, 90, 46, 0, 7); ov.clip(); ov.drawImage(AV, 944, 44, 92, 92); ov.restore();
-  ov.strokeStyle = CY; ov.lineWidth = 4; ov.beginPath(); ov.arc(990, 90, 46, 0, 7); ov.stroke(); ov.font = F(30, 800); ov.fillStyle = INK; ov.textAlign = 'right'; ov.fillText('@luisgabb17', 925, 102); ov.textAlign = 'left'; }
+  ov.strokeStyle = CY; ov.lineWidth = 4; ov.beginPath(); ov.arc(990, 90, 46, 0, 7); ov.stroke(); ov.font = F(30, 800); ov.fillStyle = INK; ov.textAlign = 'right'; ov.fillText('@gab.albarran', 925, 102); ov.textAlign = 'left'; }
 // "despiece" subtitles: top centre, two lines of ~3 words; spoken = INK, upcoming = dim, current = white; key words boxed in cyan
 let SUBTOP = null;
 const norm = w => w.toLowerCase().normalize('NFD').replace(/[^a-z0-9ñ]/g, '');

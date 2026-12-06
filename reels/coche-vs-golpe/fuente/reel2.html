@@ -516,7 +516,7 @@ function render(tr){
   svg+=`<g clip-path="url(#cBot)"><g transform="translate(${shB} 0)">${panel(1020,900,'#2F8593',1600,'#6F7A7C')}${cB?cB:bot+character(pro,t)}</g></g>`;
   svg+=`<rect x="0" y="900" width="1080" height="120" fill="#14162D"/><rect x="0" y="896" width="1080" height="6" fill="#F5C518"/><rect x="0" y="1018" width="1080" height="6" fill="#F5C518"/>`;
   svg+=chip(36,400,'NOVATO','#E63946','#fff',34)+chip(36,1100,'PRO','#2ECC71','#fff',34);
-  svg+=`<text x="1040" y="64" font-size="28" fill="#fff" text-anchor="end" opacity=".85" stroke="${O}" stroke-width="5" paint-order="stroke">@luisgabb17</text>`;
+  svg+=`<text x="1040" y="64" font-size="28" fill="#fff" text-anchor="end" opacity=".85" stroke="${O}" stroke-width="5" paint-order="stroke">@gab.albarran</text>`;
   svg+=title+over+caption(tr)+cardQ(t,3.2,5.0);
   if(t>=CTA0-.05){
     const c0=CTA0, d=x=>x-34.9+c0;
@@ -533,7 +533,7 @@ function render(tr){
     if(pp>0)c+=`<g transform="translate(540 1245) scale(${pp})"><text x="-250" y="-10" font-size="34" fill="#2ECC71" text-anchor="middle">HOY</text><text x="40" y="34" font-size="120" fill="#2EE57A" text-anchor="middle" stroke="${O}" stroke-width="14" paint-order="stroke">$14.99</text></g>`;
     const bp=pop(t,d(36.8),.4), pul=1+.04*Math.sin(t*9);
     if(bp>0)c+=`<g transform="translate(540 1395) scale(${bp*pul})"><rect x="-300" y="-66" width="600" height="132" rx="34" fill="#F5891F" stroke="#FFB45A" stroke-width="5"/><text y="24" font-size="66" fill="${O}" text-anchor="middle">COMENTA GUÍA</text></g>`;
-    if(t>d(37.1))c+=`<g opacity="${lin(t,d(37.1),d(37.3))}">${txt(540,1515,'@luisgabb17',42,'#fff')}${chip(540,1570,'LINK EN MI BIO','#38E1FF',O,28,'middle')}</g>`;
+    if(t>d(37.1))c+=`<g opacity="${lin(t,d(37.1),d(37.3))}">${txt(540,1515,'@gab.albarran',42,'#fff')}${chip(540,1570,'LINK EN MI BIO','#38E1FF',O,28,'middle')}</g>`;
     c+=`</g>`;svg+=c;
   }
   document.getElementById('s').innerHTML=svg;

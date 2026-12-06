@@ -15,4 +15,4 @@ for y, t, c in [(60, l1, INK), (290, l2, OR)]: n = fit(t, 190); w = d.textlength
 p = Image.open(os.path.join(D, 'presenter.png')).convert('RGBA'); ph = 470; p = p.resize((int(p.width * ph / p.height), ph), Image.LANCZOS)
 x, y = W - p.width - 40, H - ph - 40; m = Image.new('L', p.size, 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, p.width - 1, ph - 1), 36, fill=255)
 im.paste(p, (x, y), m); d.rounded_rectangle((x - 4, y - 4, x + p.width + 3, y + ph + 3), 40, outline=CY, width=7)
-d.text((40, 1780), '@luisgabb17', font=f(56), fill=INK); im.save(out, quality=94)
+d.text((40, 1780), '@gab.albarran', font=f(56), fill=INK); im.save(out, quality=94)

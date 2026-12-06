@@ -397,7 +397,7 @@ function render(t) {
   }
   const z = (k === 'v' || k === 'cierre') ? 1 : 1.16 + .07 * eIO(lin(t, T[k], KEYS[KEYS.indexOf(k) + 1] ? T[KEYS[KEYS.indexOf(k) + 1]] : T.end));  // slow push-in per scene
   let svg = DEFS + `<g transform="translate(${sh} 0)">${bg}<g transform="translate(540 1500) scale(${z}) translate(-540 -1500)">${back}${pro.hide ? '' : character(pro, t)}${front}</g></g>`;
-  svg += `<text x="1040" y="64" font-size="30" fill="#fff" text-anchor="end" stroke="${O}" stroke-width="6" paint-order="stroke">@luisgabb17</text>`;
+  svg += `<text x="1040" y="64" font-size="30" fill="#fff" text-anchor="end" stroke="${O}" stroke-width="6" paint-order="stroke">@gab.albarran</text>`;
   svg += title + over + caption(t);
   document.getElementById('s').innerHTML = svg;
 }

@@ -1,5 +1,5 @@
 #!/bin/bash
-# usage: add_endcard.sh INPUT.mp4 OUTPUT.mp4  -> appends the "Sígueme / Instagram @luisgabb17" card (matches the input fps)
+# usage: add_endcard.sh INPUT.mp4 OUTPUT.mp4  -> appends the "Sígueme / Instagram @gab.albarran" card (matches the input fps)
 D=$(cd "$(dirname "$0")" && pwd)
 FPS=$(ffprobe -v error -select_streams v:0 -show_entries stream=r_frame_rate -of default=nw=1:nk=1 "$1" | python3 -c "import sys;n,d=sys.stdin.read().strip().split('/');print(round(int(n)/int(d)))")
 CARD=$D/card_$FPS.mp4; [ -f "$CARD" ] || { echo "no card for ${FPS}fps"; exit 1; }
