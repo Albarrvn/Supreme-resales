@@ -1,11 +1,11 @@
-# Soldadura Animada (@luisgabb17)
+# Soldadura Animada (Instagram @gab.albarran, antes @luisgabb17)
 
 Creador de contenido de soldadura de Puerto Rico. Este repo hace reels y Shorts verticales (1080×1920, HD) sobre soldadura.
 Perfil de voz y tono: `.claude/youtube/voice.md` (léelo antes de escribir un guion).
 
 ## Reglas fijas (siempre)
 - **Tarjeta final SIEMPRE** al terminar cada video: `reels/endcard/add_endcard.sh ENTRADA SALIDA` ("Sígueme para más contenido de soldadura" + "Instagram @luisgabb17").
-- **Entregar 3 cosas** con SendUserFile: `<nombre>_final.mp4` + `miniatura.jpg` + `caption.md` (caption de IG con hashtags, título de YouTube Shorts con hashtags, listos para copiar).
+- **Entregar 3 cosas** con SendUserFile: `<nombre>_final.mp4` + `miniatura.jpg` + `caption.md` (caption de IG con hashtags, título de YouTube Shorts con hashtags, listos para copiar). En los captions el Instagram es **@gab.albarran** (ya no @luisgabb17).
 - **No subir nada a redes**: el creador sube él mismo.
 - **Hook intenso** desde el primer cuadro (texto en pantalla en el frame 0, arco/sacudida/golpe de sonido) + efectos de sonido en cada momento clave. Meta: seguidores, likes, comentarios y compartidos. Cerrar con una pregunta para comentar.
 - **Guion en español con acento boricua** cuando lo pida ("acho", "pa'", "na'", "mano", "¡wepa!"). Tú, nunca usted. Mandar el guion listo para copiar si va a grabar o usar ElevenLabs.

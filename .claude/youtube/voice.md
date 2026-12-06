@@ -1,4 +1,4 @@
-# Voice profile: Soldadura Animada (@soldaduraanimada / @luisgabb17)
+# Voice profile: Soldadura Animada (@soldaduraanimada / Instagram @gab.albarran, antes @luisgabb17)
 Inferred from 6 of the creator's own reels (cordón, día 1 vs hoy, 5 señales, guía electrodo, vertical subida/bajada, plana vs vertical).
 
 - Language: Spanish, Latin American (Puerto Rico). Tú, never usted or vosotros.
