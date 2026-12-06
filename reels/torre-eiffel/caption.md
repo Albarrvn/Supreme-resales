@@ -1,7 +1,7 @@
 # La Torre Eiffel no tiene ni una soldadura
 
 **Título (YouTube Shorts):** La Torre Eiffel NO tiene ni una soldadura 😳 #soldadura #torreeiffel #shorts
-**Miniatura:** 0 SOLDADURAS
+**Miniatura:** 2.5 MILLONES DE REMACHES · ¡Y CERO SOLDADURAS!
 
 **Caption (Instagram):**
 La Torre Eiffel tiene 2,500,000 remaches… y CERO soldaduras 🗼🔥

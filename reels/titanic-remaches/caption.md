@@ -1,7 +1,7 @@
 # ¿El Titanic se hundió por los remaches?
 
 **Título (YouTube Shorts):** ¿Los REMACHES hundieron el Titanic? 🚢 #soldadura #titanic #shorts
-**Miniatura:** ¿REMACHES?
+**Miniatura:** ¿LOS REMACHES HUNDIERON EL TITANIC?
 
 **Caption (Instagram):**
 El Titanic tenía 3 millones de remaches… y según una teoría, algunos ayudaron a hundirlo 🚢🧊

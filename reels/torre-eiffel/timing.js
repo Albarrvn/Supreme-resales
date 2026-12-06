@@ -1,76 +1,76 @@
 window.TIMING={
  "fps": 30,
+ "duration": 61.3,
  "shots": [
   {
    "key": "hook",
-   "text": "La Torre Eiffel tiene dos millones y medio de remaches… y ni una sola soldadura.",
    "start": 0.15,
-   "end": 5.1,
-   "words": 15
+   "end": 5.243,
+   "words": 15,
+   "text": "La Torre Eiffel tiene dos millones y medio de remaches… y ni una sola soldadura."
   },
   {
    "key": "porque",
-   "text": "¿Por qué? Mira, en mil ochocientos ochenta y siete, soldar con arco era un invento nuevecito.",
-   "start": 5.4,
-   "end": 10.68,
-   "words": 16
+   "start": 5.52,
+   "end": 12.974,
+   "words": 16,
+   "text": "¿Por qué? Mira, en mil ochocientos ochenta y siete, soldar con arco era un invento nuevecito."
   },
   {
    "key": "nadie",
-   "text": "Nadie lo usaba pa' construir nada grande. Lo seguro era el remache.",
-   "start": 10.98,
-   "end": 14.94,
-   "words": 12
+   "start": 13.252,
+   "end": 18.483,
+   "words": 12,
+   "text": "Nadie lo usaba pa' construir nada grande. Lo seguro era el remache."
   },
   {
    "key": "fabrica",
-   "text": "Así que en el taller cortaron y taladraron más de dieciocho mil piezas de hierro.",
-   "start": 15.24,
-   "end": 20.19,
-   "words": 15
+   "start": 18.761,
+   "end": 24.419,
+   "words": 15,
+   "text": "Así que en el taller cortaron y taladraron más de dieciocho mil piezas de hierro."
   },
   {
    "key": "fragua",
-   "text": "En la obra, calentaban cada remache en una fragua, hasta ponerlo al rojo vivo.",
-   "start": 20.49,
-   "end": 25.11,
-   "words": 14
+   "start": 24.696,
+   "end": 30.909,
+   "words": 14,
+   "text": "En la obra, calentaban cada remache en una fragua, hasta ponerlo al rojo vivo."
   },
   {
    "key": "equipo",
-   "text": "Uno lo calentaba, otro lo aguantaba, y otro le daba martillo. Pam, pam, pam.",
-   "start": 25.41,
-   "end": 30.03,
-   "words": 14
+   "start": 31.187,
+   "end": 36.381,
+   "words": 14,
+   "text": "Uno lo calentaba, otro lo aguantaba, y otro le daba martillo. Pam, pam, pam."
   },
   {
    "key": "truco",
-   "text": "Y aquí está el truco: el remache se enfría, se encoge… y aprieta las piezas como un puño.",
-   "start": 30.33,
-   "end": 36.27,
-   "words": 18
+   "start": 36.659,
+   "end": 44.335,
+   "words": 18,
+   "text": "Y aquí está el truco: el remache se enfría, se encoge… y aprieta las piezas como un puño."
   },
   {
    "key": "rapido",
-   "text": "Así la armaron en dos años y dos meses.",
-   "start": 36.57,
-   "end": 39.54,
-   "words": 9
+   "start": 44.613,
+   "end": 47.641,
+   "words": 9,
+   "text": "Así la armaron en dos años y dos meses."
   },
   {
    "key": "burla",
-   "text": "Y artistas famosos firmaron una carta diciendo que era horrible.",
-   "start": 39.84,
-   "end": 43.14,
-   "words": 10
+   "start": 47.919,
+   "end": 52.687,
+   "words": 10,
+   "text": "Y artistas famosos firmaron una carta diciendo que era horrible."
   },
   {
    "key": "cierre",
-   "text": "Más de cien años después, sigue de pie. Sin una soldadura. ¿Tú te subirías? Comenta. Estamos activos.",
-   "start": 43.44,
-   "end": 49.05,
-   "words": 17
+   "start": 52.965,
+   "end": 60.548,
+   "words": 17,
+   "text": "Más de cien años después, sigue de pie. Sin una soldadura. ¿Tú te subirías? Comenta. Estamos activos."
   }
- ],
- "duration": 49.75
+ ]
 }

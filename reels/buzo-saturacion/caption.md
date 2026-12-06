@@ -1,7 +1,7 @@
 # El soldador que vive en una lata
 
 **Título (YouTube Shorts):** El soldador que gana $1,000 POR DÍA 💰 #soldadura #buzo #shorts
-**Miniatura:** $1,000 / DÍA
+**Miniatura:** SOLDADOR: $1,000 POR DÍA · PERO VIVE EN UNA LATA
 
 **Caption (Instagram):**
 Este soldador puede ganar más de $1,000 por día… pero vive encerrado en una lata 😳💰

@@ -449,7 +449,7 @@ function render(t) {
     over += tower(540, 1500, 1.1, 1, t, 0);
     over += pill(540, 230, pop(t, T.cierre + .1), 'MÁS DE 100 AÑOS DE PIE', '#14162D', 54);
     over += `<g transform="translate(540 420) scale(1.3) translate(-540 -420)">${stamp('0 SOLDADURAS', 540, 420, -5, pop(t, W('cierre', 9)), '#E63946')}</g>`;
-    over += bubble(540, 1620, pop(t, W('cierre', 11)), '¿TÚ TE SUBIRÍAS?');
+    over += bubble(540, 1260, pop(t, W('cierre', 11)), '¿TÚ TE SUBIRÍAS?');
     const wp = pop(t, W('cierre', 15)); if (wp > 0) over += `<g transform="translate(540 1460) scale(${wp * (1 + .05 * Math.sin(t * 12))}) rotate(-5)">${txt(0, 0, '¡ESTAMOS ACTIVOS!', 76, '#38E1FF')}</g>`;
   }
   let svg = DEFS + `<g transform="translate(${sh} 0)">${bg}${over}</g>`;
