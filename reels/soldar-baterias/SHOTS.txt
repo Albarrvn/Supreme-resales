@@ -1,0 +1,8 @@
+hook | Vi gente soldando con baterías de carro. ¿Eso funciona de verdad?
+mira | Pues sí. Conectas tres baterías en serie, y te dan treinta y seis voltios.
+arco | Con un electrodo finito, prendes el arco… y suelda.
+pero | Pero ojo. La batería no tiene control. No le puedes bajar el amperaje, y te quemas la lámina fina.
+gas | Y lo peligroso: las baterías botan hidrógeno, un gas que explota con una chispa.
+boom | Si salta una chispa cerca, la batería puede reventar, y tirarte ácido encima.
+regla | Por eso, si lo haces en una emergencia: lejos de las baterías, al aire libre, y con careta.
+cierre | ¿Tú has soldado con baterías? ¿Mito o verdad? Comenta. Estamos activos.
