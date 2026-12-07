@@ -361,7 +361,7 @@ function render(t) {
     const xs = [220, 540, 860];
     xs.forEach((x, i) => { const p = pop(t, W('mira', 3) + i * .25); if (p > 0) over += `<g transform="translate(${x} 1100) scale(${p}) translate(${-x} -1100)">${batt(x, 1100, .9)}</g>`; });
     if (t > W('mira', 5)) over += wire(283, 950, 477, 950, '#F5A524') + wire(603, 950, 797, 950, '#F5A524') + pill(540, 760, pop(t, W('mira', 6)), 'EN SERIE', '#F5A524', 48);
-    const v = Math.round(36 * eOut(lin(t, W('mira', 9), W('mira', 13))));
+    const v = Math.round(36 * eOut(lin(t, W('mira', 10), W('mira', 12))));
     if (t > W('mira', 9)) over += `<g transform="translate(540 1420) scale(${pop(t, W('mira', 9))})"><rect x="-300" y="-100" width="600" height="180" rx="40" fill="#14162D" stroke="${O}" stroke-width="9"/>${txt(0, 35, v + ' VOLTIOS', 100, '#9BFF8A')}</g>`;
     over += check(880, 560, pop(t, W('mira', 1)), 'SÍ FUNCIONA');
   } else if (k === 'arco') {

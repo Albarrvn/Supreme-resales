@@ -1,0 +1,9 @@
+hook | Tu carro tiene más de tres mil soldaduras… y casi ninguna la hizo una persona.
+mira | Mira, la carrocería son cientos de piezas de lámina, y hay que pegarlas todas.
+punto | Pa' eso usan soldadura de punto: dos electrodos de cobre aprietan la lámina, y le pasan un corrientazo.
+calor | La lámina se calienta tanto por dentro, que se derrite en un puntito… y queda pegada.
+rapido | Cada punto toma menos de un segundo.
+robots | Por eso lo hacen robots. Brazos que no se cansan, día y noche, punto tras punto.
+cuantos | Un carro lleva entre tres mil y cinco mil puntos de esos.
+choque | Y cuando chocas, esos puntitos son los que aguantan la carrocería entera.
+cierre | Busca los puntitos en la puerta de tu carro. ¿Cuántos encontraste? Comenta. Estamos activos.
