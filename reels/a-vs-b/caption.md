@@ -1,7 +1,7 @@
 # ¿A o B? ¿Cuál pasa la prueba?
 
 **Título (YouTube Shorts):** ¿Cuál cordón PASA la prueba, A o B? 🔥 #soldadura #shorts #welding
-**Miniatura:** ¿CUÁL PASA LA PRUEBA? · A O B
+**Miniatura:** TÚ DECIDES: ¿A O B?
 
 **Caption (Instagram):**
 ¿Cuál de estas pasa la prueba? 👀 ¿La A o la B?
