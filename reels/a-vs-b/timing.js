@@ -1,1 +1,76 @@
-window.TIMING={"shots": [{"key": "hook", "text": "¿Cuál de estas pasa la prueba? ¿La A… o la B? Piénsalo antes de que te diga.", "start": 0.15, "end": 6.27, "words": 17}, {"key": "mira", "text": "Mira la A. Está llena de salpicaduras, como si hubiera llovido metal.", "start": 6.57, "end": 10.89, "words": 12}, {"key": "ancho", "text": "El cordón cambia de ancho, se va pa' un lado y pa'l otro. Eso es mano que no está firme.", "start": 11.19, "end": 18.39, "words": 20}, {"key": "sucio", "text": "Y mira los bordes: óxido y suciedad. No limpiaron la pieza antes de soldar.", "start": 18.69, "end": 23.73, "words": 14}, {"key": "final", "text": "Y al final, una bola de metal amontonado. Esa no pasa.", "start": 24.03, "end": 27.99, "words": 11}, {"key": "b", "text": "Ahora mira la B. Tres pasadas rectitas, una al lado de la otra.", "start": 28.29, "end": 32.97, "words": 13}, {"key": "parejo", "text": "Las ondas son parejitas, como monedas. Mismo ancho de principio a fin.", "start": 33.27, "end": 37.59, "words": 12}, {"key": "limpio", "text": "La pieza está limpia, sin salpicaduras, y cada pasada se pega bien a la otra. Esa sí pasa.", "start": 37.89, "end": 44.37, "words": 18}, {"key": "regla", "text": "La regla es simple: pieza limpia, velocidad pareja, y el amperaje correcto.", "start": 44.67, "end": 48.99, "words": 12}, {"key": "cierre", "text": "¿Tú dijiste la A o la B? Comenta. Estamos activos.", "start": 49.29, "end": 52.89, "words": 10}], "duration": 53.59}
+window.TIMING={
+ "fps": 30,
+ "duration": 52.89,
+ "shots": [
+  {
+   "key": "hook",
+   "start": 0.15,
+   "end": 4.826,
+   "words": 17,
+   "text": "¿Cuál de estas pasa la prueba? ¿La A… o la B? Piénsalo antes de que te diga."
+  },
+  {
+   "key": "mira",
+   "start": 5.104,
+   "end": 9.456,
+   "words": 12,
+   "text": "Mira la A. Está llena de salpicaduras, como si hubiera llovido metal."
+  },
+  {
+   "key": "ancho",
+   "start": 9.733,
+   "end": 15.187,
+   "words": 20,
+   "text": "El cordón cambia de ancho, se va pa' un lado y pa'l otro. Eso es mano que no está firme."
+  },
+  {
+   "key": "sucio",
+   "start": 15.465,
+   "end": 21.104,
+   "words": 14,
+   "text": "Y mira los bordes: óxido y suciedad. No limpiaron la pieza antes de soldar."
+  },
+  {
+   "key": "final",
+   "start": 21.381,
+   "end": 25.039,
+   "words": 11,
+   "text": "Y al final, una bola de metal amontonado. Esa no pasa."
+  },
+  {
+   "key": "b",
+   "start": 25.317,
+   "end": 29.622,
+   "words": 13,
+   "text": "Ahora mira la B. Tres pasadas rectitas, una al lado de la otra."
+  },
+  {
+   "key": "parejo",
+   "start": 29.9,
+   "end": 35.02,
+   "words": 12,
+   "text": "Las ondas son parejitas, como monedas. Mismo ancho de principio a fin."
+  },
+  {
+   "key": "limpio",
+   "start": 35.298,
+   "end": 41.011,
+   "words": 18,
+   "text": "La pieza está limpia, sin salpicaduras, y cada pasada se pega bien a la otra. Esa sí pasa."
+  },
+  {
+   "key": "regla",
+   "start": 41.289,
+   "end": 47.724,
+   "words": 12,
+   "text": "La regla es simple: pieza limpia, velocidad pareja, y el amperaje correcto."
+  },
+  {
+   "key": "cierre",
+   "start": 48.002,
+   "end": 52.141,
+   "words": 10,
+   "text": "¿Tú dijiste la A o la B? Comenta. Estamos activos."
+  }
+ ]
+}
