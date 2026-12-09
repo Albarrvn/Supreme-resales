@@ -1,0 +1,12 @@
+import sys; sys.path.insert(0, '../_lemo')
+from sfx import *
+add(0, thud(), 1.); add(0.02, crackle(1.5), .6); add(0.05, ding(1568), .5)
+add(W('hook', 6), thud(), .8); add(W('hook', 7), pop(), .5)
+whooshes()
+for i, k in enumerate(['cafe', 'horno', 'lava', 'acero', 'sol']): add(cut(k) + .1, sweep(1.), .4); add(cut(k) + 1.1, ding(880 * 1.2 ** i), .45)
+add(W('lava', 1), crack(), .4); add(W('acero', 3), hiss(1.5), .4)
+add(cut('arco') + .1, sweep(1.), .5); add(W('arco', 7), crackle(2.5), .6); add(W('arco', 9), crack(), .9); add(W('arco', 10), thud(), 1.1); add(W('arco', 11), ding(2093), .6)
+add(W('careta', 4), crackle(1.2), .5); add(W('careta', 9), clank(), .6)
+add(cut('cierre') + .1, pop(), .6); add(W('cierre', 9), pop(), .7)
+add(W('cierre', 10), thud(), .9); add(W('cierre', 10), ding(2093), .7)
+write_mix(drops=[W('arco', 10)])

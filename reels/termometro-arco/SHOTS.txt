@@ -1,0 +1,9 @@
+hook | Tu arco de soldar está más caliente… que la superficie del sol.
+cafe | Mira, un café caliente anda por los setenta grados.
+horno | El horno de tu casa llega a doscientos cincuenta.
+lava | La lava de un volcán, más de mil grados.
+acero | El acero se derrite cerca de los mil quinientos.
+sol | La superficie del sol, unos cinco mil quinientos grados.
+arco | ¿Y el centro del arco de soldar? Puede pasar de los siete mil grados.
+careta | Por eso esa luz te quema los ojos, y la careta no es opcional.
+cierre | ¿Sabías que el arco estaba más caliente que el sol? Comenta. Estamos activos.
