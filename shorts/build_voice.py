@@ -21,7 +21,9 @@ for k, t in shots:
     pm = lambda j: not prev or j == 0 or norm(W[j-1][2]) == prev or (len(prev) > 3 and lev(norm(W[j-1][2]), prev) <= len(prev)//3)
     rng_ = range(idx, min(len(W), idx + 60))
     # match the last two words so a repeated word can't end the shot early; only if none fits, accept an exact long last word alone
-    best = next((j for j in rng_ if near(norm(W[j][2]), last) and pm(j)), None)
+    # exact last two words first, so near-twins ("sesenta mil" vs "setenta mil") can't end the shot early
+    best = next((j for j in rng_ if norm(W[j][2]) == last and (not prev or j == 0 or norm(W[j-1][2]) == prev)), None)
+    if best is None: best = next((j for j in rng_ if near(norm(W[j][2]), last) and pm(j)), None)
     if best is None: best = next((j for j in rng_ if len(last) > 4 and norm(W[j][2]) == last), None)
     if k == shots[-1][0]: best = len(W) - 1  # the last shot always ends with the audio
     if best is None: sys.exit(f'no match for end of {k}: {last}')
