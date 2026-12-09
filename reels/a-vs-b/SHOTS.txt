@@ -1,0 +1,10 @@
+hook | ¿Cuál de estas pasa la prueba? ¿La A… o la B? Piénsalo antes de que te diga.
+mira | Mira la A. Está llena de salpicaduras, como si hubiera llovido metal.
+ancho | El cordón cambia de ancho, se va pa' un lado y pa'l otro. Eso es mano que no está firme.
+sucio | Y mira los bordes: óxido y suciedad. No limpiaron la pieza antes de soldar.
+final | Y al final, una bola de metal amontonado. Esa no pasa.
+b | Ahora mira la B. Tres pasadas rectitas, una al lado de la otra.
+parejo | Las ondas son parejitas, como monedas. Mismo ancho de principio a fin.
+limpio | La pieza está limpia, sin salpicaduras, y cada pasada se pega bien a la otra. Esa sí pasa.
+regla | La regla es simple: pieza limpia, velocidad pareja, y el amperaje correcto.
+cierre | ¿Tú dijiste la A o la B? Comenta. Estamos activos.
