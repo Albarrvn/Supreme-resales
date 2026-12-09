@@ -1,0 +1,10 @@
+hook | ¡Para! Ese número en el electrodo no es de adorno. Te dice exactamente cómo soldar.
+e | La E es de electrodo. Hasta ahí, fácil.
+resist | Los primeros dos números son la fuerza. Sesenta es sesenta mil libras por pulgada cuadrada. Setenta, setenta mil.
+pos | El tercer número es la posición. Un uno quiere decir que suelda en todas las posiciones.
+ultimo | Y el último número te dice el revestimiento y la corriente que usa.
+e6010 | El sesenta diez penetra profundo, pero solo con corriente directa. Es el favorito pa'l pase de raíz en tubería.
+e6011 | El sesenta once también penetra profundo, pero corre en máquinas de corriente alterna.
+e6013 | El sesenta trece es suavecito: poca penetración y un cordón bonito. Perfecto pa' lámina fina.
+e7018 | Y el setenta dieciocho es bajo hidrógeno: el más fuerte de los cuatro, pero hay que guardarlo seco, en el horno.
+cierre | ¿Cuál es tu favorito? Comenta. Estamos activos.
