@@ -1,1 +1,69 @@
-window.TIMING={"shots": [{"key": "hook", "text": "Tu arco de soldar está más caliente… que la superficie del sol.", "start": 0.15, "end": 4.47, "words": 12}, {"key": "cafe", "text": "Mira, un café caliente anda por los setenta grados.", "start": 4.77, "end": 8.01, "words": 9}, {"key": "horno", "text": "El horno de tu casa llega a doscientos cincuenta.", "start": 8.31, "end": 11.55, "words": 9}, {"key": "lava", "text": "La lava de un volcán, más de mil grados.", "start": 11.85, "end": 15.09, "words": 9}, {"key": "acero", "text": "El acero se derrite cerca de los mil quinientos.", "start": 15.39, "end": 18.63, "words": 9}, {"key": "sol", "text": "La superficie del sol, unos cinco mil quinientos grados.", "start": 18.93, "end": 22.17, "words": 9}, {"key": "arco", "text": "¿Y el centro del arco de soldar? Puede pasar de los siete mil grados.", "start": 22.47, "end": 27.51, "words": 14}, {"key": "careta", "text": "Por eso esa luz te quema los ojos, y la careta no es opcional.", "start": 27.81, "end": 32.85, "words": 14}, {"key": "cierre", "text": "¿Sabías que el arco estaba más caliente que el sol? Comenta. Estamos activos.", "start": 33.15, "end": 37.83, "words": 13}], "duration": 38.53}
+window.TIMING={
+ "fps": 30,
+ "duration": 39.09,
+ "shots": [
+  {
+   "key": "hook",
+   "start": 0.15,
+   "end": 3.946,
+   "words": 12,
+   "text": "Tu arco de soldar está más caliente… que la superficie del sol."
+  },
+  {
+   "key": "cafe",
+   "start": 4.224,
+   "end": 8.196,
+   "words": 9,
+   "text": "Mira, un café caliente anda por los setenta grados."
+  },
+  {
+   "key": "horno",
+   "start": 8.474,
+   "end": 11.724,
+   "words": 9,
+   "text": "El horno de tu casa llega a doscientos cincuenta."
+  },
+  {
+   "key": "lava",
+   "start": 12.002,
+   "end": 15.715,
+   "words": 9,
+   "text": "La lava de un volcán, más de mil grados."
+  },
+  {
+   "key": "acero",
+   "start": 15.993,
+   "end": 18.669,
+   "words": 9,
+   "text": "El acero se derrite cerca de los mil quinientos."
+  },
+  {
+   "key": "sol",
+   "start": 18.946,
+   "end": 23.456,
+   "words": 9,
+   "text": "La superficie del sol, unos cinco mil quinientos grados."
+  },
+  {
+   "key": "arco",
+   "start": 23.733,
+   "end": 28.502,
+   "words": 14,
+   "text": "¿Y el centro del arco de soldar? Puede pasar de los siete mil grados."
+  },
+  {
+   "key": "careta",
+   "start": 28.78,
+   "end": 33.048,
+   "words": 14,
+   "text": "Por eso esa luz te quema los ojos, y la careta no es opcional."
+  },
+  {
+   "key": "cierre",
+   "start": 33.326,
+   "end": 38.335,
+   "words": 13,
+   "text": "¿Sabías que el arco estaba más caliente que el sol? Comenta. Estamos activos."
+  }
+ ]
+}

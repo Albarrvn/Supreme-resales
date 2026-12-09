@@ -394,7 +394,7 @@ function render(t) {
     over += bubble(600, 420, pop(t, T.cierre + .1), '¿SABÍAS ESTO?');
     over += `<g transform="translate(790 980)">${arcG(0, 0, .7, t)}</g>`;
     over += pill(790, 1300, pop(t, W('cierre', 9)), 'COMENTA', '#14162D', 60);
-    const wp = pop(t, W('cierre', 10)); if (wp > 0) over += `<g transform="translate(700 1440) scale(${wp * (1 + .05 * Math.sin(t * 12))}) rotate(-5)">${txt(0, 0, '¡ESTAMOS ACTIVOS!', 66, '#38E1FF', 'middle', `stroke="${O}" stroke-width="14" paint-order="stroke"`)}</g>`;
+    const wp = pop(t, W('cierre', 10)); if (wp > 0) over += `<g transform="translate(640 1440) scale(${wp * (1 + .05 * Math.sin(t * 12))}) rotate(-5)">${txt(0, 0, '¡ESTAMOS ACTIVOS!', 66, '#38E1FF', 'middle', `stroke="${O}" stroke-width="14" paint-order="stroke"`)}</g>`;
   }
   let svg = DEFS + `<g transform="translate(${sh} 0)">${bg}${over}</g>`;
   svg += `<text x="1040" y="64" font-size="30" fill="#fff" text-anchor="end" stroke="${O}" stroke-width="6" paint-order="stroke">@gab.albarran</text>`;
