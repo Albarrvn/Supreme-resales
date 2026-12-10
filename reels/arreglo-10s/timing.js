@@ -1,1 +1,55 @@
-window.TIMING={"shots": [{"key": "hook", "text": "¿Tu cordón sale así? Te lo arreglo en diez segundos. Cada uno.", "start": 0.15, "end": 4.47, "words": 12}, {"key": "poros", "text": "Huequitos en el cordón: porosidad. Limpia la pieza, revisa el gas o que el electrodo esté seco, y no sueldes con viento.", "start": 4.77, "end": 12.69, "words": 22}, {"key": "socav", "text": "Una zanja al lado del cordón: socavado. Baja el amperaje y para un segundito en cada borde.", "start": 12.99, "end": 19.11, "words": 17}, {"key": "salp", "text": "Bolitas de metal por todos lados: salpicadura. Arco más corto y amperaje correcto.", "start": 19.41, "end": 24.09, "words": 13}, {"key": "gordo", "text": "Cordón alto y gordito que no se pega: le falta calor. Sube el amperaje o ve más despacio.", "start": 24.39, "end": 30.87, "words": 18}, {"key": "fino", "text": "Cordón finito y estirado: vas muy rápido. Baja la velocidad y deja que el charco se forme.", "start": 31.17, "end": 37.29, "words": 17}, {"key": "cierre", "text": "¿Cuál de estos te pasa más? Comenta. Estamos activos.", "start": 37.59, "end": 40.83, "words": 9}], "duration": 41.53}
+window.TIMING={
+ "fps": 30,
+ "duration": 40.61,
+ "shots": [
+  {
+   "key": "hook",
+   "start": 0.15,
+   "end": 4.594,
+   "words": 12,
+   "text": "¿Tu cordón sale así? Te lo arreglo en diez segundos. Cada uno."
+  },
+  {
+   "key": "poros",
+   "start": 4.872,
+   "end": 12.826,
+   "words": 22,
+   "text": "Huequitos en el cordón: porosidad. Limpia la pieza, revisa el gas o que el electrodo esté seco, y no sueldes con viento."
+  },
+  {
+   "key": "socav",
+   "start": 13.104,
+   "end": 18.196,
+   "words": 17,
+   "text": "Una zanja al lado del cordón: socavado. Baja el amperaje y para un segundito en cada borde."
+  },
+  {
+   "key": "salp",
+   "start": 18.474,
+   "end": 24.261,
+   "words": 13,
+   "text": "Bolitas de metal por todos lados: salpicadura. Arco más corto y amperaje correcto."
+  },
+  {
+   "key": "gordo",
+   "start": 24.539,
+   "end": 30.141,
+   "words": 18,
+   "text": "Cordón alto y gordito que no se pega: le falta calor. Sube el amperaje o ve más despacio."
+  },
+  {
+   "key": "fino",
+   "start": 30.419,
+   "end": 35.956,
+   "words": 17,
+   "text": "Cordón finito y estirado: vas muy rápido. Baja la velocidad y deja que el charco se forme."
+  },
+  {
+   "key": "cierre",
+   "start": 36.233,
+   "end": 39.863,
+   "words": 9,
+   "text": "¿Cuál de estos te pasa más? Comenta. Estamos activos."
+  }
+ ]
+}
