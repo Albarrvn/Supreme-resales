@@ -1,0 +1,7 @@
+hook | ¿Tu cordón sale así? Te lo arreglo en diez segundos. Cada uno.
+poros | Huequitos en el cordón: porosidad. Limpia la pieza, revisa el gas o que el electrodo esté seco, y no sueldes con viento.
+socav | Una zanja al lado del cordón: socavado. Baja el amperaje y para un segundito en cada borde.
+salp | Bolitas de metal por todos lados: salpicadura. Arco más corto y amperaje correcto.
+gordo | Cordón alto y gordito que no se pega: le falta calor. Sube el amperaje o ve más despacio.
+fino | Cordón finito y estirado: vas muy rápido. Baja la velocidad y deja que el charco se forme.
+cierre | ¿Cuál de estos te pasa más? Comenta. Estamos activos.

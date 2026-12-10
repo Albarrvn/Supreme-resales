@@ -1,0 +1,8 @@
+hook | ¡Mentira! Más amperaje no es soldadura más fuerte. Y te lo voy a probar.
+mito | Mucha gente sube la máquina al máximo pensando que así penetra más y aguanta más.
+mucho | Pero con amperaje de más, el charco se pone loco. Quemas la pieza, salpica pa' todos lados y se come los bordes.
+socav | Eso se llama socavado: una zanja al lado del cordón. Y ahí es donde la pieza se puede romper.
+poco | Y con amperaje de menos, el cordón queda encima, gordito y sin fundirse. Se ve fuerte, pero se despega.
+bien | La soldadura fuerte es la del amperaje correcto: buena fusión, bordes limpios y cordón parejo.
+regla | Mira la caja del electrodo. Ahí te dice el rango de amperaje. Empieza en el medio y ajusta.
+cierre | ¿Tú a cuánto le pones al setenta dieciocho de un octavo? Comenta. Estamos activos.

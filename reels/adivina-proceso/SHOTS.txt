@@ -1,0 +1,8 @@
+hook | ¿MIG, TIG o electrodo? Solo los soldadores de verdad aciertan los tres. Vamos a ver.
+c1 | Cordón número uno. Mira las ondas y la capa encima. ¿Qué proceso es?
+r1 | ¡Electrodo! Esa capa es la escoria. De estos tres, solo el electrodo deja escoria así.
+c2 | Cordón número dos. Ondas finitas, como monedas apiladas, y colores dorados y azules. ¿Cuál es?
+r2 | ¡TIG! Las monedas perfectas y los colores del calor son marca de TIG. Lento, pero bonito.
+c3 | Y el último. Cordón parejo, sin escoria, con salpicaduritas alrededor. ¿Qué es?
+r3 | ¡MIG! Rápido, sin escoria, pero con salpicaduritas. El rey de la producción.
+cierre | ¿Cuántas acertaste? ¿Una, dos o las tres? Comenta. Estamos activos.
