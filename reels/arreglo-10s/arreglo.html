@@ -408,7 +408,7 @@ const D = {
 };
 function timer(x, y, t, a, b, col) { const q = clamp((t - a) / (b - a), 0, 1), n = Math.max(0, 10 - Math.floor(q * 10)), f = q * 10 % 1;
   return g(x, y, 1 + .12 * (1 - eOut(clamp(f * 4, 0, 1))) * (q < 1), `<circle r="78" fill="${BG}"/><circle r="78" fill="none" stroke="#2E3266" stroke-width="12"/><circle r="78" fill="none" stroke="${col}" stroke-width="12" stroke-linecap="round" stroke-dasharray="${490 * (1 - q)} 520" transform="rotate(-90)"/>${mt(0, 26, n + 's', 70, col)}`); }
-function defect(t, k) { const d = D[k], t0 = T[k], c = ACC[k], fixT = W(k, d.fx[d.fx.length - 1][1]) + .6, fixed = eIO(lin(t, fixT, fixT + .5)); let s = '';
+function defect(t, k) { const d = D[k], t0 = T[k], c = ACC[k], fixT = Math.min(W(k, d.fx[d.fx.length - 1][1]) + .6, SH[k].end - .55), fixed = eIO(lin(t, fixT, fixT + .5)); let s = '';
   s += g(170, 240, pop(t, t0 + .05), `<rect x="-90" y="-60" width="180" height="120" rx="30" fill="${c}"/>${mt(0, 25, d.n + '/5', 64, INK)}`);
   s += timer(900, 240, t, t0, T[KEYS[KEYS.indexOf(k) + 1]], c);
   const pp = pop(t, t0 + .12); s += g(540, 620, pp, `<g transform="translate(-540 -620)">${plate(90, 420, 900, 400)}<clipPath id="bad${d.n}"><rect x="${90 + 900 * fixed}" y="400" width="${920 * (1 - fixed) + 20}" height="440"/></clipPath><clipPath id="gd${d.n}"><rect x="70" y="400" width="${20 + 900 * fixed}" height="440"/></clipPath>

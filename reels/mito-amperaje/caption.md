@@ -1,7 +1,7 @@
 # El mito del amperaje alto
 
 **Título (YouTube Shorts):** ¿Más amperaje = más fuerte? ¡MENTIRA! ⚡ #soldadura #shorts #welding
-**Miniatura:** MÁS AMPERAJE ≠ MÁS FUERTE
+**Miniatura:** ¿MÁS AMPERAJE = MÁS FUERTE?
 
 **Caption (Instagram):**
 ¡Mentira! Más amperaje NO es soldadura más fuerte. ⚡❌

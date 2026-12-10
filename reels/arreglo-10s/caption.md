@@ -1,7 +1,7 @@
 # Arreglo en 10 segundos
 
 **Título (YouTube Shorts):** 5 defectos de soldadura y cómo arreglarlos en 10 segundos ⏱️ #soldadura #shorts #welding
-**Miniatura:** ¿TU CORDÓN SALE ASÍ? · ARREGLO EN 10 SEG
+**Miniatura:** ARREGLO EN 10 SEGUNDOS
 
 **Caption (Instagram):**
 ¿Tu cordón sale así? Te lo arreglo en 10 segundos. Cada uno. ⏱️🔥

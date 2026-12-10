@@ -1,7 +1,7 @@
 # Adivina el proceso por el cordón
 
 **Título (YouTube Shorts):** ¿MIG, TIG o ELECTRODO? Adivina por el cordón 🔥 Solo los de verdad aciertan los 3 #soldadura #shorts #welding
-**Miniatura:** ¿MIG, TIG O ELECTRODO? · ADIVINA
+**Miniatura:** ADIVINA ¿CUÁL ES CUÁL?
 
 **Caption (Instagram):**
 ¿MIG, TIG o electrodo? 👀 Solo los soldadores de verdad aciertan los 3.
