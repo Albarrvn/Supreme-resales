@@ -394,7 +394,7 @@ function render(t) {
   if (k === 'hook') {
     const ps = 1 + .25 * (1 - eOut(lin(t, 0, .3)));
     top += `<g transform="translate(540 230) scale(${ps})">${bt(0, 0, '¿SABES LEER', 92, LN)}${bt(0, 105, 'ESTE SÍMBOLO?', 92, YL)}</g>`;
-    [[FX, RY + 30], [RX0, RY], [RX0 + 40, RY - 110], [FX - 85, RY + 40], [RX1 + 30, RY]].forEach(([x, y], i) => { const p = pop(t, W('hook', 6) + i * .1); if (p > 0) o += `<g transform="translate(${x + 40} ${y - 60}) scale(${p})"><circle r="34" fill="${RD}"/>${bt(0, 16, '?', 46, '#fff')}</g>`; });
+    [[FX, RY + 30], [RX0, RY], [RX0 + 40, RY - 110], [FX - 85, RY + 40], [RX1 - 60, RY]].forEach(([x, y], i) => { const p = pop(t, W('hook', 6) + i * .1); if (p > 0) o += `<g transform="translate(${x + 40} ${y - 60}) scale(${p})"><circle r="34" fill="${RD}"/>${bt(0, 16, '?', 46, '#fff')}</g>`; });
     o += note(540, 1260, 'TE LO EXPLICO EN 1 MINUTO', pop(t, W('hook', 11)), YL, 42);
   } else if (k === 'linea') {
     o += note(630, 1140, 'LÍNEA DE REFERENCIA', lin(t, W('linea', 4), W('linea', 4) + .4), YL, 40, 630, RY + 6);
@@ -420,10 +420,10 @@ function render(t) {
     o += note(700, 1200, 'SOLDADURA DE CAMPO', lin(t, W('bandera', 4), W('bandera', 4) + .4), YL, 42, RX0 + 50, RY - 105);
   } else {
     top += `<g transform="translate(540 230) scale(${pop(t, T.cierre + .05)})">${bt(0, 0, '¿MÁS SÍMBOLOS?', 92, YL)}</g>`;
-    o += note(540, 1260, 'COMENTA', pop(t, W('cierre', 6)), YL, 70);
-    const wp = pop(t, W('cierre', 7)); if (wp > 0) o += `<g transform="translate(540 1440) scale(${wp * (1 + .04 * Math.sin(t * 12))}) rotate(-4)">${bt(0, 0, '¡ESTAMOS ACTIVOS!', 80, CYN)}</g>`;
+    o += note(540, 1170, 'COMENTA', pop(t, W('cierre', 6)), YL, 70);
+    const wp = pop(t, W('cierre', 7)); if (wp > 0) o += `<g transform="translate(540 1320) scale(${wp * (1 + .04 * Math.sin(t * 12))}) rotate(-4)">${bt(0, 0, '¡ESTAMOS ACTIVOS!', 68, CYN)}</g>`;
   }
-  s += `<g transform="translate(540 ${830 + drift}) scale(1.18) translate(-540 -700)">${o}</g>` + top + scan(t) + caption(t) + `<text x="1030" y="90" font-size="30" fill="#fff" opacity=".8" text-anchor="end" font-weight="800">@gab.albarran</text>`;
+  s += `<g transform="translate(540 ${830 + drift}) scale(1.18) translate(-540 -700)">${o}</g>` + top + scan(t) + caption(t).replace('<text ', '<text word-spacing="22" ') + `<text x="1030" y="90" font-size="30" fill="#fff" opacity=".8" text-anchor="end" font-weight="800">@gab.albarran</text>`;
   document.getElementById('s').innerHTML = s;
 }
 window.render = render; render(0);
