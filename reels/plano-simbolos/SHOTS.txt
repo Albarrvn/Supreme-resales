@@ -1,0 +1,8 @@
+hook | Si no sabes leer este símbolo, estás perdido en el plano. Te lo explico en un minuto.
+linea | Todo empieza con una línea recta: la línea de referencia. Y una flecha que apunta a la junta.
+abajo | Si el símbolo va debajo de la línea, se suelda del lado de la flecha.
+arriba | Si va encima, se suelda del otro lado. Y si va en los dos, se suelda por ambos lados.
+filete | Este triangulito es un filete. El número a la izquierda es el tamaño: un cuarto de pulgada.
+circulo | Un círculo en la esquina quiere decir: suelda todo alrededor.
+bandera | Y la banderita quiere decir que esa soldadura se hace en el campo, no en el taller.
+cierre | ¿Quieres que te explique más símbolos? Comenta. Estamos activos.
