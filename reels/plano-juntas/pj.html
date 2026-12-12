@@ -376,7 +376,7 @@ function tag(n, t, a) { const p = pop(t, a); return p > 0 ? `<g transform="trans
 // one joint shot: big drawing + name + description notes + arc running along the weld
 function jointShot(t, k, i, name, draw, desc, ai) {
   const p = P0(t, T[k] + .15, .9), wd = P0(t, W(k, 2), 1.4);
-  let o = `<g transform="translate(540 640) scale(1.3) translate(-540 -640)">${draw(p, wd)}</g>`, top = tag(String(i + 1), t, T[k] + .05);
+  let o = `<g transform="translate(540 640) scale(1.1) translate(-540 -640)">${draw(p, wd)}</g>`, top = tag(String(i + 1), t, T[k] + .05);
   top += `<g transform="translate(600 250)">${bt(0, 0, name, 96, LN)}</g>`;
   o += desc(t);
   return [o, top]; }
@@ -385,7 +385,7 @@ function render(t) {
   const k = cur(t); let o = '', top = '';
   if (k === 'hook') {
     top += title2(t, 'LAS 5 JUNTAS', 'QUE DEBES SABER');
-    [[290, 470], [790, 470], [290, 800], [790, 800], [540, 1100]].forEach(([x, y], i) => { const a = -.25 + i * .12; o += icon(i, x, y, 1.05, P0(t, a, .5), P0(t, a + .4, .4), 0);
+    [[290, 470], [790, 470], [290, 800], [790, 800], [540, 1100]].forEach(([x, y], i) => { const a = -.5 + i * .1; o += icon(i, x, y, 1.05, P0(t, a, .5), P0(t, a + .4, .4), 0);
       const q = pop(t, W('hook', 8) + i * .08); if (q > 0) o += `<g transform="translate(${x + 120} ${y - 90}) scale(${q})"><circle r="30" fill="${RD}"/>${bt(0, 14, '?', 40, '#fff')}</g>`; });
   } else if (k === 'tope') {
     [o, top] = jointShot(t, k, 0, 'A TOPE', (p, w) => pl(160, 620, 360, 90, p) + pl(560, 620, 360, 90, p) + wf(`520,620 560,620 560,710 520,710`, w) + dr('M540 560 L540 780', P0(t, W(k, 6), .5), CYN, 4),
