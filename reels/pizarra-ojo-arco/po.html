@@ -369,7 +369,7 @@ const cur = t => KEYS.reduce((a, x) => t >= T[x] ? x : a, KEYS[0]);
 // red/black label box that pops in
 function box(x, y, s, p, bg = RDm, size = 88, rot = -4) { if (p <= 0) return ''; const w = tw(s, size) * .98 + 80; return `<g transform="translate(${x} ${y}) scale(${p}) rotate(${rot})"><rect x="${-w / 2}" y="${-size * .9}" width="${w}" height="${size * 1.55}" rx="18" fill="${bg}"/><text x="0" y="${size * .32}" font-size="${size}" fill="#fff" text-anchor="middle" font-weight="900">${esc(s)}</text></g>`; }
 // standard close: question in two lines + COMENTA + ESTAMOS ACTIVOS (word idx of "Comenta.")
-function closer(t, l1, l2, wc) { return hw(540, 340, l1, 92, D(t, T.cierre + .05, .5)) + hw(540, 470, l2, 104, D(t, T.cierre + .4, .5), RDm) + box(540, 1240, 'COMENTA', pop(t, W('cierre', wc)), MK, 88, -3) + hw(540, 1440, '¡ESTAMOS ACTIVOS!', 76, D(t, W('cierre', wc + 1), .6), BLm, 'middle', -3); }
+function closer(t, l1, l2, wc) { return hw(540, 340, l1, Math.min(92, 880 / (l1.length * .7)), D(t, T.cierre + .05, .5)) + hw(540, 470, l2, Math.min(104, 880 / (l2.length * .7)), D(t, T.cierre + .4, .5), RDm) + box(540, 1240, 'COMENTA', pop(t, W('cierre', wc)), MK, 88, -3) + hw(540, 1440, '¡ESTAMOS ACTIVOS!', 76, D(t, W('cierre', wc + 1), .6), BLm, 'middle', -3); }
 function show(t, o) {
   document.getElementById('s').innerHTML = board(t) + `<g transform="translate(540 1000) scale(1.1) translate(-540 -900)">${o}</g>` + wipe(t) + caption(t).replace('<text ', '<text word-spacing="22" ');
   // marker hand follows whatever is being drawn right now
@@ -427,12 +427,12 @@ function render(t) {
     o += stick(870, 1060, D(t, W('otros', 5), .6)) + `<g stroke-dasharray="18 14">${dr('M840 900 L600 1050', D(t, W('otros', 7), .4), RDm, 7)}</g>` + hw(870, 1250, 'EL QUE MIRA', 52, D(t, W('otros', 8), .5), RDm);
     o += dr('M120 500 L120 1100', D(t, W('otros', 10), .3), '#888', 16);
     o += `<g stroke-dasharray="18 14">${dr('M560 1030 L130 760 L540 520', D(t, W('otros', 13), .7), PU, 7)}</g>` + stick(600, 620, D(t, W('otros', 12), .5));
-    o += hw(600, 420, 'EL REFLEJO', 56, D(t, W('otros', 15), .5), PU);
+    o += hw(600, 420, 'EL REFLEJO', 56, D(t, W('otros', 13), .5), PU);
   } else if (k === 'arreglo') {
     o += hw(540, 300, 'LA SOLUCIÓN', 100, D(t, T.arreglo + .1, .6)) + dr('M230 330 q310 22 620 0', D(t, T.arreglo + .6, .4), RDm, 10);
     [['CARETA SIEMPRE', 2, 3], ['FILTRO CORRECTO', 4, 7], ['GAFAS DEBAJO', 9, 10]].forEach(([lab, a, b], i) => { const y = 560 + i * 220;
       o += dr(`M120 ${y - 80} L220 ${y - 80} L220 ${y + 20} L120 ${y + 20} Z`, D(t, W('arreglo', a) - .2, .4), MK, 9) + hw(270, y, lab, 66, D(t, W('arreglo', a), .7), MK, 'start') + dr(`M135 ${y - 30} L170 ${y + 5} L240 ${y - 110}`, D(t, W('arreglo', b) + .1, .35), GRm, 16); });
-    o += box(540, 1290, 'SI TE PASA: VE AL MÉDICO', pop(t, W('arreglo', 15)), BLm, 60, -2);
+    o += box(540, 1290, 'SI TE PASA: VE AL MÉDICO', pop(t, W('arreglo', 15)), BLm, 50, -2);
   } else {
     o += closer(t, '¿TE HA DADO', 'OJO DE ARCO?', 6) + eye(540, 850, 1.1, 1, 1, t);
   }

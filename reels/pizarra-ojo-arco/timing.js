@@ -1,1 +1,55 @@
-window.TIMING={"shots": [{"key": "hook", "text": "Soldaste un ratito sin careta, y a las tres de la mañana sientes arena en los ojos. Te explico por qué.", "start": 0.15, "end": 7.71, "words": 21}, {"key": "luz", "text": "El arco no solo da luz. Bota rayos ultravioleta que tú no ves.", "start": 8.01, "end": 12.69, "words": 13}, {"key": "quema", "text": "Esos rayos queman la capa de afuera del ojo, igualito que el sol quema la piel.", "start": 12.99, "end": 18.75, "words": 16}, {"key": "tarde", "text": "Y lo peor: no duele en el momento. Te pega horas después, de noche.", "start": 19.05, "end": 24.09, "words": 14}, {"key": "otros", "text": "Y ojo: también le pasa al que está mirando, y al que le llega el reflejo.", "start": 24.39, "end": 30.15, "words": 16}, {"key": "arreglo", "text": "La solución: careta siempre, con el filtro correcto, y gafas debajo. Y si te pasa, ve al médico.", "start": 30.45, "end": 36.93, "words": 18}, {"key": "cierre", "text": "¿Te ha dado ojo de arco? Comenta. Estamos activos.", "start": 37.23, "end": 40.47, "words": 9}], "duration": 41.17}
+window.TIMING={
+ "fps": 30,
+ "duration": 34.5,
+ "shots": [
+  {
+   "key": "hook",
+   "start": 0.15,
+   "end": 5.844,
+   "words": 21,
+   "text": "Soldaste un ratito sin careta, y a las tres de la mañana sientes arena en los ojos. Te explico por qué."
+  },
+  {
+   "key": "luz",
+   "start": 6.122,
+   "end": 10.104,
+   "words": 13,
+   "text": "El arco no solo da luz. Bota rayos ultravioleta que tú no ves."
+  },
+  {
+   "key": "quema",
+   "start": 10.381,
+   "end": 14.974,
+   "words": 16,
+   "text": "Esos rayos queman la capa de afuera del ojo, igualito que el sol quema la piel."
+  },
+  {
+   "key": "tarde",
+   "start": 15.252,
+   "end": 19.613,
+   "words": 14,
+   "text": "Y lo peor: no duele en el momento. Te pega horas después, de noche."
+  },
+  {
+   "key": "otros",
+   "start": 19.891,
+   "end": 23.363,
+   "words": 16,
+   "text": "Y ojo: también le pasa al que está mirando, y al que le llega el reflejo."
+  },
+  {
+   "key": "arreglo",
+   "start": 23.641,
+   "end": 30.196,
+   "words": 18,
+   "text": "La solución: careta siempre, con el filtro correcto, y gafas debajo. Y si te pasa, ve al médico."
+  },
+  {
+   "key": "cierre",
+   "start": 30.474,
+   "end": 33.752,
+   "words": 9,
+   "text": "¿Te ha dado ojo de arco? Comenta. Estamos activos."
+  }
+ ]
+}
