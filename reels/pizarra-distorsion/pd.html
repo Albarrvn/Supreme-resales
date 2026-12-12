@@ -369,7 +369,7 @@ const cur = t => KEYS.reduce((a, x) => t >= T[x] ? x : a, KEYS[0]);
 // red/black label box that pops in
 function box(x, y, s, p, bg = RDm, size = 88, rot = -4) { if (p <= 0) return ''; const w = tw(s, size) * .98 + 80; return `<g transform="translate(${x} ${y}) scale(${p}) rotate(${rot})"><rect x="${-w / 2}" y="${-size * .9}" width="${w}" height="${size * 1.55}" rx="18" fill="${bg}"/><text x="0" y="${size * .32}" font-size="${size}" fill="#fff" text-anchor="middle" font-weight="900">${esc(s)}</text></g>`; }
 // standard close: question in two lines + COMENTA + ESTAMOS ACTIVOS (word idx of "Comenta.")
-function closer(t, l1, l2, wc) { return hw(540, 340, l1, 92, D(t, T.cierre + .05, .5)) + hw(540, 470, l2, 104, D(t, T.cierre + .4, .5), RDm) + box(540, 1240, 'COMENTA', pop(t, W('cierre', wc)), MK, 88, -3) + hw(540, 1440, '¡ESTAMOS ACTIVOS!', 76, D(t, W('cierre', wc + 1), .6), BLm, 'middle', -3); }
+function closer(t, l1, l2, wc) { return hw(540, 340, l1, Math.min(92, 880 / (l1.length * .7)), D(t, T.cierre + .05, .5)) + hw(540, 470, l2, Math.min(104, 880 / (l2.length * .7)), D(t, T.cierre + .4, .5), RDm) + box(540, 1240, 'COMENTA', pop(t, W('cierre', wc)), MK, 88, -3) + hw(540, 1440, '¡ESTAMOS ACTIVOS!', 76, D(t, W('cierre', wc + 1), .6), BLm, 'middle', -3); }
 function show(t, o) {
   document.getElementById('s').innerHTML = board(t) + `<g transform="translate(540 1000) scale(1.1) translate(-540 -900)">${o}</g>` + wipe(t) + caption(t).replace('<text ', '<text word-spacing="22" ');
   // marker hand follows whatever is being drawn right now
@@ -402,7 +402,7 @@ function render(t) {
     const col = cool > .3 ? BLm : hot > .1 ? RDm : MK;
     o += `<rect x="${540 - L}" y="660" width="${2 * L}" height="90" rx="12" fill="none" stroke="${col}" stroke-width="10"/>`;
     if (hot > 0 && cool < .5) o += flame(450, 880, D(t, W('calor', 1), .5)) + flame(560, 880, D(t, W('calor', 1) + .2, .5)) + flame(670, 880, D(t, W('calor', 1) + .4, .5));
-    o += hw(540, 420, 'CALIENTE', 80, D(t, W('calor', 1), .5), RDm);
+    o += t < W('calor', 7) ? hw(540, 420, 'CALIENTE', 80, D(t, W('calor', 1), .5), RDm) : hw(540, 420, 'SE ENFRÍA', 80, D(t, W('calor', 7), .5), BLm);
     if (t < W('calor', 7)) o += arrow(540 - L + 60, 560, 540 - L - 80, 560, D(t, W('calor', 4), .4), RDm) + arrow(540 + L - 60, 560, 540 + L + 80, 560, D(t, W('calor', 4), .4), RDm) + hw(540, 1140, 'SE ESTIRA', 84, D(t, W('calor', 5), .5), RDm);
     else { o += arrow(540 - L - 140, 560, 540 - L + 20, 560, D(t, W('calor', 9), .4), BLm) + arrow(540 + L + 140, 560, 540 + L - 20, 560, D(t, W('calor', 9), .4), BLm) + hw(540, 1140, 'SE ENCOGE', 84, D(t, W('calor', 10), .5), BLm); }
   } else if (k === 'cordon') {
