@@ -388,25 +388,25 @@ function render(t) {
     o += dr('M160 760 L920 760', P0(t, S0(k) + .1, .5), LN, 5) + plate(220, 690, 300, 70, P0(t, S0(k) + .3, .6)) + plate(560, 690, 300, 70, P0(t, S0(k) + .3, .6));
     for (let x = 180; x < 920; x += 40) o += P0(t, S0(k) + .1, .5) >= 1 ? `<path d="M${x} 760 l-20 26" stroke="${LN}" stroke-width="3" opacity=".5"/>` : '';
     const b = lin(t, W(k, 9), W(k, 13)); o += bead(540, 685, 540, 685, b > 0 ? 1 : 0); if (b > 0 && b < 1) o += elec(540, 680, 80, t); else if (b >= 1) o += elec(540, 600, 80, t, 0);
-    top += note(540, 500, 'PLANA', P0(t, W(k, 3), .4), YL, 60) + note(300, 1150, 'EN LA MESA', P0(t, W(k, 7), .4), CYN, 40) + note(780, 1150, 'DESDE ARRIBA ↓', P0(t, W(k, 11), .4), CYN, 40);
+    top += note(540, 1020, 'PLANA', P0(t, W(k, 3), .4), YL, 60) + note(300, 1150, 'EN LA MESA', P0(t, W(k, 7), .4), CYN, 40) + note(780, 1150, 'DESDE ARRIBA ↓', P0(t, W(k, 11), .4), CYN, 40);
     const e = pop(t, W(k, 14)); if (e > 0) top += `<g transform="translate(540 1350) scale(${e}) rotate(-4)"><rect x="-260" y="-60" width="520" height="100" rx="12" fill="#2EC27E"/>${bt(0, 12, 'LA MÁS FÁCIL', 54, '#fff')}</g>`;
   } else if (k === 'dos') {
     top += tag('2G', t, S0(k));
     o += plate(240, 360, 600, 230, P0(t, S0(k) + .2, .6)) + plate(240, 610, 600, 230, P0(t, S0(k) + .2, .6));
     const b = lin(t, W(k, 8), W(k, 12) + .3); o += bead(260, 600, 820, 600, b); if (b > 0 && b < 1) o += elec(mix(260, 820, b), 600, 15, t);
-    top += note(540, 500, 'HORIZONTAL', P0(t, W(k, 3), .4), YL, 60) + note(300, 1250, 'PLANCHA PARADA', P0(t, W(k, 6), .4), CYN, 40) + note(780, 1250, 'CORDÓN DE LADO →', P0(t, W(k, 10), .4), CYN, 40);
+    top += note(540, 1110, 'HORIZONTAL', P0(t, W(k, 3), .4), YL, 60) + note(310, 1250, 'PLANCHA PARADA', P0(t, W(k, 6), .4), CYN, 40) + note(790, 1250, 'CORDÓN DE LADO →', P0(t, W(k, 10), .4), CYN, 40);
   } else if (k === 'tres') {
     top += tag('3G', t, S0(k));
     o += plate(260, 340, 270, 560, P0(t, S0(k) + .2, .6)) + plate(550, 340, 270, 560, P0(t, S0(k) + .2, .6));
     const b = lin(t, W(k, 4), W(k, 9)); o += bead(540, 890, 540, 350, b); if (b > 0 && b < 1) o += elec(540, mix(890, 350, b), 25, t);
-    top += note(540, 500, 'VERTICAL', P0(t, W(k, 3), .4), YL, 60) + note(820, 1250, 'ABAJO → ARRIBA ↑', P0(t, W(k, 6), .4), CYN, 40);
-    const g = P0(t, W(k, 10), .4); if (g > 0) top += `<g opacity="${g}" transform="translate(150 ${1000 + 30 * Math.sin(t * 4)})"><path d="M0 -150 L0 120 M-40 70 L0 120 L40 70" stroke="${RD}" stroke-width="14" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>` + note(220, 1250, 'GRAVEDAD', g, RD, 40);
+    top += note(540, 1150, 'VERTICAL', P0(t, W(k, 3), .4), YL, 60) + note(760, 1290, 'ABAJO → ARRIBA ↑', P0(t, W(k, 6), .4), CYN, 40);
+    const g = P0(t, W(k, 10), .4); if (g > 0) top += `<g opacity="${g}" transform="translate(150 ${1000 + 30 * Math.sin(t * 4)})"><path d="M0 -150 L0 120 M-40 70 L0 120 L40 70" stroke="${RD}" stroke-width="14" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>` + note(240, 1290, 'GRAVEDAD', g, RD, 40);
   } else if (k === 'cuatro') {
     top += tag('4G', t, S0(k));
     o += dr('M160 420 L920 420', P0(t, S0(k) + .1, .5), LN, 5) + plate(220, 430, 300, 70, P0(t, S0(k) + .3, .6)) + plate(560, 430, 300, 70, P0(t, S0(k) + .3, .6));
     for (let x = 180; x < 920; x += 40) o += P0(t, S0(k) + .1, .5) >= 1 ? `<path d="M${x} 420 l-20 -26" stroke="${LN}" stroke-width="3" opacity=".5"/>` : '';
     if (t > W(k, 4)) o += bead(540, 505, 540, 505, 1) + elec(540, 512, -75, t) + (t > W(k, 10) ? sparks(540, 515, t, 1, 16) : '');
-    top += note(540, 1270, 'SOBRECABEZA', P0(t, W(k, 3), .4), YL, 60) + note(780, 500, 'ARRIBA DE TI ↑', P0(t, W(k, 6), .4), CYN, 38);
+    top += note(540, 1270, 'SOBRECABEZA', P0(t, W(k, 3), .4), YL, 60) + note(700, 560, 'ARRIBA DE TI ↑', P0(t, W(k, 6), .4), CYN, 38);
     const c = pop(t, W(k, 12)); if (c > 0) top += `<g transform="translate(540 1420) scale(${c}) rotate(-4)"><rect x="-280" y="-58" width="560" height="96" rx="12" fill="${RD}"/>${bt(0, 12, '¡TE CAEN ENCIMA!', 50, '#fff')}</g>`;
   } else if (k === 'letras') {
     const gp = P0(t, S0(k) + .1, .6), fp = P0(t, W(k, 7), .6);
