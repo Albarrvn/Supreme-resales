@@ -369,7 +369,7 @@ const cur = t => KEYS.reduce((a, x) => t >= T[x] ? x : a, KEYS[0]);
 // red/black label box that pops in
 function box(x, y, s, p, bg = RDm, size = 88, rot = -4) { if (p <= 0) return ''; const w = tw(s, size) * .98 + 80; return `<g transform="translate(${x} ${y}) scale(${p}) rotate(${rot})"><rect x="${-w / 2}" y="${-size * .9}" width="${w}" height="${size * 1.55}" rx="18" fill="${bg}"/><text x="0" y="${size * .32}" font-size="${size}" fill="#fff" text-anchor="middle" font-weight="900">${esc(s)}</text></g>`; }
 // standard close: question in two lines + COMENTA + ESTAMOS ACTIVOS (word idx of "Comenta.")
-function closer(t, l1, l2, wc) { return hw(540, 340, l1, 92, D(t, T.cierre + .05, .5)) + hw(540, 470, l2, 104, D(t, T.cierre + .4, .5), RDm) + box(540, 1240, 'COMENTA', pop(t, W('cierre', wc)), MK, 88, -3) + hw(540, 1440, '¡ESTAMOS ACTIVOS!', 76, D(t, W('cierre', wc + 1), .6), BLm, 'middle', -3); }
+function closer(t, l1, l2, wc) { return hw(540, 340, l1, Math.min(92, 880 / (l1.length * .7)), D(t, T.cierre + .05, .5)) + hw(540, 470, l2, Math.min(104, 880 / (l2.length * .7)), D(t, T.cierre + .4, .5), RDm) + box(540, 1240, 'COMENTA', pop(t, W('cierre', wc)), MK, 88, -3) + hw(540, 1440, '¡ESTAMOS ACTIVOS!', 76, D(t, W('cierre', wc + 1), .6), BLm, 'middle', -3); }
 function show(t, o) {
   document.getElementById('s').innerHTML = board(t) + `<g transform="translate(540 1000) scale(1.1) translate(-540 -900)">${o}</g>` + wipe(t) + caption(t).replace('<text ', '<text word-spacing="22" ');
   // marker hand follows whatever is being drawn right now
@@ -386,7 +386,7 @@ function thermo(x, y, lvl, p) { return dr(`M${x - 18} ${y} L${x - 18} ${y - 260}
 function render(t) {
   CLIP = 0; const k = cur(t); let o = '';
   if (k === 'hook') {
-    o += `<g transform="translate(${shake(t, 0, 10, .35)} 0)">${hw(540, 260, '¿SE TE RAJÓ', 100, 1)}${hw(540, 380, 'LA SOLDADURA?', 104, 1, RDm)}</g>`;
+    o += `<g transform="translate(${shake(t, 0, 10, .35)} 0)">${hw(540, 260, '¿SE TE RAJÓ', 100, 1)}${hw(540, 380, 'LA SOLDADURA?', 94, 1, RDm)}</g>`;
     o += section(540, 820, 1, [], 0) + crack(540, 790, Math.min(1, .4 + D(t, 0, .5)), 1.3);
     o += ring(540, 760, 210, D(t, W('hook', 2), .5), RDm, 10);
     const m = D(t, W('hook', 5), .6); o += hw(540, 1160, 'MALA SUERTE', 70, m) + dr('M300 1135 L780 1135', D(t, W('hook', 7), .3), RDm, 12);
@@ -403,7 +403,7 @@ function render(t) {
     o += flame(380, 1130, D(t, W('precalentar', 5), .5)) + flame(540, 1130, D(t, W('precalentar', 5) + .15, .5)) + flame(700, 1130, D(t, W('precalentar', 5) + .3, .5));
     if (h > 0) o += `<rect x="146" y="726" width="788" height="228" fill="${RDm}" opacity="${.18 * h}"/>`;
     o += thermo(880, 600, .15 + .7 * h, D(t, T.precalentar + .2, .5)) + hw(330, 560, 'PIEZA GRUESA', 64, D(t, W('precalentar', 3), .5));
-    o += box(540, 1350, 'PRECALIENTA', pop(t, W('precalentar', 6)), RDm, 90) + hw(540, 1500, 'ANTES DE SOLDAR', 56, D(t, W('precalentar', 7), .6), BLm);
+    o += box(540, 1290, 'PRECALIENTA', pop(t, W('precalentar', 6)), RDm, 90) + hw(540, 1440, 'ANTES DE SOLDAR', 56, D(t, W('precalentar', 7), .6), BLm);
   } else if (k === 'hidrogeno') {
     o += num('2', t, T.hidrogeno) + hw(620, 330, 'HIDRÓGENO', 88, D(t, W('hidrogeno', 1), .6), BLm);
     o += dr('M160 480 L430 760', D(t, W('hidrogeno', 2), .6), MK, 30) + dr('M160 480 L430 760', D(t, W('hidrogeno', 2), .6), BD, 16);
@@ -411,7 +411,7 @@ function render(t) {
     o += section(620, 1000, D(t, W('hidrogeno', 6), .6), [], 0);
     const m = lin(t, W('hidrogeno', 8), W('hidrogeno', 12));
     if (m > 0) for (let i = 0; i < 6; i++) { const x = mix(440, 560 + (i % 3) * 40, m), y = mix(800, 900 + Math.floor(i / 3) * 60, m); o += hw(x + i * 6, y, 'H', 40, 1, BLm); }
-    o += crack(640, 990, D(t, W('hidrogeno', 15), .5), .8) + box(620, 1330, 'LO RAJA DESDE ADENTRO', pop(t, W('hidrogeno', 17)), RDm, 54);
+    o += crack(640, 990, D(t, W('hidrogeno', 15), .5), .8) + box(540, 1330, 'LO RAJA DESDE ADENTRO', pop(t, W('hidrogeno', 17)), RDm, 50);
   } else if (k === 'horno') {
     o += dr('M220 520 L860 520 L860 1060 L220 1060 Z M260 560 L820 560 L820 980 L260 980 Z M760 1020 l40 0', D(t, T.horno + .1, .8), MK, 10);
     for (let i = 0; i < 6; i++) o += dr(`M${330 + i * 85} 640 L${330 + i * 85} 920`, D(t, T.horno + .6 + i * .06, .3), MK, 16);
