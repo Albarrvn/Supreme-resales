@@ -1,0 +1,7 @@
+hook | Todo soldador se tiene que saber estas cinco juntas. ¿Cuántas te sabes tú?
+tope | Uno: a tope. Dos piezas de frente, en la misma línea.
+te | Dos: en T. Una pieza parada encima de la otra.
+esquina | Tres: de esquina. Las dos piezas forman una L.
+solape | Cuatro: de solape. Una pieza montada encima de la otra.
+borde | Cinco: de borde. Dos piezas paralelas, y se suelda la orilla.
+cierre | ¿Cuál es la que más sueldas tú? Comenta. Estamos activos.

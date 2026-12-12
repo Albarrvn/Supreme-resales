@@ -1,0 +1,15 @@
+import sys; sys.path.insert(0, '../_lemo')
+from sfx import *
+st = lambda k: S[k]['start']
+add(0, thud(), 1.2); add(0, crack(), .6); add(.03, ding(1568), .45)
+whooshes()
+add(.2, sweep(.6), .3); add(W('hook', 5), crack(), .7); add(W('hook', 6), thud(), .8); add(W('hook', 9), pop(), .6)
+add(W('calor', 1), hiss(1.4), .4); add(W('calor', 4), sweep(.4), .4); add(W('calor', 5), pop(), .6); add(W('calor', 9), sweep(.4), .4); add(W('calor', 10), pop(), .6)
+add(st('cordon') + .1, sweep(.8), .3); add(W('cordon', 7), sweep(.5), .4); add(W('cordon', 14), crack(), .6); add(W('cordon', 15), thud(), .9)
+add(st('puntos'), pop(), .7)
+for i in range(5): add(W('puntos', 1) + .15 + i * .14, crackle(.12), .5)
+add(W('puntos', 8), ding(1568), .5)
+add(st('alterna'), pop(), .7); add(W('alterna', 6), crackle(.6), .45); add(W('alterna', 8), crackle(.6), .45); add(W('alterna', 14), ding(1760), .5)
+add(st('contra'), pop(), .7); add(W('contra', 1), sweep(.7), .4); add(W('contra', 8), crackle(.8), .45); add(W('contra', 13), ding(2093), .55)
+add(st('cierre') + .05, sweep(.5), .3); add(W('cierre', 9), thud(), .9); add(W('cierre', 9), pop(), .7); add(W('cierre', 10), ding(2093), .6)
+write_mix()

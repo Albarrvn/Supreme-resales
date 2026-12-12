@@ -1,0 +1,7 @@
+hook | ¿Soldaste la pieza derechita y se te torció? Te lo dibujo.
+calor | Cuando calientas el metal, se estira. Cuando se enfría, se encoge.
+cordon | El cordón se enfría, se encoge, y jala las planchas hacia él. Por eso se doblan.
+puntos | Primero: puntéala bien antes de soldar, para que nada se mueva.
+alterna | Segundo: alterna los lados. Un pedazo aquí, otro allá, para que los jalones se cancelen.
+contra | Tercero: inclina la pieza al revés antes de soldar, y al encogerse queda derechita.
+cierre | ¿Qué truco usas tú pa' que no se tuerza? Comenta. Estamos activos.

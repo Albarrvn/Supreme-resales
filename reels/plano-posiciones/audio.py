@@ -1,0 +1,18 @@
+import sys; sys.path.insert(0, '../_lemo')
+from sfx import *
+st = lambda k: S[k]['start']
+add(0, thud(), 1.2); add(0, crack(), .6); add(.03, ding(1568), .45)
+whooshes()
+for w in (3, 5, 7, 10): add(W('hook', w), pop(), .7)
+add(W('hook', 17), thud(), .8); add(W('hook', 17) + .03, ding(1760), .4)
+for k in ('uno', 'dos', 'tres', 'cuatro'): add(st(k), thud(), .8); add(st(k) + .03, ding(1319), .4); add(W(k, 3), pop(), .6)
+add(W('uno', 9), crackle(1.6), .45); add(W('uno', 14), ding(2093), .5)
+add(W('dos', 8), crackle(2.2), .45); add(W('dos', 6), pop(), .5); add(W('dos', 10), pop(), .5)
+add(W('tres', 4), crackle(2.6), .45); add(W('tres', 10), thud(), .7)
+add(W('cuatro', 4), crackle(3.0), .5); add(W('cuatro', 10), crackle(1.8), .4); add(W('cuatro', 12), crack(), .6)
+add(W('letras', 4), pop(), .6); add(W('letras', 7), sweep(.5), .3)
+for i in range(4): add(W('letras', 11 + i * 2), pop(), .6)
+add(W('seis', 2), thud(), .9); add(W('seis', 4), sweep(.8), .3); add(W('seis', 7), pop(), .6); add(W('seis', 14), thud(), .9)
+for i, f in enumerate((1047, 1319, 1568, 2093)): add(W('seis', 14) + .05 + i * .08, ding(f), .45)
+add(st('cierre') + .05, pop(), .7); add(W('cierre', 6), thud(), .9); add(W('cierre', 6), ding(2093), .6); add(W('cierre', 7), pop(), .7)
+write_mix()

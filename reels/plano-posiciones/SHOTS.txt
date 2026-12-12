@@ -1,0 +1,8 @@
+hook | ¿Sabes qué significa uno G, dos G, tres G y cuatro G? Acho, esto es lo que te piden en la prueba.
+uno | Uno G es plana. La pieza en la mesa, y sueldas desde arriba. La más fácil.
+dos | Dos G es horizontal. La plancha parada, y el cordón corre de lado.
+tres | Tres G es vertical. Sueldas de abajo pa' arriba, peleando con la gravedad.
+cuatro | Cuatro G es sobrecabeza. La pieza arriba de ti, y las chispas te caen encima.
+letras | La G es de ranura. Si es filete, lleva F: uno F, dos F, tres F, cuatro F.
+seis | ¿Y la seis G? Tubo inclinado a cuarenta y cinco grados. Esa es la jefa de todas.
+cierre | ¿En qué posición estás certificado tú? Comenta. Estamos activos.

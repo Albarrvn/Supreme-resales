@@ -1,0 +1,7 @@
+hook | ¿Tu soldadura se rajó? Eso no es mala suerte. Te lo dibujo.
+frio | Primera causa: se enfrió muy rápido. En pieza gruesa o fría, el metal se pone duro y quebradizo.
+precalentar | Por eso en piezas gruesas se precalienta antes de soldar.
+hidrogeno | Segunda: hidrógeno. Viene de la humedad del electrodo, se mete en el metal y lo raja desde adentro.
+horno | Por eso el siete mil dieciocho se guarda en el horno.
+crater | Tercera: el cráter. Si cortas el arco de golpe, queda un huequito que se raja. Rellénalo antes de soltar.
+cierre | ¿Se te ha rajado una soldadura? Comenta. Estamos activos.
