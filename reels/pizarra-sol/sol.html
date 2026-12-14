@@ -419,7 +419,7 @@ function render(t) {
     const L = D(t, W('arco', 5), 1.2);
     o += bar(330, 1050, 620, .78, 1, SUN, 'SOL', '5,500°C', 1, 1) + bar(750, 1050, 620, .86 * L + (L >= 1 ? .03 * Math.sin(t * 9) : 0), D(t, T.arco + .1, .5), RDm, 'ARCO', '+6,000°C', 1, D(t, W('arco', 7), .6));
     if (L >= 1) o += spark(750, 1050 - 620 * .86 - 120, t, .9);
-    const sw = D(t, W('arco', 14), .5); o += dr('M560 330 a70 70 0 1 0 0.1 0 M560 260 L560 240 M530 240 L590 240', sw, MK, 8) + dr('M560 330 L560 290', sw, RDm, 8) + hw(700, 350, '1 SEGUNDO', 54, D(t, W('arco', 17), .5), RDm, 'start');
+    const sw = D(t, W('arco', 14), .5); o += dr('M330 1330 a70 70 0 1 0 0.1 0 M330 1260 L330 1240 M300 1240 L360 1240', sw, MK, 8) + dr('M330 1330 L330 1290', sw, RDm, 8) + hw(440, 1350, '¡EN 1 SEGUNDO!', 60, D(t, W('arco', 17), .5), RDm, 'start');
   } else if (k === 'acero') {
     const g = D(t, T.acero + .1, .5);
     o += dr('M120 1100 L960 1100', g, MK, 8);
