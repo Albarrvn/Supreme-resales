@@ -1,0 +1,6 @@
+hook | Soldaste galvanizado, y al otro día te sentías como si tuvieras gripe. Te explico por qué.
+zinc | El galvanizado tiene una capa de zinc, para que no se oxide.
+humo | Cuando lo sueldas, el zinc se quema, y suelta un humo blanco.
+fiebre | Si lo respiras, te puede dar la fiebre del soldador: escalofríos, dolor de cabeza y cansancio, como una gripe.
+proteger | Pa' protegerte: quítale el zinc con el esmeril donde vas a soldar, ventila bien, y usa máscara pa' humo. Y si te sientes mal, ve al médico.
+cierre | Etiqueta al pana que suelda galvanizado sin máscara. Comenta. Estamos activos.

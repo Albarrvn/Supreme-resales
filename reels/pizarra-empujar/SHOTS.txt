@@ -1,0 +1,6 @@
+hook | Esta pregunta divide a los soldadores en dos bandos: ¿empujas o jalas?
+empujar | Empujar es cuando el electrodo apunta hacia donde vas. Ves mejor la junta, y el cordón sale más plano.
+jalar | Jalar es cuando apunta hacia atrás, a lo que ya soldaste. Penetra más, y el cordón sale más alto.
+regla | La regla de oro: si hace escoria, se jala. Varilla y alambre con fundente: jala.
+mig | Si no hace escoria, como MIG con gas o TIG, se empuja.
+cierre | ¿Y tú, empujas o jalas? Comenta tu bando. Estamos activos.

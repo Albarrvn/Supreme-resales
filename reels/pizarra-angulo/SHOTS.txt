@@ -1,0 +1,6 @@
+hook | El noventa por ciento de los nuevos aguanta el electrodo mal. ¿Cuál de estos está bien: A, B o C?
+pausa | Piénsalo. Escribe tu letra antes de que te lo diga. Tres, dos, uno.
+a | La A: electrodo derechito, a noventa grados. La escoria se te mete delante del charco.
+c | La C: demasiado acostado. El arco se alarga, y salpica por todos lados.
+b | La correcta es la B: inclinado como quince grados, hacia donde vas. Cordón parejito.
+cierre | ¿Le pegaste? Comenta tu letra. Estamos activos.

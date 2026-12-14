@@ -1,0 +1,6 @@
+hook | Si tu soldadura no suena a tocino friéndose, algo está mal. Escucha.
+bien | Un chisporroteo parejito, como tocino en el sartén. Ese es el sonido de un arco bien hecho.
+largo | Si suena como un siseo, o un soplido, el arco está muy largo. Acércate.
+explota | Si suena a explosiones y pops, el amperaje está muy alto, o la pieza está sucia.
+corto | Y si se apaga y se pega, el arco está muy corto, o el amperaje muy bajo.
+cierre | ¿Cómo suena la tuya? Comenta. Estamos activos.
