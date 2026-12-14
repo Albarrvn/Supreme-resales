@@ -408,7 +408,7 @@ function render(t) {
   CLIP = 0; const k = cur(t); let o = '';
   if (k === 'hook') {
     o += `<g transform="translate(${shake(t, 0, 10, .35)} 0)">${hw(540, 250, '¿CUÁL ESTÁ', 100, 1)}${hw(540, 370, 'BIEN?', 120, 1, RDm)}</g>`;
-    o += trio(t, Math.min(1, .7 + D(t, 0, .5)), i => lin(t, W('hook', [16, 17, 19][i]) - .1, W('hook', [16, 17, 19][i]) + .2));
+    o += trio(t, Math.min(1, .7 + D(t, 0, .5)), i => lin(t, W('hook', [17, 19, 22][i]) - .1, W('hook', [17, 19, 22][i]) + .2));
     o += box(540, 560, '9 DE CADA 10 LO HACEN MAL', pop(t, W('hook', 1)), RDm, 48, -3);
   } else if (k === 'pausa') {
     o += hw(540, 300, 'ESCRIBE TU LETRA', 84, D(t, W('pausa', 1), .6), BLm) + trio(t, 1, 1);
