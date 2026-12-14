@@ -419,12 +419,12 @@ function render(t) {
     o += box(540, 1390, 'CORDÓN MÁS PLANO', pop(t, W(k, 16)), BLm, 60, -2);
   } else if (k === 'jalar') {
     o += box(540, 280, 'JALAR', pop(t, T.jalar + .05), RDm, 96) + scene(t, k, 22, RDm, 3);
-    const pp = D(t, W(k, 11), .5); o += dr(`M240 ${PY + 50} Q300 ${PY + 140} 360 ${PY + 50}`, pp, RDm, 9) + hw(300, PY + 240, 'PENETRA MÁS', 50, pp, RDm);
+    const pp = D(t, W(k, 11), .5); o += dr(`M240 ${PY + 50} Q300 ${PY + 140} 360 ${PY + 50}`, pp, RDm, 9) + hw(300, PY + 310, 'PENETRA MÁS', 50, pp, RDm);
     o += box(540, 1390, 'CORDÓN MÁS ALTO', pop(t, W(k, 17)), RDm, 60, -2);
   } else if (k === 'regla') {
     o += hw(540, 280, 'LA REGLA DE ORO', 88, D(t, T.regla + .05, .6), '#C98A00') + dr('M200 310 q340 24 680 0', D(t, T.regla + .6, .4), '#C98A00', 10);
     o += box(540, 560, '¿ESCORIA? → JALA', pop(t, W(k, 7)), RDm, 80, -2);
-    o += checklist(t, 'regla', [['VARILLA (ELECTRODO)', 9, 9], ['ALAMBRE CON FUNDENTE', 11, 14]], 860, 220, 56);
+    o += checklist(t, 'regla', [['VARILLA (ELECTRODO)', 9, 9], ['ALAMBRE CON FUNDENTE', 11, 14]], 860, 220, 48);
   } else if (k === 'mig') {
     o += box(540, 560, 'SIN ESCORIA → EMPUJA', pop(t, W(k, 10)), BLm, 72, -2);
     o += hw(540, 280, 'SIN ESCORIA', 88, D(t, W(k, 1), .6), BLm);

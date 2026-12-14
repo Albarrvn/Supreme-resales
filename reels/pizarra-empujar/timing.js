@@ -1,1 +1,48 @@
-window.TIMING={"shots": [{"key": "hook", "text": "Esta pregunta divide a los soldadores en dos bandos: ¿empujas o jalas?", "start": 0.15, "end": 4.47, "words": 12}, {"key": "empujar", "text": "Empujar es cuando el electrodo apunta hacia donde vas. Ves mejor la junta, y el cordón sale más plano.", "start": 4.77, "end": 11.61, "words": 19}, {"key": "jalar", "text": "Jalar es cuando apunta hacia atrás, a lo que ya soldaste. Penetra más, y el cordón sale más alto.", "start": 11.91, "end": 18.75, "words": 19}, {"key": "regla", "text": "La regla de oro: si hace escoria, se jala. Varilla y alambre con fundente: jala.", "start": 19.05, "end": 24.45, "words": 15}, {"key": "mig", "text": "Si no hace escoria, como MIG con gas o TIG, se empuja.", "start": 24.75, "end": 29.07, "words": 12}, {"key": "cierre", "text": "¿Y tú, empujas o jalas? Comenta tu bando. Estamos activos.", "start": 29.37, "end": 32.97, "words": 10}], "duration": 33.67}
+window.TIMING={
+ "fps": 30,
+ "duration": 32.54,
+ "shots": [
+  {
+   "key": "hook",
+   "start": 0.15,
+   "end": 4.631,
+   "words": 12,
+   "text": "Esta pregunta divide a los soldadores en dos bandos: ¿empujas o jalas?"
+  },
+  {
+   "key": "empujar",
+   "start": 4.909,
+   "end": 11.187,
+   "words": 19,
+   "text": "Empujar es cuando el electrodo apunta hacia donde vas. Ves mejor la junta, y el cordón sale más plano."
+  },
+  {
+   "key": "jalar",
+   "start": 11.465,
+   "end": 16.761,
+   "words": 19,
+   "text": "Jalar es cuando apunta hacia atrás, a lo que ya soldaste. Penetra más, y el cordón sale más alto."
+  },
+  {
+   "key": "regla",
+   "start": 17.039,
+   "end": 21.983,
+   "words": 15,
+   "text": "La regla de oro: si hace escoria, se jala. Varilla y alambre con fundente: jala."
+  },
+  {
+   "key": "mig",
+   "start": 22.261,
+   "end": 26.456,
+   "words": 12,
+   "text": "Si no hace escoria, como MIG con gas o TIG, se empuja."
+  },
+  {
+   "key": "cierre",
+   "start": 26.733,
+   "end": 31.789,
+   "words": 10,
+   "text": "¿Y tú, empujas o jalas? Comenta tu bando. Estamos activos."
+  }
+ ]
+}
