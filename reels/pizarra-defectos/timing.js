@@ -1,1 +1,55 @@
-window.TIMING={"shots": [{"key": "hook", "text": "Solo los soldadores de verdad le pegan a los cuatro. ¿Qué defecto es cada uno?", "start": 0.15, "end": 5.55, "words": 15}, {"key": "pausa", "text": "Escribe tus cuatro respuestas. Tres, dos, uno.", "start": 5.85, "end": 8.37, "words": 7}, {"key": "uno", "text": "Número uno: socavado. Una zanja al lado del cordón, por mucho amperaje o mal ángulo.", "start": 8.67, "end": 14.07, "words": 15}, {"key": "dos", "text": "Número dos: sobremonta. Mucho material encima, por ir muy lento.", "start": 14.37, "end": 17.97, "words": 10}, {"key": "tres", "text": "Número tres: falta de penetración. La raíz quedó sin fundir, por poco amperaje.", "start": 18.27, "end": 22.95, "words": 13}, {"key": "cuatro", "text": "Número cuatro: porosidad. Huequitos de gas, por falta de protección o pieza sucia.", "start": 23.25, "end": 27.93, "words": 13}, {"key": "cierre", "text": "¿Cuántas le pegaste de cuatro? Comenta tu número. Estamos activos.", "start": 28.23, "end": 31.83, "words": 10}], "duration": 32.53}
+window.TIMING={
+ "fps": 30,
+ "duration": 35.24,
+ "shots": [
+  {
+   "key": "hook",
+   "start": 0.15,
+   "end": 4.28,
+   "words": 15,
+   "text": "Solo los soldadores de verdad le pegan a los cuatro. ¿Qué defecto es cada uno?"
+  },
+  {
+   "key": "pausa",
+   "start": 4.557,
+   "end": 7.937,
+   "words": 7,
+   "text": "Escribe tus cuatro respuestas. Tres, dos, uno."
+  },
+  {
+   "key": "uno",
+   "start": 8.215,
+   "end": 13.354,
+   "words": 15,
+   "text": "Número uno: socavado. Una zanja al lado del cordón, por mucho amperaje o mal ángulo."
+  },
+  {
+   "key": "dos",
+   "start": 13.631,
+   "end": 18.02,
+   "words": 10,
+   "text": "Número dos: sobremonta. Mucho material encima, por ir muy lento."
+  },
+  {
+   "key": "tres",
+   "start": 18.298,
+   "end": 23.733,
+   "words": 13,
+   "text": "Número tres: falta de penetración. La raíz quedó sin fundir, por poco amperaje."
+  },
+  {
+   "key": "cuatro",
+   "start": 24.011,
+   "end": 30.039,
+   "words": 13,
+   "text": "Número cuatro: porosidad. Huequitos de gas, por falta de protección o pieza sucia."
+  },
+  {
+   "key": "cierre",
+   "start": 30.317,
+   "end": 34.493,
+   "words": 10,
+   "text": "¿Cuántas le pegaste de cuatro? Comenta tu número. Estamos activos."
+  }
+ ]
+}

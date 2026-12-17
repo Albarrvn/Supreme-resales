@@ -416,7 +416,7 @@ function render(t) {
   CLIP = 0; const k = cur(t); let o = '';
   if (k === 'hook') {
     o += `<g transform="translate(${shake(t, 0, 10, .35)} 0)">${hw(540, 230, '¿QUÉ DEFECTO', 96, 1)}${hw(540, 345, 'ES CADA UNO?', 104, 1, RDm)}</g>`;
-    o += grid(t, i => D(t, .1 + i * .35, .6), i => pop(t, W('hook', 9) + i * .12)) + box(540, 1420, '¿LE PEGAS A LOS 4?', pop(t, W('hook', 6)), MK, 64, -3);
+    o += grid(t, i => D(t, -.4 + i * .2, .6), i => pop(t, W('hook', 9) + i * .12)) + box(540, 1420, '¿LE PEGAS A LOS 4?', pop(t, W('hook', 6)), MK, 64, -3);
   } else if (k === 'pausa') {
     o += grid(t, 1, 1) + box(540, 1420, 'ESCRIBE TUS 4', pop(t, W('pausa', 0)), BLm, 70, -3);
     [4, 5, 6].forEach((w, i) => { const q = pop(t, W('pausa', w)), nx = pop(t, W('pausa', w + 1)); if (q > 0 && (i === 2 || nx <= 0)) o += `<g transform="translate(540 895) scale(${q})"><circle r="100" fill="${RDm}"/><text y="48" font-size="140" fill="#fff" text-anchor="middle" font-weight="900">${3 - i}</text></g>`; });
