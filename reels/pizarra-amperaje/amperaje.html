@@ -405,7 +405,7 @@ function render(t) {
   CLIP = 0; const k = cur(t); let o = '';
   if (k === 'hook') {
     o += `<g transform="translate(${shake(t, 0, 10, .35)} 0)">${hw(540, 250, '¿CUÁNTO', 100, 1)}${hw(540, 370, 'AMPERAJE?', 120, 1, RDm)}</g>`;
-    o += gauge(540, 900, 260, .5 + .45 * Math.sin(t * 3.1), D(t, 0, .7), '?') + box(540, 1250, 'REGLA DE 2 SEGUNDOS', pop(t, W('hook', 5)), MK, 64, -3);
+    o += gauge(540, 900, 260, .5 + .45 * Math.sin(t * 3.1), D(t, -.5, .7), '?') + box(540, 1250, 'REGLA DE 2 SEGUNDOS', pop(t, W('hook', 5)), MK, 64, -3);
   } else if (k === 'regla') {
     o += hw(540, 280, 'LA REGLA', 100, D(t, T.regla + .05, .5), BLm);
     const p = D(t, W('regla', 2) - .2, .6); o += dr('M540 520 m-130 0 a130 130 0 1 0 260 0 a130 130 0 1 0 -260 0', p, MK, 12) + (p >= 1 ? '<circle cx="540" cy="520" r="60" fill="#888"/>' : '');

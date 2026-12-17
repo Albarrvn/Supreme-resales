@@ -1,1 +1,48 @@
-window.TIMING={"shots": [{"key": "hook", "text": "¿Cuánto amperaje le doy? Esta regla te lo cuadra en dos segundos.", "start": 0.15, "end": 4.47, "words": 12}, {"key": "regla", "text": "Mira el diámetro del electrodo en milésimas de pulgada. Un amp por cada milésima.", "start": 4.77, "end": 9.81, "words": 14}, {"key": "ejemplo", "text": "Un octavo de pulgada son ciento veinticinco milésimas. O sea, como ciento veinticinco amps.", "start": 10.11, "end": 15.15, "words": 14}, {"key": "otros", "text": "El de tres treintaidós: como noventa amps. El de cinco treintaidós: como ciento cincuenta y cinco.", "start": 15.45, "end": 21.21, "words": 16}, {"key": "ajusta", "text": "Es un punto de partida. Si se pega, súbele. Si salpica y socava, bájale.", "start": 21.51, "end": 26.55, "words": 14}, {"key": "cierre", "text": "¿Con cuánto le das tú al un octavo? Comenta el número. Estamos activos.", "start": 26.85, "end": 31.53, "words": 13}], "duration": 32.23}
+window.TIMING={
+ "fps": 30,
+ "duration": 34.74,
+ "shots": [
+  {
+   "key": "hook",
+   "start": 0.15,
+   "end": 3.641,
+   "words": 12,
+   "text": "¿Cuánto amperaje le doy? Esta regla te lo cuadra en dos segundos."
+  },
+  {
+   "key": "regla",
+   "start": 3.919,
+   "end": 11.039,
+   "words": 14,
+   "text": "Mira el diámetro del electrodo en milésimas de pulgada. Un amp por cada milésima."
+  },
+  {
+   "key": "ejemplo",
+   "start": 11.317,
+   "end": 17.076,
+   "words": 14,
+   "text": "Un octavo de pulgada son ciento veinticinco milésimas. O sea, como ciento veinticinco amps."
+  },
+  {
+   "key": "otros",
+   "start": 17.354,
+   "end": 23.789,
+   "words": 16,
+   "text": "El de tres treintaidós: como noventa amps. El de cinco treintaidós: como ciento cincuenta y cinco."
+  },
+  {
+   "key": "ajusta",
+   "start": 24.067,
+   "end": 29.02,
+   "words": 14,
+   "text": "Es un punto de partida. Si se pega, súbele. Si salpica y socava, bájale."
+  },
+  {
+   "key": "cierre",
+   "start": 29.298,
+   "end": 33.993,
+   "words": 13,
+   "text": "¿Con cuánto le das tú al un octavo? Comenta el número. Estamos activos."
+  }
+ ]
+}
