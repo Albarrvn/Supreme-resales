@@ -1,0 +1,12 @@
+hook | ¿Qué electrodo usarías? Cinco trabajos. Solo los que saben le pegan a todos.
+q1 | Trabajo uno. Tubo con óxido y necesitas que penetre hondo. Tres, dos, uno.
+r1 | La tres: el sesenta diez. Arco fuerte, penetra hondo y aguanta algo de óxido.
+q2 | Trabajo dos. Lámina finita y quieres un acabado bonito. Tres, dos, uno.
+r2 | La dos: el sesenta trece. Arco suave y poca penetración, para no abrir hueco.
+q3 | Trabajo tres. Una viga de estructura que van a inspeccionar. Tres, dos, uno.
+r3 | La uno: el setenta dieciocho. Bajo hidrógeno, fuerte y limpio. Eso sí, siempre seco.
+q4 | Trabajo cuatro. Tu máquina solo da corriente alterna y el metal está sucio. Tres, dos, uno.
+r4 | La uno: el sesenta once. Es como el sesenta diez, pero trabaja con alterna.
+q5 | Trabajo cinco. ¿Cuál de estos aguanta más tensión? Tres, dos, uno.
+r5 | La tres: el setenta dieciocho. Setenta mil libras, contra sesenta mil de los otros.
+cierre | ¿Cuántas le pegaste de cinco? Comenta tu número. Y si quieres la tabla de amperaje, comenta GUÍA.

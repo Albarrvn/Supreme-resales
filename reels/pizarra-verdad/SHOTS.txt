@@ -1,0 +1,12 @@
+hook | ¿Verdad o mentira? Cinco cosas que se dicen en el taller. La última engaña a casi todos.
+q1 | Mirar el arco un segundito no hace daño. ¿Verdad o mentira? Tres, dos, uno.
+r1 | Mentira. Aunque sea poquito, el arco te puede quemar los ojos. Careta siempre.
+q2 | Un setenta dieciocho mojado te da poros. ¿Verdad o mentira? Tres, dos, uno.
+r2 | Verdad. La humedad se mete en el cordón y te lo llena de huequitos.
+q3 | Más amperaje siempre hace la soldadura más fuerte. ¿Verdad o mentira? Tres, dos, uno.
+r3 | Mentira. Si te pasas, te da socavado, salpicadura y hasta hueco.
+q4 | El galvanizado se puede soldar sin ventilación. ¿Verdad o mentira? Tres, dos, uno.
+r4 | Mentira. El humo de zinc te da la fiebre del soldador. Ventila siempre.
+q5 | Si el cordón se ve bonito, está fuerte. ¿Verdad o mentira? Tres, dos, uno.
+r5 | Mentira. Por fuera puede verse brutal y por dentro no tener penetración.
+cierre | ¿Cuántas le pegaste de cinco? Comenta tu número. Y si quieres aprender a leer tu cordón, comenta GUÍA.

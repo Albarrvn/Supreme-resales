@@ -1,0 +1,12 @@
+hook | Examen de soldador. Si sacas cinco de cinco, eres pro. Cuenta tus puntos.
+q1 | Pregunta uno. ¿Qué electrodo hay que guardar seco, en un horno? Tres, dos, uno.
+r1 | La dos: el setenta dieciocho. Agarra humedad del aire, y mojado te da poros.
+q2 | Pregunta dos. ¿Qué tan largo debe ser el arco? Tres, dos, uno.
+r2 | La uno: más o menos el grosor del alambre del electrodo. Arco largo, cordón feo.
+q3 | Pregunta tres. Huequitos dentro del cordón. ¿Qué defecto es? Tres, dos, uno.
+r3 | La tres: porosidad. Pieza sucia, electrodo húmedo o arco muy largo.
+q4 | Pregunta cuatro. El electrodo se te pega a cada rato. ¿Por qué? Tres, dos, uno.
+r4 | La dos: poco amperaje. Súbele un poquito y arranca raspando, como un fósforo.
+q5 | Pregunta cinco. En el setenta dieciocho, ¿qué significa el setenta? Tres, dos, uno.
+r5 | La tres: setenta mil libras por pulgada cuadrada de resistencia. No son amperios.
+cierre | ¿Cuántas sacaste de cinco? Comenta tu número. Y si quieres la guía completa, comenta GUÍA.
