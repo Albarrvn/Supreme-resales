@@ -1,0 +1,5 @@
+hook | Si no sabes en qué polaridad estás soldando, tu cordón te lo dice.
+dcmas | DC positivo: el electrodo va al positivo. Penetra más. Es la que más se usa con varilla.
+dcmenos | DC negativo: el electrodo va al negativo. Derrite más rápido, pero penetra menos. Bueno pa' lámina fina.
+ac | AC: cambia de dirección todo el tiempo. Queda en el medio, y te ayuda contra el soplo del arco.
+cierre | ¿Tú en qué sueldas: DC positivo, DC negativo o AC? Comenta. Estamos activos.

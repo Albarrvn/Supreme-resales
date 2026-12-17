@@ -1,0 +1,7 @@
+hook | Solo los soldadores de verdad le pegan a los cuatro. ¿Qué defecto es cada uno?
+pausa | Escribe tus cuatro respuestas. Tres, dos, uno.
+uno | Número uno: socavado. Una zanja al lado del cordón, por mucho amperaje o mal ángulo.
+dos | Número dos: sobremonta. Mucho material encima, por ir muy lento.
+tres | Número tres: falta de penetración. La raíz quedó sin fundir, por poco amperaje.
+cuatro | Número cuatro: porosidad. Huequitos de gas, por falta de protección o pieza sucia.
+cierre | ¿Cuántas le pegaste de cuatro? Comenta tu número. Estamos activos.
