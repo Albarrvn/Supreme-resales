@@ -410,7 +410,7 @@ function render(t) {
   CLIP = 0; const k = cur(t); let o = '';
   if (k === 'hook') {
     o += `<g transform="translate(${shake(t, 0, 10, .35)} 0)">${hw(540, 250, '¿EN QUÉ', 100, 1)}${hw(540, 370, 'POLARIDAD?', 120, 1, RDm)}</g>`;
-    [['DC+', BLm, 160], ['DC−', RDm, 55], ['AC', GRm, 105]].forEach(([s, c, d], i) => { const x = 200 + i * 340; o += pen(x, 700, 140, d * .55, D(t, .1 + i * .25, .6), D(t, W('hook', 9) + i * .15, .7), c) + box(x, 1060, s, pop(t, W('hook', 9) + i * .15), c, 70, -3); });
+    [['DC+', BLm, 160], ['DC−', RDm, 55], ['AC', GRm, 105]].forEach(([s, c, d], i) => { const x = 200 + i * 340; o += pen(x, 700, 140, d * .55, D(t, -.4 + i * .2, .6), D(t, W('hook', 9) + i * .15, .7), c) + box(x, 1060, s, pop(t, W('hook', 9) + i * .15), c, 70, -3); });
     o += hw(540, 1230, 'TU CORDÓN TE LO DICE', 60, D(t, W('hook', 10), .6));
   } else if (k === 'dcmas') {
     o += shot(t, k, 'DC+', BLm, '+', 160, 7) + hw(540, 1100, 'PENETRA MÁS', 84, D(t, W(k, 7), .6), BLm) + box(540, 1300, 'LA MÁS USADA CON VARILLA', pop(t, W(k, 11)), GRm, 54, -3);

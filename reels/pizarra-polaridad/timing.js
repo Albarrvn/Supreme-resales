@@ -1,1 +1,41 @@
-window.TIMING={"shots": [{"key": "hook", "text": "Si no sabes en qué polaridad estás soldando, tu cordón te lo dice.", "start": 0.15, "end": 4.83, "words": 13}, {"key": "dcmas", "text": "DC positivo: el electrodo va al positivo. Penetra más. Es la que más se usa con varilla.", "start": 5.13, "end": 11.25, "words": 17}, {"key": "dcmenos", "text": "DC negativo: el electrodo va al negativo. Derrite más rápido, pero penetra menos. Bueno pa' lámina fina.", "start": 11.55, "end": 17.67, "words": 17}, {"key": "ac", "text": "AC: cambia de dirección todo el tiempo. Queda en el medio, y te ayuda contra el soplo del arco.", "start": 17.97, "end": 24.81, "words": 19}, {"key": "cierre", "text": "¿Tú en qué sueldas: DC positivo, DC negativo o AC? Comenta. Estamos activos.", "start": 25.11, "end": 29.79, "words": 13}], "duration": 30.49}
+window.TIMING={
+ "fps": 30,
+ "duration": 28.69,
+ "shots": [
+  {
+   "key": "hook",
+   "start": 0.15,
+   "end": 4.372,
+   "words": 13,
+   "text": "Si no sabes en qué polaridad estás soldando, tu cordón te lo dice."
+  },
+  {
+   "key": "dcmas",
+   "start": 4.65,
+   "end": 9.863,
+   "words": 17,
+   "text": "DC positivo: el electrodo va al positivo. Penetra más. Es la que más se usa con varilla."
+  },
+  {
+   "key": "dcmenos",
+   "start": 10.141,
+   "end": 16.243,
+   "words": 17,
+   "text": "DC negativo: el electrodo va al negativo. Derrite más rápido, pero penetra menos. Bueno pa' lámina fina."
+  },
+  {
+   "key": "ac",
+   "start": 16.52,
+   "end": 21.363,
+   "words": 19,
+   "text": "AC: cambia de dirección todo el tiempo. Queda en el medio, y te ayuda contra el soplo del arco."
+  },
+  {
+   "key": "cierre",
+   "start": 21.641,
+   "end": 27.937,
+   "words": 13,
+   "text": "¿Tú en qué sueldas: DC positivo, DC negativo o AC? Comenta. Estamos activos."
+  }
+ ]
+}
