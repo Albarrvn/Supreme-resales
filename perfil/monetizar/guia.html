@@ -1,0 +1,422 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><title>El cordón perfecto no es suerte</title><style>@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=block');
+@font-face{font-family:P;src:url(poppins900.ttf);font-weight:900}@font-face{font-family:P;src:url(poppins800.ttf);font-weight:800}
+@page{size:letter;margin:0.7in 0.75in}
+body{font-family:Poppins,P,sans-serif;font-size:10.5pt;line-height:1.55;color:#1A1A1A;background:#fff;margin:0}
+h1,h2,h3{font-family:P,Poppins;font-weight:900;line-height:1.15}
+h2{font-size:22pt;color:#E63946;margin:1.4em 0 .4em;break-after:avoid} h2.ch{break-before:page;margin-top:0}
+h3{font-size:14pt;color:#1D6FD1;break-after:avoid}
+strong{font-weight:600} figure{margin:12px auto;max-width:420px;break-inside:avoid} svg{width:100%;font-family:P}
+table{border-collapse:collapse;width:100%;margin:10px 0;font-size:9pt;break-inside:avoid}
+th{background:#1A1A1A;color:#fff;text-align:left;padding:6px 8px;font-weight:600} td{border-bottom:1.5px solid #C9CED6;padding:6px 8px;vertical-align:top}
+blockquote{margin:12px 0;padding:10px 16px;background:#fff;border:3px solid #1A1A1A;border-radius:10px}
+ul{padding-left:1.2em} li{margin:.2em 0}
+.cover{height:9.3in;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;break-after:page;border:6px solid #8A9097;border-radius:14px;padding:0 .5in}
+.cover h1{font-size:44pt;margin:.2em 0} .cover h1 span{color:#E63946}
+.tag{display:inline-block;background:#1A1A1A;color:#fff;font:900 16pt P;padding:6px 22px;border-radius:10px;transform:rotate(-3deg)}
+.toc{break-after:page} .toc li{font-weight:600;margin:.45em 0}</style></head><body><section class="cover"><div class="tag">GUÍA PDF</div>
+<h1>El cordón perfecto<br><span>no es suerte</span></h1><svg viewBox="0 0 600 260" style="width:70%"><rect x="40" y="200" width="520" height="40" fill="none" stroke="#1A1A1A" stroke-width="5"/><g transform="rotate(-15 300 190)"><rect x="293" y="20" width="14" height="162" rx="3" fill="#C9CED6" stroke="#1A1A1A" stroke-width="4"/><rect x="289" y="-20" width="22" height="46" rx="6" fill="#1A1A1A"/></g><line x1="300" y1="196" x2="322" y2="196" stroke="#F2A900" stroke-width="5" stroke-linecap="round"/><line x1="300" y1="196" x2="278" y2="196" stroke="#F2A900" stroke-width="5" stroke-linecap="round"/><line x1="300" y1="196" x2="315.4" y2="180.6" stroke="#F2A900" stroke-width="5" stroke-linecap="round"/><line x1="300" y1="196" x2="284.6" y2="180.6" stroke="#F2A900" stroke-width="5" stroke-linecap="round"/><line x1="300" y1="196" x2="300" y2="174" stroke="#F2A900" stroke-width="5" stroke-linecap="round"/><path d="M80 196 q12 -18 24 0 q12 -18 24 0 q12 -18 24 0 q12 -18 24 0 q12 -18 24 0 q12 -18 24 0 q12 -18 24 0 q12 -18 24 0" fill="none" stroke="#1A1A1A" stroke-width="5"/></svg>
+<p style="font-size:13pt;max-width:5in">Lo que de verdad importa para soldar bonito, fuerte y sin dolores de cabeza. Electrodo (SMAW) + bonus MIG y TIG.</p>
+<p style="font:800 14pt P;margin-top:1em">Gab Albarrán · @gab.albarran</p></section><section class="toc"><h2 style="margin-top:0">Lo que vas a aprender</h2><ol><li>Wepa, bienvenido al taller</li><li>Primero lo primero: seguridad (esto no se negocia)</li><li>Capítulo 1: Metal limpio, soldadura limpia</li><li>Capítulo 2: El electrodo correcto (y cuidarlo como se debe)</li><li>Capítulo 3: Amperaje y polaridad (donde se gana o se pierde el cordón)</li><li>Capítulo 4: Las tres variables que mandan el cordón</li><li>Capítulo 5: Arrancar, avanzar y terminar</li><li>Capítulo 6: Escoria, limpieza y pasadas múltiples</li><li>Capítulo 7: Aprende a leer tu cordón</li><li>Capítulo 8: Las posiciones (cuando el cordón se pone difícil)</li><li>Bonus: MIG y TIG en un minuto</li><li>Plan de práctica de 10 días</li><li>Checklist del cordón perfecto</li><li>Mini diccionario del taller (versión boricua)</li><li>Para cerrar</li></ol></section><h2>Wepa, bienvenido al taller</h2>
+<p>Mano, si estás leyendo esto es porque quieres que tus soldaduras dejen de verse como un nido de gallina y empiecen a verse como trabajo de profesional. Aquí no vengo con teoría de libro de 500 páginas. Esto es lo que se aprende en el taller, con las manos sucias y la careta puesta.</p>
+<p>El 90% de un cordón perfecto se resume en cinco cosas: <strong>metal limpio, electrodo correcto, amperaje bien ajustado, arco corto y buen ritmo de avance.</strong> Si dominas eso, ya estás por encima de la mayoría.</p>
+<p>La guía está enfocada en soldadura con electrodo (SMAW o "stick"), que es la que más se usa en el taller y en el patio. Al final te dejo un bonus de MIG y TIG.</p>
+<blockquote>
+<p><strong>Aviso importante:</strong> los valores de amperaje y parámetros de esta guía son de referencia general. <strong>La caja del electrodo y la ficha de tu máquina siempre mandan.</strong> Esta guía no sustituye el entrenamiento certificado ni los códigos que apliquen a tu trabajo (estructural, tubería, presión, etc.).</p>
+</blockquote>
+<h2>Primero lo primero: seguridad (esto no se negocia)</h2>
+<p>Ay bendito, no hay cordón perfecto que valga un ojo quemado o unos pulmones dañados. Antes de prender la máquina:</p>
+<ul>
+<li><strong>Careta con el filtro correcto.</strong> Para electrodo se usa normalmente un lente sombra 10 a 13. Una careta de oscurecimiento automático ayuda mucho, pero revisa que funcione antes de cada trabajo.</li>
+<li><strong>Guantes de soldador, camisa de manga larga de algodón o cuero, y botas cerradas.</strong> Nada de chancletas ni ropa sintética que se derrite.</li>
+<li><strong>Gafas de seguridad debajo de la careta.</strong> Cuando picas escoria, salen disparadas astillas calientes.</li>
+<li><strong>Ventilación.</strong> Los humos de soldadura no se respiran. Trabaja con aire circulando o con extractor.</li>
+<li><strong>Cuidado con metales especiales.</strong> El acero galvanizado suelta humos de zinc que te dejan enfermo (la "fiebre del soldador"). Si no sabes qué metal es, averígualo antes de soldar. Nunca sueldes recipientes que hayan tenido combustibles o químicos.</li>
+<li><strong>Fuego.</strong> Despeja el área de cartones, trapos, gasolina y cosas inflamables. Ten un extintor cerca y revisa el área un buen rato después de terminar.</li>
+<li><strong>Cables y tierra en buen estado.</strong> Cables pelados o conexiones flojas son riesgo de corrientazo y de mala soldadura.</li>
+</ul>
+<h2 class="ch">Capítulo 1: Metal limpio, soldadura limpia</h2>
+<p>Este es el error número uno, y es el más fácil de evitar. La soldadura no perdona la suciedad.</p>
+<p><strong>Qué limpiar:</strong></p>
+<ul>
+<li>Óxido, pintura, grasa, aceite, tierra y calamina (esa capa oscura de laminación).</li>
+<li>Limpia unas 1 a 2 pulgadas a cada lado de donde va el cordón.</li>
+</ul>
+<p><strong>Cómo:</strong></p>
+<ul>
+<li>Esmeriladora con disco de lija (flap) o cepillo de alambre hasta ver <strong>metal brillante</strong>.</li>
+<li>Desengrasa con un solvente apropiado y deja que se evapore completo antes de soldar.</li>
+</ul>
+<p><strong>Ajuste de las piezas (el "fit-up"):</strong></p>
+<ul>
+<li>Las piezas tienen que quedar bien alineadas y con la separación pareja. Una apertura que cambia de ancho te obliga a bregar con el cordón todo el camino.</li>
+<li>Usa <strong>puntos de soldadura (tacks)</strong> para sostener las piezas antes de hacer el cordón final. Mejor varios puntos chicos y parejos que pocos y gigantes.</li>
+<li>En materiales gruesos, se hace un <strong>bisel</strong> en los bordes para que el cordón penetre bien. Como regla de taller, a partir de aproximadamente 1/4 de pulgada de grosor ya se piensa en biselar, pero el procedimiento de tu trabajo manda.</li>
+</ul>
+<p><strong>La pinza de tierra:</strong></p>
+<ul>
+<li>Conéctala a metal limpio, lo más cerca posible de donde vas a soldar. Una tierra sucia o floja causa arco inestable, y después te preguntas por qué no pega.</li>
+</ul>
+<h2 class="ch">Capítulo 2: El electrodo correcto (y cuidarlo como se debe)</h2>
+<p>No todos los electrodos son iguales. El código te dice mucho:</p>
+<ul>
+<li><strong>E</strong> = electrodo.</li>
+<li><strong>Los dos primeros números</strong> (60, 70) = resistencia a la tensión en miles de libras por pulgada cuadrada (60 = 60,000 psi, 70 = 70,000 psi).</li>
+<li><strong>El tercer número</strong> = posiciones en que se puede usar (1 = todas las posiciones).</li>
+<li><strong>El cuarto número</strong> = tipo de recubrimiento y corriente.</li>
+</ul>
+<p>Los cuatro que más vas a ver:</p>
+<table>
+<thead>
+<tr>
+<th>Electrodo</th>
+<th>Para qué sirve</th>
+<th>Carácter</th>
+<th>Ojo con</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>E6010</strong></td>
+<td>Penetración profunda, tubería, metal con algo de óxido o pintura</td>
+<td>Arco fuerte y agresivo</td>
+<td>Requiere corriente continua (DC). Más difícil de dominar</td>
+</tr>
+<tr>
+<td><strong>E6011</strong></td>
+<td>Trabajo general, reparación, metal no tan limpio</td>
+<td>Parecido al 6010 pero funciona con AC o DC</td>
+<td>Salpica más que otros</td>
+</tr>
+<tr>
+<td><strong>E6013</strong></td>
+<td>Metal delgado, trabajo liviano, buen acabado</td>
+<td>Suave, fácil de arrancar, cordón bonito</td>
+<td>Menos penetración</td>
+</tr>
+<tr>
+<td><strong>E7018</strong></td>
+<td>Trabajo estructural, soldadura fuerte y de calidad</td>
+<td>Cordón limpio y resistente</td>
+<td>Es de bajo hidrógeno: <strong>tiene que estar seco</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Cuidado del electrodo (clave y casi nadie lo hace):</strong></p>
+<ul>
+<li>El <strong>E7018 absorbe humedad</strong> del aire. Un 7018 húmedo te da poros, salpicadura y hasta grietas. Guárdalo en un hornito de electrodos o en un recipiente cerrado y seco. Se suele mantener a unos 250 a 300 °F una vez abierto el paquete, pero sigue las instrucciones del fabricante.</li>
+<li>Si dejaste electrodos tirados bajo la lluvia o al aire libre varios días, no los uses a ver qué pasa. Sécalos según el fabricante o cámbialos.</li>
+<li>Un electrodo con el recubrimiento roto o desgastado no va a darte buen cordón.</li>
+</ul>
+<p><strong>Diámetro:</strong> mientras más grueso el metal, más grueso el electrodo (y más amperaje). Para empezar, 3/32" y 1/8" son los más usados.</p>
+<h2 class="ch">Capítulo 3: Amperaje y polaridad (donde se gana o se pierde el cordón)</h2>
+<p>El amperaje es como el acelerador de la guagua: muy poco y no avanzas, demasiado y te sales de la carretera.</p>
+<p><strong>Rangos de referencia (aproximados):</strong></p>
+<table>
+<thead>
+<tr>
+<th>Electrodo</th>
+<th>3/32" (2.4 mm)</th>
+<th>1/8" (3.2 mm)</th>
+<th>5/32" (4.0 mm)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>E6010</td>
+<td>40 - 80 A</td>
+<td>75 - 125 A</td>
+<td>110 - 170 A</td>
+</tr>
+<tr>
+<td>E6011</td>
+<td>40 - 80 A</td>
+<td>75 - 125 A</td>
+<td>110 - 165 A</td>
+</tr>
+<tr>
+<td>E6013</td>
+<td>40 - 90 A</td>
+<td>80 - 130 A</td>
+<td>110 - 165 A</td>
+</tr>
+<tr>
+<td>E7018</td>
+<td>70 - 110 A</td>
+<td>90 - 150 A</td>
+<td>130 - 200 A</td>
+</tr>
+</tbody>
+</table>
+<p><em>Son valores típicos. Usa siempre el rango impreso en la caja de tu electrodo y ajusta según el grosor del metal y la posición.</em></p>
+<p><strong>Polaridad (lo básico):</strong></p>
+<ul>
+<li><strong>E6010:</strong> corriente continua con electrodo positivo (DC+).</li>
+<li><strong>E6011:</strong> AC o DC+.</li>
+<li><strong>E6013:</strong> AC o DC (normalmente se usa DC+ o AC, revisa la caja).</li>
+<li><strong>E7018:</strong> DC+ (algunos 7018 también aceptan AC si el fabricante lo indica).</li>
+</ul>
+<p><strong>Cómo saber si tu amperaje está bien:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Si ves esto</th>
+<th>Probablemente es</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>El electrodo se pega y cuesta arrancar</td>
+<td>Amperaje muy bajo</td>
+</tr>
+<tr>
+<td>Cordón alto, redondo y que parece "encima" del metal</td>
+<td>Amperaje muy bajo</td>
+</tr>
+<tr>
+<td>Salpicadura excesiva, el electrodo se pone rojo, cordón ancho y plano</td>
+<td>Amperaje muy alto</td>
+</tr>
+<tr>
+<td>Ranuras a los lados del cordón (socavado)</td>
+<td>Amperaje muy alto</td>
+</tr>
+<tr>
+<td>Cordón parejo, con ondas finas y uniformes</td>
+<td>Amperaje en su punto</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Truco de taller:</strong> haz una prueba en un pedazo de metal sobrante del mismo grosor antes de soldar la pieza buena. Dos minutos de prueba te ahorran una hora de esmerilar errores.</p>
+<h2 class="ch">Capítulo 4: Las tres variables que mandan el cordón</h2>
+<p>Olvídate de todo lo demás un momento. Tu cordón depende de tres cosas que controlas con la mano:</p>
+<h3>1. Longitud del arco</h3>
+<figure><svg viewBox="0 0 600 300" role="img"><rect x="40" y="200" width="520" height="40" fill="none" stroke="#1A1A1A" stroke-width="5"/><g transform="rotate(0 300 172)"><rect x="293" y="2" width="14" height="162" rx="3" fill="#C9CED6" stroke="#1A1A1A" stroke-width="4"/><rect x="289" y="-38" width="22" height="46" rx="6" fill="#1A1A1A"/></g><line x1="300" y1="186" x2="322" y2="186" stroke="#F2A900" stroke-width="5" stroke-linecap="round"/><line x1="300" y1="186" x2="278" y2="186" stroke="#F2A900" stroke-width="5" stroke-linecap="round"/><line x1="300" y1="186" x2="315.4" y2="170.6" stroke="#F2A900" stroke-width="5" stroke-linecap="round"/><line x1="300" y1="186" x2="284.6" y2="170.6" stroke="#F2A900" stroke-width="5" stroke-linecap="round"/><line x1="300" y1="186" x2="300" y2="164" stroke="#F2A900" stroke-width="5" stroke-linecap="round"/><line x1="330" y1="172" x2="330" y2="200" stroke="#E63946" stroke-width="5"/><text x="450" y="192" font-size="26" fill="#E63946" text-anchor="middle" font-weight="800">ARCO ≈ GROSOR</text><text x="450" y="222" font-size="22" fill="#E63946" text-anchor="middle" font-weight="800">del alambre</text><text x="300" y="280" font-size="24" fill="#1A1A1A" text-anchor="middle" font-weight="800">Arco largo = poros y salpicadura</text></svg></figure>
+<ul>
+<li>La regla de oro: <strong>el arco no debe ser más largo que el diámetro del alambre del electrodo.</strong> En la práctica, un arco de más o menos 1/8" para un electrodo de 1/8".</li>
+<li>Con el <strong>7018, el arco tiene que ser bien corto</strong>, casi apoyado. Un arco largo en 7018 es poros garantizados.</li>
+<li>Arco largo = más salpicadura, más poros, cordón débil y feo.</li>
+<li>Se siente y se oye: un arco bueno suena como tocino friéndose, parejo y constante. Un arco con chisporroteo irregular está pidiendo ajuste.</li>
+</ul>
+<h3>2. Ángulo del electrodo</h3>
+<figure><svg viewBox="0 0 600 320" role="img"><rect x="40" y="200" width="520" height="40" fill="none" stroke="#1A1A1A" stroke-width="5"/><g transform="rotate(-15 300 198)"><rect x="293" y="28" width="14" height="162" rx="3" fill="#C9CED6" stroke="#1A1A1A" stroke-width="4"/><rect x="289" y="-12" width="22" height="46" rx="6" fill="#1A1A1A"/></g><line x1="300" y1="198" x2="322" y2="198" stroke="#F2A900" stroke-width="5" stroke-linecap="round"/><line x1="300" y1="198" x2="278" y2="198" stroke="#F2A900" stroke-width="5" stroke-linecap="round"/><line x1="300" y1="198" x2="315.4" y2="182.6" stroke="#F2A900" stroke-width="5" stroke-linecap="round"/><line x1="300" y1="198" x2="284.6" y2="182.6" stroke="#F2A900" stroke-width="5" stroke-linecap="round"/><line x1="300" y1="198" x2="300" y2="176" stroke="#F2A900" stroke-width="5" stroke-linecap="round"/><path d="M300 198 L300 60" stroke="#1D6FD1" stroke-width="3" stroke-dasharray="10 8"/><path d="M300 110 A88 88 0 0 0 277 113" fill="none" stroke="#E63946" stroke-width="5"/><text x="195" y="95" font-size="26" fill="#E63946" text-anchor="middle" font-weight="800">10°–15°</text><path d="M360 270 L500 270" stroke="#2A9D57" stroke-width="6" marker-end="url(#ah)"/><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="5" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8z" fill="#2A9D57"/></marker></defs><text x="430" y="300" font-size="22" fill="#2A9D57" text-anchor="middle" font-weight="800">AVANCE</text><text x="140" y="270" font-size="20" fill="#1A1A1A" text-anchor="middle" font-weight="800">Arrastre: inclina hacia</text><text x="140" y="292" font-size="20" fill="#1A1A1A" text-anchor="middle" font-weight="800">donde vienes</text></svg></figure>
+<ul>
+<li><strong>Ángulo de avance (travel angle):</strong> inclina el electrodo unos <strong>10° a 15° hacia el lado de donde vienes</strong>, o sea, "arrastrando" el cordón (técnica de arrastre).</li>
+<li><strong>Ángulo de trabajo (work angle):</strong> en una junta a tope plana, el electrodo va perpendicular, a 90° de la pieza. En una junta en T (filete), unos 45° entre las dos piezas.</li>
+<li>Un ángulo malo te empuja la escoria delante del arco y te mete porosidad y falta de fusión.</li>
+</ul>
+<h3>3. Velocidad de avance</h3>
+<figure><svg viewBox="0 0 600 270" role="img"><rect x="40" y="90" width="520" height="120" fill="none" stroke="#1A1A1A" stroke-width="5"/><path d="M90 120 q18 30 0 60" fill="none" stroke="#1A1A1A" stroke-width="4"/><path d="M116 120 q18 30 0 60" fill="none" stroke="#1A1A1A" stroke-width="4"/><path d="M142 120 q18 30 0 60" fill="none" stroke="#1A1A1A" stroke-width="4"/><path d="M168 120 q18 30 0 60" fill="none" stroke="#1A1A1A" stroke-width="4"/><path d="M194 120 q18 30 0 60" fill="none" stroke="#1A1A1A" stroke-width="4"/><path d="M220 120 q18 30 0 60" fill="none" stroke="#1A1A1A" stroke-width="4"/><path d="M246 120 q18 30 0 60" fill="none" stroke="#1A1A1A" stroke-width="4"/><path d="M272 120 q18 30 0 60" fill="none" stroke="#1A1A1A" stroke-width="4"/><path d="M298 120 q18 30 0 60" fill="none" stroke="#1A1A1A" stroke-width="4"/><path d="M324 120 q18 30 0 60" fill="none" stroke="#1A1A1A" stroke-width="4"/><path d="M350 120 q18 30 0 60" fill="none" stroke="#1A1A1A" stroke-width="4"/><path d="M376 120 q18 30 0 60" fill="none" stroke="#1A1A1A" stroke-width="4"/><path d="M402 120 q18 30 0 60" fill="none" stroke="#1A1A1A" stroke-width="4"/><path d="M428 120 q18 30 0 60" fill="none" stroke="#1A1A1A" stroke-width="4"/><path d="M454 120 q18 30 0 60" fill="none" stroke="#1A1A1A" stroke-width="4"/><path d="M480 120 q18 30 0 60" fill="none" stroke="#1A1A1A" stroke-width="4"/><path d="M80 120 H520 M80 180 H520" stroke="#1A1A1A" stroke-width="4"/><path d="M545 120 V180" stroke="#E63946" stroke-width="5"/><text x="300" y="60" font-size="24" fill="#1A1A1A" text-anchor="middle" font-weight="800">Vista de arriba: ondas parejas</text><text x="300" y="250" font-size="24" fill="#E63946" text-anchor="middle" font-weight="800">Ancho ≈ 2–3 × el diámetro del electrodo</text></svg></figure>
+<ul>
+<li>Muy rápido: cordón flaco, delgado y con poca penetración.</li>
+<li>Muy lento: cordón ancho, cargado, montón de metal acumulado y posible sobrecalentamiento.</li>
+<li>Referencia: un cordón recto (stringer) bien hecho tiene un ancho de aproximadamente <strong>2 a 3 veces el diámetro del electrodo</strong>.</li>
+<li><strong>Mira el charco, no el arco.</strong> El charco de metal fundido te dice todo. Sigue la parte trasera del charco y mantén un ritmo constante, como si estuvieras pintando una línea recta con calma.</li>
+</ul>
+<h2 class="ch">Capítulo 5: Arrancar, avanzar y terminar</h2>
+<p><strong>Arrancar el arco:</strong></p>
+<ul>
+<li><strong>Raspado:</strong> como encender un fósforo. Raspa suave sobre la pieza y levanta apenas, unos milímetros, para establecer el arco.</li>
+<li><strong>Golpe (tapping):</strong> toca y levanta en un solo movimiento.</li>
+<li>Si el electrodo se pega, dobla la muñeca rápido para despegarlo (o suelta el electrodo del porta electrodo). No lo jales con fuerza mientras la máquina está energizada.</li>
+<li>Arranca <strong>dentro de la zona de soldadura</strong>, no al azar sobre la pieza. Los golpes de arco por fuera dejan marcas que pueden convertirse en puntos débiles.</li>
+</ul>
+<p><strong>Mientras avanzas:</strong></p>
+<ul>
+<li>Apoya el codo o la muñeca si hace falta para tener un pulso firme.</li>
+<li>Mantén una distancia constante entre electrodo y pieza. Como el electrodo se va gastando, <strong>tu mano tiene que ir bajando de manera pareja.</strong></li>
+<li>Para cordones más anchos puedes hacer un ligero movimiento de zigzag o de "media luna", pero en tus primeras prácticas, domina el cordón recto antes de tejer.</li>
+</ul>
+<p><strong>Terminar el cordón (no lo dejes con un hueco):</strong></p>
+<ul>
+<li>Al final queda un cráter. Si lo dejas hundido, es un punto débil y propenso a grietas.</li>
+<li>Detén el avance un instante para que el cráter se llene, y luego retira el electrodo con un movimiento corto hacia atrás.</li>
+</ul>
+<p><strong>Reiniciar sobre un cordón anterior:</strong></p>
+<ul>
+<li>Arranca un poco por delante del cráter, regresa sobre él, llénalo y continúa. Así el empalme queda parejo y fuerte.</li>
+</ul>
+<h2 class="ch">Capítulo 6: Escoria, limpieza y pasadas múltiples</h2>
+<p>La escoria es esa costra que cubre el cordón. Protege el metal mientras se enfría, pero hay que quitarla.</p>
+<ul>
+<li><strong>Pica con el martillo</strong> de ángulo (con gafas puestas, siempre) y <strong>cepilla con cepillo de alambre</strong> hasta ver el cordón limpio.</li>
+<li>Si vas a hacer otra pasada encima, <strong>limpia completamente entre pasadas.</strong> Soldar sobre escoria deja inclusiones dentro del cordón que lo debilitan, y por fuera no se ven.</li>
+<li>Revisa que no queden zonas donde el cordón anterior haya quedado muy alto o con valles profundos en los bordes. Esmerila un poco si hace falta para que la próxima pasada fusione bien.</li>
+<li>En juntas gruesas, el orden importa: una primera pasada de raíz con buena penetración, pasadas de relleno y una pasada final de acabado.</li>
+</ul>
+<h2 class="ch">Capítulo 7: Aprende a leer tu cordón</h2>
+<p>Tu cordón te habla. Esta tabla es tu traductor.</p>
+<figure><svg viewBox="0 0 600 420" role="img"><path d="M40 120 h90 M170 120 h90" stroke="#1A1A1A" stroke-width="5"/><rect x="40" y="120" width="220" height="50" fill="none" stroke="#1A1A1A" stroke-width="5"/><path d="M100 120 q50 -60 100 0" fill="#F2C9A0" stroke="#1A1A1A" stroke-width="4"/><path d="M92 120 q4 10 10 0 M198 120 q4 10 10 0" stroke="#E63946" stroke-width="5" fill="none"/><text x="150" y="210" font-size="24" fill="#E63946" text-anchor="middle" font-weight="800">Socavado</text><path d="M340 120 h90 M470 120 h90" stroke="#1A1A1A" stroke-width="5"/><rect x="340" y="120" width="220" height="50" fill="none" stroke="#1A1A1A" stroke-width="5"/><path d="M420 120 q-5 -95 30 -95 q35 0 30 95" fill="#F2C9A0" stroke="#1A1A1A" stroke-width="4"/><text x="450" y="210" font-size="24" fill="#E63946" text-anchor="middle" font-weight="800">Sobremonta</text><path d="M40 300 h90 M170 300 h90" stroke="#1A1A1A" stroke-width="5"/><rect x="40" y="300" width="220" height="50" fill="none" stroke="#1A1A1A" stroke-width="5"/><path d="M110 300 q40 -50 80 0" fill="#F2C9A0" stroke="#1A1A1A" stroke-width="4"/><path d="M140 304 l10 40 l10 -40" fill="none" stroke="#E63946" stroke-width="5"/><text x="150" y="390" font-size="24" fill="#E63946" text-anchor="middle" font-weight="800">Falta de penetración</text><path d="M340 300 h90 M470 300 h90" stroke="#1A1A1A" stroke-width="5"/><rect x="340" y="300" width="220" height="50" fill="none" stroke="#1A1A1A" stroke-width="5"/><path d="M400 300 q50 -55 100 0" fill="#F2C9A0" stroke="#1A1A1A" stroke-width="4"/><circle cx="430" cy="288" r="6" fill="#fff" stroke="#1A1A1A" stroke-width="3"/><circle cx="452" cy="276" r="6" fill="#fff" stroke="#1A1A1A" stroke-width="3"/><circle cx="470" cy="290" r="6" fill="#fff" stroke="#1A1A1A" stroke-width="3"/><text x="450" y="390" font-size="24" fill="#E63946" text-anchor="middle" font-weight="800">Porosidad</text></svg></figure>
+<table>
+<thead>
+<tr>
+<th>Defecto</th>
+<th>Cómo se ve</th>
+<th>Causa común</th>
+<th>Solución</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Porosidad</strong></td>
+<td>Huequitos en el cordón</td>
+<td>Metal sucio, electrodo húmedo, arco largo</td>
+<td>Limpia bien, seca electrodos, acorta el arco</td>
+</tr>
+<tr>
+<td><strong>Socavado</strong></td>
+<td>Ranura o canal en los bordes del cordón</td>
+<td>Amperaje alto, ángulo incorrecto, avance muy rápido</td>
+<td>Baja amperaje, pausa en los bordes</td>
+</tr>
+<tr>
+<td><strong>Falta de fusión</strong></td>
+<td>Cordón que queda "montado" sin unirse al metal base</td>
+<td>Amperaje bajo, avance muy rápido, ángulo incorrecto</td>
+<td>Sube amperaje, avanza más lento, apunta el arco a la junta</td>
+</tr>
+<tr>
+<td><strong>Salpicadura</strong></td>
+<td>Gotas de metal alrededor del cordón</td>
+<td>Arco largo, amperaje alto, polaridad equivocada</td>
+<td>Arco corto, ajusta amperaje, revisa polaridad</td>
+</tr>
+<tr>
+<td><strong>Escoria atrapada</strong></td>
+<td>Bolsas de escoria dentro del cordón</td>
+<td>No limpiar entre pasadas, mala manipulación</td>
+<td>Limpia a fondo entre pasadas</td>
+</tr>
+<tr>
+<td><strong>Traslape (overlap)</strong></td>
+<td>El metal se derrama sobre el borde sin fundirse</td>
+<td>Avance muy lento, amperaje bajo</td>
+<td>Aumenta velocidad y revisa amperaje</td>
+</tr>
+<tr>
+<td><strong>Grietas</strong></td>
+<td>Líneas finas en el cordón o a su lado</td>
+<td>Enfriamiento brusco, electrodo húmedo (en 7018), material sin precalentar, junta muy rígida</td>
+<td>Precalienta si aplica, seca electrodos, deja enfriar lentamente</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Cómo se ve un cordón de calidad:</strong></p>
+<ul>
+<li>Ondas finas, parejas y bien espaciadas, como escamas ordenadas.</li>
+<li>Ancho constante de principio a fin.</li>
+<li>Bordes suaves que se funden con el metal base, sin ranuras ni derrames.</li>
+<li>Un ligero refuerzo (un poquito de altura), sin exagerar.</li>
+<li>Sin poros, sin grietas y con el cráter final lleno.</li>
+</ul>
+<p><strong>Prueba de fuego:</strong> un buen entrenamiento es hacer cordones en dos placas, doblarlas o romperlas y mirar adentro. Si el interior tiene fusión pareja, vas por buen camino. (Para trabajos con códigos, las pruebas siguen los procedimientos oficiales.)</p>
+<h2 class="ch">Capítulo 8: Las posiciones (cuando el cordón se pone difícil)</h2>
+<ul>
+<li><strong>Plana (1G/1F):</strong> la más fácil. Aquí es donde empiezas y donde dominas lo básico.</li>
+<li><strong>Horizontal (2G/2F):</strong> la gravedad quiere tumbarte el charco. Menos amperaje, electrodo más inclinado hacia arriba y avance un poco más rápido.</li>
+<li><strong>Vertical (3G/3F):</strong> se puede subir o bajar. Subiendo logras más penetración y más control. Usa menos amperaje y un movimiento de "escalera" o triángulo si necesitas tejer. Cuida que el charco no se cuelgue.</li>
+<li><strong>Sobrecabeza (4G/4F):</strong> la más exigente. Amperaje más bajo, arco corto, charco chiquito y mucha paciencia. Usa ropa que te proteja del goteo de metal caliente.</li>
+</ul>
+<p>Regla general: <strong>en cualquier posición que no sea plana, baja el amperaje un poco y baja el tamaño del charco.</strong></p>
+<h2 class="ch">Bonus: MIG y TIG en un minuto</h2>
+<p><strong>MIG (GMAW):</strong></p>
+<ul>
+<li>Distancia del alambre a la pieza (stickout): aproximadamente 3/8" a 1/2".</li>
+<li>Gas común para acero: mezcla de 75% argón y 25% CO₂, con flujo de unos 15 a 25 pies cúbicos por hora (CFH). Corrientes de aire fuertes se llevan el gas y te dejan porosidad.</li>
+<li>Escucha el arco: debe sonar parejo, como tocino en el sartén. Un sonido de chasquidos fuertes indica ajuste incorrecto de voltaje o velocidad de alambre.</li>
+<li>Mantén un ángulo de 5° a 15°. Empujar da cordón más plano; arrastrar da más penetración.</li>
+</ul>
+<p><strong>TIG (GTAW):</strong></p>
+<ul>
+<li>Pieza <strong>impecablemente limpia</strong>. TIG es la más exigente en limpieza.</li>
+<li>Gas: argón puro, con flujo típico de 15 a 20 CFH.</li>
+<li>Tungsteno bien afilado, y mantén la punta lejos del charco para no contaminarlo.</li>
+<li>Usa el pedal o control de amperaje para manejar el calor, y acerca el material de aporte por el borde delantero del charco, sin sacarlo de la zona de protección del gas.</li>
+</ul>
+<h2 class="ch">Plan de práctica de 10 días</h2>
+<p>No se aprende leyendo. Se aprende quemando electrodos. Aquí va un plan sencillo con placa de acero sobrante de 1/4" y electrodos 6011 o 7018 de 1/8":</p>
+<table>
+<thead>
+<tr>
+<th>Día</th>
+<th>Práctica</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Arranque de arco: solo practica encender y mantener el arco, 15 minutos</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Líneas rectas (stringers) sin parar: enfócate en arco corto</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Líneas rectas: enfócate en velocidad constante</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Cordones paralelos a lo largo de la placa, uno al lado del otro</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Control del ángulo: haz tres cordones con ángulos distintos y compara</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Reinicios y cráter: practica empalmar y llenar el cráter</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Cordones con ligero tejido (zigzag o media luna)</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Junta en T (filete) en posición plana</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Junta a tope con separación y varias pasadas, limpiando escoria</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Prueba: dobla o rompe una placa y evalúa tu fusión interna</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Tip de oro:</strong> toma una foto de cada práctica. Cuando veas la diferencia del día 1 al día 10, vas a sentir el orgullo boricua en el pecho.</p>
+<h2 class="ch">Checklist del cordón perfecto</h2>
+<p>Imprímelo, pégalo en la pared del taller o guárdalo en el celular.</p>
+<ul>
+<li>☐ Seguridad lista: careta, guantes, ropa de protección, ventilación y extintor</li>
+<li>☐ Metal limpio hasta ver brillo</li>
+<li>☐ Piezas alineadas y con puntos de soldadura parejos</li>
+<li>☐ Pinza de tierra en metal limpio y cerca del trabajo</li>
+<li>☐ Electrodo correcto para el trabajo y seco</li>
+<li>☐ Amperaje y polaridad según la caja del electrodo</li>
+<li>☐ Prueba en un pedazo de metal sobrante</li>
+<li>☐ Arco corto</li>
+<li>☐ Ángulo de avance de 10° a 15°</li>
+<li>☐ Velocidad constante, mirando el charco</li>
+<li>☐ Cráter final lleno</li>
+<li>☐ Escoria picada y cepillada entre pasadas</li>
+<li>☐ Cordón revisado: ondas parejas, sin poros, sin socavado</li>
+</ul>
+<h2 class="ch">Mini diccionario del taller (versión boricua)</h2>
+<ul>
+<li><strong>Cordón:</strong> la línea de soldadura que dejas sobre la pieza.</li>
+<li><strong>Escoria:</strong> la costra que cubre el cordón y que hay que picar.</li>
+<li><strong>Charco:</strong> el metal fundido que se forma bajo el arco.</li>
+<li><strong>Socavado:</strong> la ranura que el arco deja en los bordes cuando te pasas de amperaje.</li>
+<li><strong>Porosidad:</strong> los huequitos que parecen queso suizo.</li>
+<li><strong>Pegarse el electrodo:</strong> cuando el electrodo se queda soldado a la pieza. Le pasa hasta al más veterano.</li>
+<li><strong>Bregar:</strong> lidiar con algo. "Hay que bregar con esa junta" quiere decir que la junta está difícil.</li>
+<li><strong>Quedó brutal:</strong> quedó espectacular, de primera.</li>
+<li><strong>Janguear en el taller:</strong> practicar sin presión, solo por el gusto de mejorar.</li>
+</ul>
+<h2>Para cerrar</h2>
+<p>Un cordón perfecto no nace de un secreto. Nace de repetir lo básico bien hecho una y otra vez: limpiar, ajustar, arco corto, ritmo parejo y revisar el trabajo con ojo crítico. Cada electrodo que quemas te hace mejor.</p>
+<p>No te frustres si los primeros cordones no quedan como los de las fotos. Todos los buenos soldadores empezaron pegando electrodos y llenando la placa de huequitos. Lo que los separa es que siguieron practicando.</p>
+<p>Si esta guía te ayudó, compártela con ese pana que también anda bregando con la máquina, y escríbeme por Instagram para contarme cómo te fue: <strong>@gab.albarran</strong>.</p>
+<p>¡Dale con ganas, y que esa soldadura salga brutal! 🔥</p>
+<p><em>Esta guía es solo con fines educativos. Sigue siempre las instrucciones del fabricante, las normas de seguridad y los códigos aplicables a tu trabajo.</em></p></body></html>
