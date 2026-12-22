@@ -19,6 +19,8 @@ const STORY = {
     art: (t, k) => pic(290, 930, D(t, at(k, 'foto'), .6), false) + hw(290, 640, 'DÍA 1', 54, D(t, at(k, 'foto'), .4), RDm) + arrow(450, 930, 630, 930, D(t, at(k, 'cuenta'), .3), MK, 10)
       + pic(790, 930, D(t, at(k, 'cuenta'), .6), true) + hw(790, 640, 'HOY', 54, D(t, at(k, 'cuenta'), .4), GRm) },
   tres_c: { l: ['LA PRUEBA DE QUE', 'SÍ SE PUEDE'], box: ['FUERZA PA’ SEGUIR', 'seguir', GRm], art: t => welder(540, 1240, 1.05, t, 'happy', 0) },
+  tres_d: { l: ['NADIE EMPEZÓ', 'SOLDANDO BONITO'], box: ['IGUAL QUE TÚ', 'tu', -1],
+    art: (t, k) => plateL(160, 920, 1050, 1) + messy(160, 920, 1050, D(t, at(k, 'feo'), .8)) + hw(540, 800, 'TODOS EMPEZARON ASÍ', 54, D(t, at(k, 'todos'), .6), RDm) },
   cierre: { l: ['GUARDA', 'ESTE VIDEO'], box: ['COMENTA "GUÍA"', 'guia', RDm],
     art: (t, k) => dr('M440 700 L640 700 L640 1060 L540 980 L440 1060 Z', D(t, at(k, 'guarda'), .6), MK, 12, '#FFE066') },
 };

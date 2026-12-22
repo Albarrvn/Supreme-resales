@@ -7,4 +7,5 @@ dos_b | Arco corto, velocidad pareja, y el ojo en el charco. Cuando la línea sa
 tres | Tres, la que casi nadie hace: le tomaría una foto a cada práctica.
 tres_b | Porque cuando sientas que no avanzas, miras la foto del día uno, y te das cuenta de todo lo que has mejorado.
 tres_c | Esa foto es la prueba de que sí se puede. Y te va a dar fuerza pa' seguir.
+tres_d | Y recuerda: nadie empezó soldando bonito. Todos empezaron con un cordón feo, igual que tú.
 cierre | Guarda este video pa' cuando empieces. Y si quieres el plan de diez días, comenta GUÍA.
