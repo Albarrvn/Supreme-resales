@@ -1,1 +1,76 @@
-{"fps": 30, "duration": 66.05, "shots": [{"key": "hook", "start": 0.15, "end": 6.95, "words": 17, "text": "Si empezara a soldar hoy, desde cero, har\u00eda estas tres cosas. La tercera casi nadie la hace."}, {"key": "uno", "start": 7.25, "end": 11.65, "words": 11, "text": "Uno: limpiar\u00eda el metal antes de cada cord\u00f3n, hasta ver brillo."}, {"key": "uno_b", "start": 11.95, "end": 16.75, "words": 12, "text": "Muchos cordones feos no son culpa tuya. Son \u00f3xido, pintura y grasa."}, {"key": "uno_c", "start": 17.05, "end": 21.45, "words": 11, "text": "Esmeriladora o cepillo, y quita todo hasta que el metal brille."}, {"key": "dos", "start": 21.75, "end": 27.75, "words": 15, "text": "Dos: quemar\u00eda una caja completa de electrodos haciendo solo l\u00edneas rectas. Nada de juntas todav\u00eda."}, {"key": "dos_b", "start": 28.05, "end": 36.45, "words": 21, "text": "Arco corto, velocidad pareja, y el ojo en el charco. Cuando la l\u00ednea sale bonita, ah\u00ed s\u00ed pasas a la junta."}, {"key": "tres", "start": 36.75, "end": 41.95, "words": 13, "text": "Tres, la que casi nadie hace: le tomar\u00eda una foto a cada pr\u00e1ctica."}, {"key": "tres_b", "start": 42.25, "end": 51.05, "words": 22, "text": "Porque cuando sientas que no avanzas, miras la foto del d\u00eda uno, y te das cuenta de todo lo que has mejorado."}, {"key": "tres_c", "start": 51.35, "end": 58.55, "words": 18, "text": "Esa foto es la prueba de que s\u00ed se puede. Y te va a dar fuerza pa' seguir."}, {"key": "cierre", "start": 58.85, "end": 65.25, "words": 16, "text": "Guarda este video pa' cuando empieces. Y si quieres el plan de diez d\u00edas, comenta GU\u00cdA."}]}
+{
+ "fps": 30,
+ "duration": 53.59,
+ "shots": [
+  {
+   "key": "hook",
+   "start": 0.15,
+   "end": 5.854,
+   "words": 17,
+   "text": "Si empezara a soldar hoy, desde cero, haría estas tres cosas. La tercera casi nadie la hace."
+  },
+  {
+   "key": "uno",
+   "start": 6.131,
+   "end": 10.03,
+   "words": 11,
+   "text": "Uno: limpiaría el metal antes de cada cordón, hasta ver brillo."
+  },
+  {
+   "key": "uno_b",
+   "start": 10.307,
+   "end": 15.752,
+   "words": 12,
+   "text": "Muchos cordones feos no son culpa tuya. Son óxido, pintura y grasa."
+  },
+  {
+   "key": "uno_c",
+   "start": 16.03,
+   "end": 19.835,
+   "words": 11,
+   "text": "Esmeriladora o cepillo, y quita todo hasta que el metal brille."
+  },
+  {
+   "key": "dos",
+   "start": 20.113,
+   "end": 26.419,
+   "words": 15,
+   "text": "Dos: quemaría una caja completa de electrodos haciendo solo líneas rectas. Nada de juntas todavía."
+  },
+  {
+   "key": "dos_b",
+   "start": 26.696,
+   "end": 32.187,
+   "words": 21,
+   "text": "Arco corto, velocidad pareja, y el ojo en el charco. Cuando la línea sale bonita, ahí sí pasas a la junta."
+  },
+  {
+   "key": "tres",
+   "start": 32.465,
+   "end": 36.344,
+   "words": 13,
+   "text": "Tres, la que casi nadie hace: le tomaría una foto a cada práctica."
+  },
+  {
+   "key": "tres_b",
+   "start": 36.622,
+   "end": 42.613,
+   "words": 22,
+   "text": "Porque cuando sientas que no avanzas, miras la foto del día uno, y te das cuenta de todo lo que has mejorado."
+  },
+  {
+   "key": "tres_c",
+   "start": 42.891,
+   "end": 46.9,
+   "words": 18,
+   "text": "Esa foto es la prueba de que sí se puede. Y te va a dar fuerza pa' seguir."
+  },
+  {
+   "key": "cierre",
+   "start": 47.178,
+   "end": 52.835,
+   "words": 16,
+   "text": "Guarda este video pa' cuando empieces. Y si quieres el plan de diez días, comenta GUÍA."
+  }
+ ]
+}
