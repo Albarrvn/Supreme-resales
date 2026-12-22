@@ -433,7 +433,7 @@ const fit = (s, max, wpx = 760) => Math.min(max, wpx / (s.length * .66));
 function plateL(x0, x1, y, p) { return dr(`M${x0} ${y} L${x1} ${y} L${x1} ${y + 60} L${x0} ${y + 60} Z`, p, MK, 8); }
 function messy(x0, x1, y, p) { if (p <= 0) return ''; let d = `M${x0} ${y}`; for (let x = x0 + 20, i = 0; x <= x1; x += 20, i++) d += ` Q${x - 10} ${y - 30 - rnd(i) * 70} ${x} ${y - 10 - rnd(i + 9) * 30}`;
   let o = `<path d="${d} L${x1} ${y} Z" fill="${RDm}" opacity=".25"/>` + dr(d, p, MK, 7);
-  for (let i = 0; i < 14; i++) if (p > i / 14) o += `<circle cx="${x0 + rnd(i * 3) * (x1 - x0)}" cy="${y - 60 - rnd(i * 7) * 120}" r="${5 + rnd(i) * 7}" fill="${MK}"/>`; return o; }
+  for (let i = 0; i < 14; i++) if (p > i / 14) o += `<circle cx="${x0 + rnd(i * 3) * (x1 - x0)}" cy="${y - 50 - rnd(i * 7) * 70}" r="${5 + rnd(i) * 7}" fill="${MK}"/>`; return o; }
 function poresOn(x0, x1, y, p) { let o = ''; [[.2, 16], [.4, 22], [.62, 14], [.8, 18]].forEach(([f, r], i) => { const q = clamp(p * 4 - i, 0, 1); if (q > 0) o += `<circle cx="${mix(x0, x1, f)}" cy="${y - 22}" r="${r * pop(q, 0)}" fill="${BD}" stroke="${MK}" stroke-width="5"/>`; }); return o; }
 function eye(x, y, p) { return dr(`M${x - 110} ${y} Q${x} ${y - 90} ${x + 110} ${y} Q${x} ${y + 90} ${x - 110} ${y} Z`, p, MK, 9) + (p >= 1 ? `<circle cx="${x}" cy="${y}" r="34" fill="${MK}"/><circle cx="${x + 10}" cy="${y - 10}" r="9" fill="#fff"/>` : ''); }
 function welder(x, y, s, t, expr = 'happy', visor = 0, armR = -60) { return character({ type: 'pro', x, y, s, expr, armR, armL: 20, hop: idle(t), visor, hold: 'holder' }, t); }

@@ -1,1 +1,83 @@
-window.TIMING={"fps": 30, "duration": 67.95, "shots": [{"key": "hook", "start": 0.15, "end": 4.95, "words": 12, "text": "Puedes soldar mejor ma\u00f1ana sin prender la m\u00e1quina. Te ense\u00f1o tres formas."}, {"key": "intro", "start": 5.25, "end": 11.25, "words": 15, "text": "La mayor\u00eda prende la m\u00e1quina y espera que salga bonito. Los buenos se preparan antes."}, {"key": "uno", "start": 11.55, "end": 17.95, "words": 16, "text": "Uno: el ensayo en seco. Con la m\u00e1quina apagada, recorre la junta completa con el electrodo."}, {"key": "uno_b", "start": 18.25, "end": 26.25, "words": 20, "text": "Si la mano no te llega c\u00f3moda de punta a punta, tampoco te va a llegar con el arco prendido."}, {"key": "dos", "start": 26.55, "end": 31.75, "words": 13, "text": "Dos: tu cuerpo manda. Pies firmes, codo apoyado, y respira antes de arrancar."}, {"key": "dos_b", "start": 32.05, "end": 38.05, "words": 15, "text": "Un pulso tranquilo hace un cord\u00f3n tranquilo. Un pulso nervioso se nota en cada onda."}, {"key": "dos_c", "start": 38.35, "end": 43.15, "words": 12, "text": "Si est\u00e1s inc\u00f3modo, para, acom\u00f3date, y vuelve a empezar. No hay prisa."}, {"key": "tres", "start": 43.45, "end": 49.45, "words": 15, "text": "Tres: aprende a leer cordones. Mira uno bueno y uno malo, y busca la diferencia."}, {"key": "tres_b", "start": 49.75, "end": 54.15, "words": 11, "text": "Ondas parejas, bordes limpios, sin huequitos. Cuando sabes verlo, sabes corregirlo."}, {"key": "tres_c", "start": 54.45, "end": 59.25, "words": 12, "text": "Mira los tuyos de la semana pasada. Ah\u00ed est\u00e1 tu mejor clase."}, {"key": "cierre", "start": 59.55, "end": 67.15, "words": 19, "text": "As\u00ed, cuando prendas la m\u00e1quina, ya lo practicaste diez veces. Comenta GU\u00cdA y te mando el plan de pr\u00e1ctica."}]}
+window.TIMING={
+ "fps": 30,
+ "duration": 56.72,
+ "shots": [
+  {
+   "key": "hook",
+   "start": 0.15,
+   "end": 4.594,
+   "words": 12,
+   "text": "Puedes soldar mejor mañana sin prender la máquina. Te enseño tres formas."
+  },
+  {
+   "key": "intro",
+   "start": 4.872,
+   "end": 9.844,
+   "words": 15,
+   "text": "La mayoría prende la máquina y espera que salga bonito. Los buenos se preparan antes."
+  },
+  {
+   "key": "uno",
+   "start": 10.122,
+   "end": 15.844,
+   "words": 16,
+   "text": "Uno: el ensayo en seco. Con la máquina apagada, recorre la junta completa con el electrodo."
+  },
+  {
+   "key": "uno_b",
+   "start": 16.122,
+   "end": 20.576,
+   "words": 20,
+   "text": "Si la mano no te llega cómoda de punta a punta, tampoco te va a llegar con el arco prendido."
+  },
+  {
+   "key": "dos",
+   "start": 20.854,
+   "end": 25.354,
+   "words": 13,
+   "text": "Dos: tu cuerpo manda. Pies firmes, codo apoyado, y respira antes de arrancar."
+  },
+  {
+   "key": "dos_b",
+   "start": 25.631,
+   "end": 30.307,
+   "words": 15,
+   "text": "Un pulso tranquilo hace un cordón tranquilo. Un pulso nervioso se nota en cada onda."
+  },
+  {
+   "key": "dos_c",
+   "start": 30.585,
+   "end": 34.817,
+   "words": 12,
+   "text": "Si estás incómodo, para, acomódate, y vuelve a empezar. No hay prisa."
+  },
+  {
+   "key": "tres",
+   "start": 35.094,
+   "end": 39.974,
+   "words": 15,
+   "text": "Tres: aprende a leer cordones. Mira uno bueno y uno malo, y busca la diferencia."
+  },
+  {
+   "key": "tres_b",
+   "start": 40.252,
+   "end": 45.233,
+   "words": 11,
+   "text": "Ondas parejas, bordes limpios, sin huequitos. Cuando sabes verlo, sabes corregirlo."
+  },
+  {
+   "key": "tres_c",
+   "start": 45.511,
+   "end": 49.344,
+   "words": 12,
+   "text": "Mira los tuyos de la semana pasada. Ahí está tu mejor clase."
+  },
+  {
+   "key": "cierre",
+   "start": 49.622,
+   "end": 55.965,
+   "words": 19,
+   "text": "Así, cuando prendas la máquina, ya lo practicaste diez veces. Comenta GUÍA y te mando el plan de práctica."
+  }
+ ]
+}

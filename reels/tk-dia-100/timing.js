@@ -1,6 +1,6 @@
 window.TIMING={
  "fps": 30,
- "duration": 51.6,
+ "duration": 57.48,
  "shots": [
   {
    "key": "hook",
@@ -40,13 +40,13 @@ window.TIMING={
   {
    "key": "medio",
    "start": 25.807,
-   "end": 30.752,
+   "end": 30.733,
    "words": 17,
    "text": "Y ahí es donde mucha gente se rinde. Piensan que no tienen talento. Pero no es talento."
   },
   {
    "key": "giro",
-   "start": 31.03,
+   "start": 31.011,
    "end": 34.502,
    "words": 11,
    "text": "Y aquí está lo que casi nadie te explica cuando empiezas."
@@ -54,21 +54,28 @@ window.TIMING={
   {
    "key": "secreto",
    "start": 34.78,
-   "end": 39.465,
+   "end": 39.409,
    "words": 15,
    "text": "Deja de mirar el arco. Mira el charco. El metal derretido te dice cuándo avanzar."
   },
   {
    "key": "dia100",
-   "start": 39.743,
-   "end": 44.474,
+   "start": 39.687,
+   "end": 44.456,
    "words": 16,
    "text": "Día cien. Ondas parejas, el mismo ancho de punta a punta. Ese cordón no es suerte."
   },
   {
+   "key": "dia100_b",
+   "start": 44.733,
+   "end": 50.465,
+   "words": 21,
+   "text": "Y ese día cien te va a llegar a ti también. Pero solo si no te rindes en el día diez."
+  },
+  {
    "key": "cierre",
-   "start": 44.752,
-   "end": 50.854,
+   "start": 50.743,
+   "end": 56.733,
    "words": 18,
    "text": "Es práctica. Nadie nace sabiendo. ¿En qué día vas tú? Comenta, y si quieres la rutina, comenta GUÍA."
   }
