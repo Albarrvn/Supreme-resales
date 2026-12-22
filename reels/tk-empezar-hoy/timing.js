@@ -1,6 +1,6 @@
 window.TIMING={
  "fps": 30,
- "duration": 53.59,
+ "duration": 59.47,
  "shots": [
   {
    "key": "hook",
@@ -40,35 +40,42 @@ window.TIMING={
   {
    "key": "dos_b",
    "start": 26.696,
-   "end": 32.187,
+   "end": 32.28,
    "words": 21,
    "text": "Arco corto, velocidad pareja, y el ojo en el charco. Cuando la línea sale bonita, ahí sí pasas a la junta."
   },
   {
    "key": "tres",
-   "start": 32.465,
-   "end": 36.344,
+   "start": 32.557,
+   "end": 36.419,
    "words": 13,
    "text": "Tres, la que casi nadie hace: le tomaría una foto a cada práctica."
   },
   {
    "key": "tres_b",
-   "start": 36.622,
-   "end": 42.613,
+   "start": 36.696,
+   "end": 42.687,
    "words": 22,
    "text": "Porque cuando sientas que no avanzas, miras la foto del día uno, y te das cuenta de todo lo que has mejorado."
   },
   {
    "key": "tres_c",
-   "start": 42.891,
-   "end": 46.9,
+   "start": 42.965,
+   "end": 46.974,
    "words": 18,
    "text": "Esa foto es la prueba de que sí se puede. Y te va a dar fuerza pa' seguir."
   },
   {
+   "key": "tres_d",
+   "start": 47.252,
+   "end": 52.863,
+   "words": 15,
+   "text": "Y recuerda: nadie empezó soldando bonito. Todos empezaron con un cordón feo, igual que tú."
+  },
+  {
    "key": "cierre",
-   "start": 47.178,
-   "end": 52.835,
+   "start": 53.141,
+   "end": 58.724,
    "words": 16,
    "text": "Guarda este video pa' cuando empieces. Y si quieres el plan de diez días, comenta GUÍA."
   }
