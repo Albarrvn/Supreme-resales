@@ -1,0 +1,10 @@
+hook | Tu primer cordón va a salir feo. El mío también. Pero el día cien lo cambia una sola cosa.
+dia1 | Día uno. Prendes la máquina, el electrodo se pega, y el cordón parece un nido de gallina.
+porque1 | ¿Por qué? Arco muy largo, y los ojos pegados a la chispa. Normal, mano. Todos empezamos así.
+dia10 | Día diez. Ya el arco no se te apaga. Pero el cordón sale flaco, como un hilo.
+porque10 | Vas muy rápido. Tienes miedo de quemar la pieza, y no le das tiempo al metal.
+medio | Y ahí es donde mucha gente se rinde. Piensan que no tienen talento. Pero no es talento.
+giro | Y aquí está lo que casi nadie te explica cuando empiezas.
+secreto | Deja de mirar el arco. Mira el charco. El metal derretido te dice cuándo avanzar.
+dia100 | Día cien. Ondas parejas, el mismo ancho de punta a punta. Ese cordón no es suerte.
+cierre | Es práctica. Nadie nace sabiendo. ¿En qué día vas tú? Comenta, y si quieres la rutina, comenta GUÍA.

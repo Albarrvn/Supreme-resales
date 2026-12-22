@@ -1,0 +1,12 @@
+hook | Nadie respeta al soldador, hasta que algo se rompe.
+reja | La reja que cuida tu casa. La soldó alguien.
+puente | El puente por donde pasas todos los días. Lo soldó alguien.
+barco | El barco que trae la comida a la isla. Lo soldó alguien.
+grua | La grúa que levanta los contenedores en el muelle. La soldó alguien.
+edificio | Las vigas del edificio donde trabajas. Las soldó alguien.
+carro | El chasis del carro que manejas. Lo soldó alguien.
+nadie | Nadie lo ve. Nadie lo aplaude. Trabaja con calor, con chispas y con la careta puesta todo el día.
+giro | Pero cuando algo se rompe, ¿a quién llaman? Al soldador.
+oficio | Y eso no es suerte. Es un oficio que se aprende, con paciencia y con muchos cordones feos al principio.
+final | Así que si estás aprendiendo, no estás perdiendo el tiempo. Estás aprendiendo a sostener el mundo.
+cierre | Etiqueta a un soldador que respetes. Y si estás empezando, comenta GUÍA.

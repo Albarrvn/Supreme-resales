@@ -1,0 +1,11 @@
+hook | Ese cordón feo que te da vergüenza es el mejor maestro que vas a tener.
+intro | Porque cada defecto te dice exactamente qué hiciste mal. Solo tienes que saber leerlo.
+intro_b | Mira estos cuatro, y dime cuál te ha salido a ti.
+poros | ¿Tiene huequitos? Pieza sucia, electrodo húmedo o arco muy largo. Limpia bien y acorta el arco.
+flaco | ¿Salió flaco, como un hilo? Ibas muy rápido. Baja la velocidad y deja que el charco se forme.
+gordo | ¿Salió alto y redondo, montado encima? Poco amperaje. Súbele un poquito.
+zanja | ¿Tiene una zanja al lado? Mucho amperaje o mal ángulo. Bájale y corrige la mano.
+escoria | ¿Quedó escoria atrapada adentro? No limpiaste entre pasadas. Pica y cepilla siempre.
+final | El cordón feo no es un fracaso. Es tu soldadura diciéndote qué cambiar.
+final_b | Todos los soldadores buenos tuvieron cordones así. La diferencia es que no se rindieron.
+cierre | Comenta qué defecto te sale más a ti. Y si quieres la tabla completa, comenta GUÍA.

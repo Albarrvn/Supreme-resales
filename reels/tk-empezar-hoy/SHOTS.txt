@@ -1,0 +1,10 @@
+hook | Si empezara a soldar hoy, desde cero, haría estas tres cosas. La tercera casi nadie la hace.
+uno | Uno: limpiaría el metal antes de cada cordón, hasta ver brillo.
+uno_b | Muchos cordones feos no son culpa tuya. Son óxido, pintura y grasa.
+uno_c | Esmeriladora o cepillo, y quita todo hasta que el metal brille.
+dos | Dos: quemaría una caja completa de electrodos haciendo solo líneas rectas. Nada de juntas todavía.
+dos_b | Arco corto, velocidad pareja, y el ojo en el charco. Cuando la línea sale bonita, ahí sí pasas a la junta.
+tres | Tres, la que casi nadie hace: le tomaría una foto a cada práctica.
+tres_b | Porque cuando sientas que no avanzas, miras la foto del día uno, y te das cuenta de todo lo que has mejorado.
+tres_c | Esa foto es la prueba de que sí se puede. Y te va a dar fuerza pa' seguir.
+cierre | Guarda este video pa' cuando empieces. Y si quieres el plan de diez días, comenta GUÍA.
