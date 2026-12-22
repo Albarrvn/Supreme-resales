@@ -1,1 +1,83 @@
-window.TIMING={"fps": 30, "duration": 65.95, "shots": [{"key": "hook", "start": 0.15, "end": 6.15, "words": 15, "text": "Ese cord\u00f3n feo que te da verg\u00fcenza es el mejor maestro que vas a tener."}, {"key": "intro", "start": 6.45, "end": 12.05, "words": 14, "text": "Porque cada defecto te dice exactamente qu\u00e9 hiciste mal. Solo tienes que saber leerlo."}, {"key": "intro_b", "start": 12.35, "end": 16.75, "words": 11, "text": "Mira estos cuatro, y dime cu\u00e1l te ha salido a ti."}, {"key": "poros", "start": 17.05, "end": 23.45, "words": 16, "text": "\u00bfTiene huequitos? Pieza sucia, electrodo h\u00famedo o arco muy largo. Limpia bien y acorta el arco."}, {"key": "flaco", "start": 23.75, "end": 30.95, "words": 18, "text": "\u00bfSali\u00f3 flaco, como un hilo? Ibas muy r\u00e1pido. Baja la velocidad y deja que el charco se forme."}, {"key": "gordo", "start": 31.25, "end": 35.65, "words": 11, "text": "\u00bfSali\u00f3 alto y redondo, montado encima? Poco amperaje. S\u00fabele un poquito."}, {"key": "zanja", "start": 35.95, "end": 41.95, "words": 15, "text": "\u00bfTiene una zanja al lado? Mucho amperaje o mal \u00e1ngulo. B\u00e1jale y corrige la mano."}, {"key": "escoria", "start": 42.25, "end": 47.05, "words": 12, "text": "\u00bfQued\u00f3 escoria atrapada adentro? No limpiaste entre pasadas. Pica y cepilla siempre."}, {"key": "final", "start": 47.35, "end": 52.55, "words": 13, "text": "El cord\u00f3n feo no es un fracaso. Es tu soldadura dici\u00e9ndote qu\u00e9 cambiar."}, {"key": "final_b", "start": 52.85, "end": 58.45, "words": 14, "text": "Todos los soldadores buenos tuvieron cordones as\u00ed. La diferencia es que no se rindieron."}, {"key": "cierre", "start": 58.75, "end": 65.15, "words": 16, "text": "Comenta qu\u00e9 defecto te sale m\u00e1s a ti. Y si quieres la tabla completa, comenta GU\u00cdA."}]}
+window.TIMING={
+ "fps": 30,
+ "duration": 57.67,
+ "shots": [
+  {
+   "key": "hook",
+   "start": 0.15,
+   "end": 4.187,
+   "words": 15,
+   "text": "Ese cordón feo que te da vergüenza es el mejor maestro que vas a tener."
+  },
+  {
+   "key": "intro",
+   "start": 4.465,
+   "end": 9.631,
+   "words": 14,
+   "text": "Porque cada defecto te dice exactamente qué hiciste mal. Solo tienes que saber leerlo."
+  },
+  {
+   "key": "intro_b",
+   "start": 9.909,
+   "end": 13.363,
+   "words": 11,
+   "text": "Mira estos cuatro, y dime cuál te ha salido a ti."
+  },
+  {
+   "key": "poros",
+   "start": 13.641,
+   "end": 20.28,
+   "words": 16,
+   "text": "¿Tiene huequitos? Pieza sucia, electrodo húmedo o arco muy largo. Limpia bien y acorta el arco."
+  },
+  {
+   "key": "flaco",
+   "start": 20.557,
+   "end": 25.548,
+   "words": 18,
+   "text": "¿Salió flaco, como un hilo? Ibas muy rápido. Baja la velocidad y deja que el charco se forme."
+  },
+  {
+   "key": "gordo",
+   "start": 25.826,
+   "end": 30.224,
+   "words": 11,
+   "text": "¿Salió alto y redondo, montado encima? Poco amperaje. Súbele un poquito."
+  },
+  {
+   "key": "zanja",
+   "start": 30.502,
+   "end": 36.048,
+   "words": 15,
+   "text": "¿Tiene una zanja al lado? Mucho amperaje o mal ángulo. Bájale y corrige la mano."
+  },
+  {
+   "key": "escoria",
+   "start": 36.326,
+   "end": 41.335,
+   "words": 12,
+   "text": "¿Quedó escoria atrapada adentro? No limpiaste entre pasadas. Pica y cepilla siempre."
+  },
+  {
+   "key": "final",
+   "start": 41.613,
+   "end": 46.585,
+   "words": 13,
+   "text": "El cordón feo no es un fracaso. Es tu soldadura diciéndote qué cambiar."
+  },
+  {
+   "key": "final_b",
+   "start": 46.863,
+   "end": 51.854,
+   "words": 14,
+   "text": "Todos los soldadores buenos tuvieron cordones así. La diferencia es que no se rindieron."
+  },
+  {
+   "key": "cierre",
+   "start": 52.131,
+   "end": 56.919,
+   "words": 16,
+   "text": "Comenta qué defecto te sale más a ti. Y si quieres la tabla completa, comenta GUÍA."
+  }
+ ]
+}

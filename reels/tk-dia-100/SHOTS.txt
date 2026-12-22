@@ -7,4 +7,5 @@ medio | Y ahí es donde mucha gente se rinde. Piensan que no tienen talento. Per
 giro | Y aquí está lo que casi nadie te explica cuando empiezas.
 secreto | Deja de mirar el arco. Mira el charco. El metal derretido te dice cuándo avanzar.
 dia100 | Día cien. Ondas parejas, el mismo ancho de punta a punta. Ese cordón no es suerte.
+dia100_b | Y ese día cien te va a llegar a ti también. Pero solo si no te rindes en el día diez.
 cierre | Es práctica. Nadie nace sabiendo. ¿En qué día vas tú? Comenta, y si quieres la rutina, comenta GUÍA.

@@ -21,6 +21,8 @@ const STORY = {
       + arrow(560, 830, 740, 1040, D(t, at(k, 'charco'), .4), GRm, 10) + (t > at(k, 'charco') ? puddle(760, 1110, 80 + 6 * Math.sin(t * 6)) : '') + check(900, 980, D(t, at(k, 'charco') + .3, .3), .7) },
   dia100: { l: ['DÍA 100'], size: 150, box: ['NO ES SUERTE', 'suerte', GRm],
     art: (t, k) => plateL(160, 920, 1050, D(t, T[k] + .2, .4)) + beadSide(160, 920, 1050, D(t, at(k, 'ondas'), 1.4), 44) + check(540, 800, D(t, at(k, 'punta', -1), .4), 1.2) },
+  dia100_b: { l: ['TU DÍA 100', 'TAMBIÉN LLEGA'], box: ['SI NO TE RINDES', 'rindes', RDm],
+    art: (t, k) => [['DÍA 1', 0], ['DÍA 10', 1], ['DÍA 100', 2]].map(([s, i]) => hw(200 + i * 340, 1000 - i * 140, s, 56, D(t, T[k] + .2 + i * .3, .3), i === 2 ? GRm : MK)).join('') + arrow(260, 930, 840, 720, D(t, at(k, 'llegar'), .6), GRm, 10) + xmark(540, 900, D(t, at(k, 'diez'), .3), .8) },
   cierre: { l: ['¿EN QUÉ DÍA', 'VAS TÚ?'], box: ['COMENTA "GUÍA"', 'guia', RDm],
     art: (t, k) => pills(t, [['DÍA 1', at(k, 'dia') + .2], ['DÍA 10', at(k, 'dia') + .5], ['DÍA 100', at(k, 'dia') + .8]], 680, 170) },
 };

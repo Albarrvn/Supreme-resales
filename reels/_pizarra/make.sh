@@ -27,7 +27,7 @@ im.save('sheet.jpg')"; rm -f st_*.jpg ;;
 final) "$ME" "$D" page; DUR=$(python3 -c "import json;print(json.load(open('timing.json'))['duration'])")
   PAGE=$N.html DUR=$DUR FPS=60 SCALE=2 CRF=16 OUT=video_hd.mp4 node render.js > render.log 2>&1
   ffmpeg -y -v error -i video_hd.mp4 -i mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 256k -shortest sin_cierre.mp4
-  "$R/endcard/add_endcard.sh" sin_cierre.mp4 ${N}_final.mp4 && rm -f video_hd.mp4 sin_cierre.mp4
+  "$R/endcard/add_endcard.sh" sin_cierre.mp4 ${N}_final.mp4; rm -f video_hd.mp4 sin_cierre.mp4
   TH=$(python3 -c "import json;print(round(json.load(open('timing.json'))['shots'][0]['end']-.1,2))")
   sed 's/^function render(t) {/function caption(){return "";}\nfunction render(t) {/' $N.html > th.html && PAGE=th.html node stills.js $TH >/dev/null && mv st_$TH.jpg miniatura.jpg && rm th.html
   echo FINAL_OK $N ;;
