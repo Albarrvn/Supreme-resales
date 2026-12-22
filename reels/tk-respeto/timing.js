@@ -1,1 +1,90 @@
-window.TIMING={"fps": 30, "duration": 63.45, "shots": [{"key": "hook", "start": 0.15, "end": 3.75, "words": 9, "text": "Nadie respeta al soldador, hasta que algo se rompe."}, {"key": "reja", "start": 4.05, "end": 7.65, "words": 9, "text": "La reja que cuida tu casa. La sold\u00f3 alguien."}, {"key": "puente", "start": 7.95, "end": 12.35, "words": 11, "text": "El puente por donde pasas todos los d\u00edas. Lo sold\u00f3 alguien."}, {"key": "barco", "start": 12.65, "end": 17.45, "words": 12, "text": "El barco que trae la comida a la isla. Lo sold\u00f3 alguien."}, {"key": "grua", "start": 17.75, "end": 22.55, "words": 12, "text": "La gr\u00faa que levanta los contenedores en el muelle. La sold\u00f3 alguien."}, {"key": "edificio", "start": 22.85, "end": 26.45, "words": 9, "text": "Las vigas del edificio donde trabajas. Las sold\u00f3 alguien."}, {"key": "carro", "start": 26.75, "end": 30.35, "words": 9, "text": "El chasis del carro que manejas. Lo sold\u00f3 alguien."}, {"key": "nadie", "start": 30.65, "end": 38.25, "words": 19, "text": "Nadie lo ve. Nadie lo aplaude. Trabaja con calor, con chispas y con la careta puesta todo el d\u00eda."}, {"key": "giro", "start": 38.55, "end": 42.55, "words": 10, "text": "Pero cuando algo se rompe, \u00bfa qui\u00e9n llaman? Al soldador."}, {"key": "oficio", "start": 42.85, "end": 50.85, "words": 20, "text": "Y eso no es suerte. Es un oficio que se aprende, con paciencia y con muchos cordones feos al principio."}, {"key": "final", "start": 51.15, "end": 57.55, "words": 16, "text": "As\u00ed que si est\u00e1s aprendiendo, no est\u00e1s perdiendo el tiempo. Est\u00e1s aprendiendo a sostener el mundo."}, {"key": "cierre", "start": 57.85, "end": 62.65, "words": 12, "text": "Etiqueta a un soldador que respetes. Y si est\u00e1s empezando, comenta GU\u00cdA."}]}
+window.TIMING={
+ "fps": 30,
+ "duration": 56.31,
+ "shots": [
+  {
+   "key": "hook",
+   "start": 0.15,
+   "end": 3.974,
+   "words": 9,
+   "text": "Nadie respeta al soldador, hasta que algo se rompe."
+  },
+  {
+   "key": "reja",
+   "start": 4.252,
+   "end": 6.854,
+   "words": 9,
+   "text": "La reja que cuida tu casa. La soldó alguien."
+  },
+  {
+   "key": "puente",
+   "start": 7.131,
+   "end": 10.27,
+   "words": 11,
+   "text": "El puente por donde pasas todos los días. Lo soldó alguien."
+  },
+  {
+   "key": "barco",
+   "start": 10.548,
+   "end": 14.548,
+   "words": 12,
+   "text": "El barco que trae la comida a la isla. Lo soldó alguien."
+  },
+  {
+   "key": "grua",
+   "start": 14.826,
+   "end": 20.206,
+   "words": 12,
+   "text": "La grúa que levanta los contenedores en el muelle. La soldó alguien."
+  },
+  {
+   "key": "edificio",
+   "start": 20.483,
+   "end": 23.974,
+   "words": 9,
+   "text": "Las vigas del edificio donde trabajas. Las soldó alguien."
+  },
+  {
+   "key": "carro",
+   "start": 24.252,
+   "end": 27.539,
+   "words": 9,
+   "text": "El chasis del carro que manejas. Lo soldó alguien."
+  },
+  {
+   "key": "nadie",
+   "start": 27.817,
+   "end": 33.965,
+   "words": 19,
+   "text": "Nadie lo ve. Nadie lo aplaude. Trabaja con calor, con chispas y con la careta puesta todo el día."
+  },
+  {
+   "key": "giro",
+   "start": 34.243,
+   "end": 38.011,
+   "words": 10,
+   "text": "Pero cuando algo se rompe, ¿a quién llaman? Al soldador."
+  },
+  {
+   "key": "oficio",
+   "start": 38.289,
+   "end": 44.15,
+   "words": 20,
+   "text": "Y eso no es suerte. Es un oficio que se aprende, con paciencia y con muchos cordones feos al principio."
+  },
+  {
+   "key": "final",
+   "start": 44.428,
+   "end": 50.215,
+   "words": 16,
+   "text": "Así que si estás aprendiendo, no estás perdiendo el tiempo. Estás aprendiendo a sostener el mundo."
+  },
+  {
+   "key": "cierre",
+   "start": 50.493,
+   "end": 55.557,
+   "words": 12,
+   "text": "Etiqueta a un soldador que respetes. Y si estás empezando, comenta GUÍA."
+  }
+ ]
+}
