@@ -1,1 +1,83 @@
-window.TIMING={"fps": 30, "duration": 73.55, "shots": [{"key": "hook", "start": 0.15, "end": 8.15, "words": 20, "text": "Tu primer d\u00eda en un taller no te van a poner a soldar. Te van a poner a hacer esto."}, {"key": "limpiar", "start": 8.45, "end": 14.05, "words": 14, "text": "A barrer, a recoger, a limpiar escoria del piso. Y mucha gente se ofende."}, {"key": "esmerilar", "start": 14.35, "end": 19.95, "words": 14, "text": "Despu\u00e9s, a esmerilar piezas. Horas biselando y limpiando lo que otro va a soldar."}, {"key": "cargar", "start": 20.25, "end": 24.25, "words": 10, "text": "A cargar vigas, a buscar material, a acomodar el almac\u00e9n."}, {"key": "medir", "start": 24.55, "end": 31.75, "words": 18, "text": "Y a medir y marcar. Porque un corte mal medido no lo arregla el mejor cord\u00f3n del mundo."}, {"key": "mirar", "start": 32.05, "end": 38.05, "words": 15, "text": "Pero aqu\u00ed est\u00e1 el secreto. Mientras haces todo eso, mira a los viejos del taller."}, {"key": "mirar_b", "start": 38.35, "end": 44.35, "words": 15, "text": "C\u00f3mo se paran, c\u00f3mo limpian, c\u00f3mo revisan su trabajo. Eso no lo ense\u00f1a ning\u00fan video."}, {"key": "preguntar", "start": 44.65, "end": 50.25, "words": 14, "text": "Y pregunta. Con respeto, en el momento correcto. El que pregunta aprende el doble."}, {"key": "subir", "start": 50.55, "end": 57.35, "words": 17, "text": "El que hace bien lo peque\u00f1o, r\u00e1pido le dan lo grande. As\u00ed se sube en este oficio."}, {"key": "subir_b", "start": 57.65, "end": 65.65, "words": 20, "text": "Nadie nace sabiendo soldar. Pero el que llega temprano, escucha y no se queja, ese es el que se queda."}, {"key": "cierre", "start": 65.95, "end": 72.75, "words": 17, "text": "\u00bfQu\u00e9 te pusieron a hacer tu primer d\u00eda? Comenta. Y si quieres practicar en casa, comenta GU\u00cdA."}]}
+window.TIMING={
+ "fps": 30,
+ "duration": 59.35,
+ "shots": [
+  {
+   "key": "hook",
+   "start": 0.15,
+   "end": 4.78,
+   "words": 20,
+   "text": "Tu primer día en un taller no te van a poner a soldar. Te van a poner a hacer esto."
+  },
+  {
+   "key": "limpiar",
+   "start": 5.057,
+   "end": 10.039,
+   "words": 14,
+   "text": "A barrer, a recoger, a limpiar escoria del piso. Y mucha gente se ofende."
+  },
+  {
+   "key": "esmerilar",
+   "start": 10.317,
+   "end": 15.243,
+   "words": 14,
+   "text": "Después, a esmerilar piezas. Horas biselando y limpiando lo que otro va a soldar."
+  },
+  {
+   "key": "cargar",
+   "start": 15.52,
+   "end": 19.381,
+   "words": 10,
+   "text": "A cargar vigas, a buscar material, a acomodar el almacén."
+  },
+  {
+   "key": "medir",
+   "start": 19.659,
+   "end": 25.27,
+   "words": 18,
+   "text": "Y a medir y marcar. Porque un corte mal medido no lo arregla el mejor cordón del mundo."
+  },
+  {
+   "key": "mirar",
+   "start": 25.548,
+   "end": 30.854,
+   "words": 15,
+   "text": "Pero aquí está el secreto. Mientras haces todo eso, mira a los viejos del taller."
+  },
+  {
+   "key": "mirar_b",
+   "start": 31.131,
+   "end": 37.131,
+   "words": 15,
+   "text": "Cómo se paran, cómo limpian, cómo revisan su trabajo. Eso no lo enseña ningún video."
+  },
+  {
+   "key": "preguntar",
+   "start": 37.409,
+   "end": 41.919,
+   "words": 14,
+   "text": "Y pregunta. Con respeto, en el momento correcto. El que pregunta aprende el doble."
+  },
+  {
+   "key": "subir",
+   "start": 42.196,
+   "end": 46.909,
+   "words": 17,
+   "text": "El que hace bien lo pequeño, rápido le dan lo grande. Así se sube en este oficio."
+  },
+  {
+   "key": "subir_b",
+   "start": 47.187,
+   "end": 53.03,
+   "words": 20,
+   "text": "Nadie nace sabiendo soldar. Pero el que llega temprano, escucha y no se queja, ese es el que se queda."
+  },
+  {
+   "key": "cierre",
+   "start": 53.307,
+   "end": 58.604,
+   "words": 17,
+   "text": "¿Qué te pusieron a hacer tu primer día? Comenta. Y si quieres practicar en casa, comenta GUÍA."
+  }
+ ]
+}

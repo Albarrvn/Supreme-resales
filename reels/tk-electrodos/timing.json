@@ -1,1 +1,83 @@
-{"fps": 30, "duration": 72.35, "shots": [{"key": "hook", "start": 0.15, "end": 4.95, "words": 12, "text": "Si guardas los electrodos as\u00ed, est\u00e1s botando chavos. Y da\u00f1ando tus cordones."}, {"key": "humedad", "start": 5.25, "end": 12.85, "words": 19, "text": "El revestimiento del electrodo chupa la humedad del aire. Y aqu\u00ed en la isla, humedad es lo que sobra."}, {"key": "efecto", "start": 13.15, "end": 18.75, "words": 14, "text": "Un electrodo h\u00famedo chisporrotea m\u00e1s, cuesta prenderlo, y te deja huequitos en el cord\u00f3n."}, {"key": "culpa", "start": 19.05, "end": 25.85, "words": 17, "text": "Y t\u00fa piensas que eres t\u00fa. Que te falta pr\u00e1ctica. Pero el problema estaba en la caja."}, {"key": "guardar", "start": 26.15, "end": 31.35, "words": 13, "text": "Gu\u00e1rdalos en su caja cerrada, en un lugar seco, y lejos del piso."}, {"key": "nunca", "start": 31.65, "end": 38.45, "words": 17, "text": "Nunca en el piso del taller, nunca en la guagua al sereno, nunca en una caja abierta."}, {"key": "siete", "start": 38.75, "end": 46.75, "words": 20, "text": "Y el siete mil dieciocho es el m\u00e1s delicado. Una vez abres la caja, ese va pa'l horno de electrodos."}, {"key": "regla", "start": 47.05, "end": 53.85, "words": 17, "text": "Regla f\u00e1cil: si el revestimiento est\u00e1 mojado, cuarteado o se est\u00e1 cayendo, ese electrodo no se usa."}, {"key": "final", "start": 54.15, "end": 57.75, "words": 9, "text": "Electrodo seco, arco suave, cord\u00f3n limpio. As\u00ed de simple."}, {"key": "final_b", "start": 58.05, "end": 65.65, "words": 19, "text": "Un electrodo bien guardado te ahorra chavos, tiempo, y un mont\u00f3n de cordones feos que no eran culpa tuya."}, {"key": "cierre", "start": 65.95, "end": 71.55, "words": 14, "text": "\u00bfD\u00f3nde guardas los tuyos? Comenta, sin verg\u00fcenza. Y si quieres la gu\u00eda, comenta GU\u00cdA."}]}
+{
+ "fps": 30,
+ "duration": 61.62,
+ "shots": [
+  {
+   "key": "hook",
+   "start": 0.15,
+   "end": 5.224,
+   "words": 12,
+   "text": "Si guardas los electrodos así, estás botando chavos. Y dañando tus cordones."
+  },
+  {
+   "key": "humedad",
+   "start": 5.502,
+   "end": 11.641,
+   "words": 19,
+   "text": "El revestimiento del electrodo chupa la humedad del aire. Y aquí en la isla, humedad es lo que sobra."
+  },
+  {
+   "key": "efecto",
+   "start": 11.919,
+   "end": 17.076,
+   "words": 14,
+   "text": "Un electrodo húmedo chisporrotea más, cuesta prenderlo, y te deja huequitos en el cordón."
+  },
+  {
+   "key": "culpa",
+   "start": 17.354,
+   "end": 21.326,
+   "words": 17,
+   "text": "Y tú piensas que eres tú. Que te falta práctica. Pero el problema estaba en la caja."
+  },
+  {
+   "key": "guardar",
+   "start": 21.604,
+   "end": 25.539,
+   "words": 13,
+   "text": "Guárdalos en su caja cerrada, en un lugar seco, y lejos del piso."
+  },
+  {
+   "key": "nunca",
+   "start": 25.817,
+   "end": 32.141,
+   "words": 17,
+   "text": "Nunca en el piso del taller, nunca en la guagua al sereno, nunca en una caja abierta."
+  },
+  {
+   "key": "siete",
+   "start": 32.419,
+   "end": 39.733,
+   "words": 20,
+   "text": "Y el siete mil dieciocho es el más delicado. Una vez abres la caja, ese va pa'l horno de electrodos."
+  },
+  {
+   "key": "regla",
+   "start": 40.011,
+   "end": 46.224,
+   "words": 17,
+   "text": "Regla fácil: si el revestimiento está mojado, cuarteado o se está cayendo, ese electrodo no se usa."
+  },
+  {
+   "key": "final",
+   "start": 46.502,
+   "end": 50.243,
+   "words": 9,
+   "text": "Electrodo seco, arco suave, cordón limpio. Así de simple."
+  },
+  {
+   "key": "final_b",
+   "start": 50.52,
+   "end": 55.807,
+   "words": 19,
+   "text": "Un electrodo bien guardado te ahorra chavos, tiempo, y un montón de cordones feos que no eran culpa tuya."
+  },
+  {
+   "key": "cierre",
+   "start": 56.085,
+   "end": 60.872,
+   "words": 14,
+   "text": "¿Dónde guardas los tuyos? Comenta, sin vergüenza. Y si quieres la guía, comenta GUÍA."
+  }
+ ]
+}
