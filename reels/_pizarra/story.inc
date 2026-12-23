@@ -28,7 +28,7 @@ function render(t) {
   CLIP = 0; const k = cur(t), s = STORY[k] || {}, hook = k === KEYS[0]; let o = '';
   const ls = s.l || [], sz = ls.map(l => fit(l, s.size || 100)); let y = 300;
   ls.forEach((l, j) => { o += hw(540, y, l, sz[j], hook ? 1 : D(t, T[k] + .1 + j * .3, .5), j === ls.length - 1 ? RDm : MK); y += sz[j] * 1.2; });
-  if (hook) o = `<g transform="translate(${shake(t, 0, 10, .35)} 0)">${o}</g>`;
+  if (hook) { const z = 1 + .25 * (1 - eOut(lin(t, 0, .35))); o = `<g transform="translate(${shake(t, 0, 14, .45)} 0) translate(540 340) scale(${z}) translate(-540 -340)">${o}</g>`; }  // punch-in title on frame 0
   if (s.art) o += s.art(t, k);
   if (s.box) o += box(540, s.boxY || 1390, s.box[0], pop(t, at(k, s.box[1])), s.box[2] || MK, fit(s.box[0], 68, 640), -3);
   show(t, o);

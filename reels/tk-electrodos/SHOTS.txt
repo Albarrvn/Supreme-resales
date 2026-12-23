@@ -1,0 +1,11 @@
+hook | Si guardas los electrodos así, estás botando chavos. Y dañando tus cordones.
+humedad | El revestimiento del electrodo chupa la humedad del aire. Y aquí en la isla, humedad es lo que sobra.
+efecto | Un electrodo húmedo chisporrotea más, cuesta prenderlo, y te deja huequitos en el cordón.
+culpa | Y tú piensas que eres tú. Que te falta práctica. Pero el problema estaba en la caja.
+guardar | Guárdalos en su caja cerrada, en un lugar seco, y lejos del piso.
+nunca | Nunca en el piso del taller, nunca en la guagua al sereno, nunca en una caja abierta.
+siete | Y el siete mil dieciocho es el más delicado. Una vez abres la caja, ese va pa'l horno de electrodos.
+regla | Regla fácil: si el revestimiento está mojado, cuarteado o se está cayendo, ese electrodo no se usa.
+final | Electrodo seco, arco suave, cordón limpio. Así de simple.
+final_b | Un electrodo bien guardado te ahorra chavos, tiempo, y un montón de cordones feos que no eran culpa tuya.
+cierre | ¿Dónde guardas los tuyos? Comenta, sin vergüenza. Y si quieres la guía, comenta GUÍA.

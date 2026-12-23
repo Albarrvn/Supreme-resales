@@ -1,0 +1,11 @@
+hook | Tu primer día en un taller no te van a poner a soldar. Te van a poner a hacer esto.
+limpiar | A barrer, a recoger, a limpiar escoria del piso. Y mucha gente se ofende.
+esmerilar | Después, a esmerilar piezas. Horas biselando y limpiando lo que otro va a soldar.
+cargar | A cargar vigas, a buscar material, a acomodar el almacén.
+medir | Y a medir y marcar. Porque un corte mal medido no lo arregla el mejor cordón del mundo.
+mirar | Pero aquí está el secreto. Mientras haces todo eso, mira a los viejos del taller.
+mirar_b | Cómo se paran, cómo limpian, cómo revisan su trabajo. Eso no lo enseña ningún video.
+preguntar | Y pregunta. Con respeto, en el momento correcto. El que pregunta aprende el doble.
+subir | El que hace bien lo pequeño, rápido le dan lo grande. Así se sube en este oficio.
+subir_b | Nadie nace sabiendo soldar. Pero el que llega temprano, escucha y no se queja, ese es el que se queda.
+cierre | ¿Qué te pusieron a hacer tu primer día? Comenta. Y si quieres practicar en casa, comenta GUÍA.

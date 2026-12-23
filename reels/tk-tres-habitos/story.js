@@ -1,0 +1,22 @@
+/* 3 hábitos del soldador bueno · pizarra story */
+const STORY = {
+  hook: { l: ['MISMA MÁQUINA.', 'UNO COBRA EL DOBLE'], box: ['NO ES LA MANO', 'mano', RDm], boxY: 1400,
+    art: t => welder(300, 1230, .85, t, 'cry', 0) + welder(780, 1230, .85, t, 'smug', 0) + hw(300, 760, '$', 120, 1, '#888') + hw(780, 780, '$$', 160, 1, GRm) },
+  intro: { l: ['3 HÁBITOS QUE', 'EL PROMEDIO SE BRINCA'], art: (t, k) => ['1', '2', '3'].map((n, i) => `<g transform="translate(${260 + i * 280} 980) scale(${pop(t, at(k, 'tres') + i * .2)})">${hw(0, 0, n, 230, 1, RDm)}</g>`).join('') },
+  uno: { hits: ['bisel', 'limpieza', 'cierre'], l: ['1. PREPARA', 'LA PIEZA'], art: (t, k) => bullets(t, k, [['BISEL', 'bisel'], ['LIMPIEZA', 'limpieza'], ['QUE LA JUNTA CIERRE', 'cierre']], 700, 190, 72, 'v') },
+  uno_b: { l: ['EL PROMEDIO', 'TAPA CON SOLDADURA'], box: ['Y SE NOTA', 'nota', RDm],
+    art: (t, k) => plateL(160, 500, 1100, 1) + plateL(620, 920, 1100, 1) + messy(380, 720, 1100, D(t, at(k, 'tapar'), 1)) + ring(560, 1060, 200, D(t, at(k, 'nota'), .5)) },
+  dos: { l: ['2. LIMPIA', 'ENTRE PASADAS'], box: ['PICA Y CEPILLA', 'pica', GRm],
+    art: (t, k) => brush(460, 900, D(t, at(k, 'cepilla'), .5)) + plateL(160, 920, 1150, 1) + beadSide(160, 920, 1150, 1, 44) + (t < at(k, 'pica') ? `<rect x="180" y="1090" width="720" height="22" fill="#6B4A2B"/>` : '') },
+  dos_b: { l: ['ESCORIA ADENTRO'], box: ['AUNQUE SE VEA BONITA', 'bonita', RDm],
+    art: (t, k) => section(540, 1000, D(t, T[k] + .2, .8), [], 0) + [[-60, -40], [50, 10], [-10, 70]].map(([x, y], i) => `<path d="M${540 + x - 22} ${1000 + y} l22 -18 l24 14 l-8 22 l-28 4 Z" fill="${MK}" opacity="${D(t, at(k, 'escoria') + i * .2, .2)}"/>`).join('') + hw(540, 1230, 'PUEDE FALLAR', 64, D(t, at(k, 'fallar'), .5), RDm) },
+  tres: { hits: ['ancho', 'bordes', 'huequitos'], l: ['3. REVISA', 'ANTES DE ENTREGAR'], art: (t, k) => bullets(t, k, [['EL ANCHO', 'ancho'], ['LOS BORDES', 'bordes'], ['HUEQUITOS', 'huequitos']], 700, 190, 72, 'v') },
+  tres_b: { l: ['AL BUENO NO', 'LE DEVUELVEN NADA'], box: ['CERO DEVOLUCIONES', 'devolver', GRm],
+    art: (t, k) => hw(300, 800, 'PROMEDIO', 50, D(t, at(k, 'promedio'), .4), RDm) + face(300, 960, D(t, at(k, 'promedio') + .2, .5), true) + hw(780, 800, 'BUENO', 50, D(t, at(k, 'bueno'), .4), GRm) + face(780, 960, D(t, at(k, 'bueno') + .2, .5)) },
+  final: { l: ['EL CLIENTE NO', 'MIRA TU MÁQUINA'], box: ['¿TUVO QUE LLAMAR A OTRO?', 'otro', RDm],
+    art: (t, k) => dr('M400 760 L680 760 L680 1080 L400 1080 Z', D(t, at(k, 'maquina'), .5), MK, 10) + xmark(540, 920, D(t, at(k, 'maquina') + .4, .3), 1.3) },
+  final_b: { l: ['NO CUESTAN DINERO.', 'CUESTAN DISCIPLINA'], box: ['EMPIEZA MAÑANA', 'manana', GRm],
+    art: (t, k) => hw(540, 900, '$0', 200, D(t, at(k, 'dinero'), .4), GRm) + ring(540, 840, 170, D(t, at(k, 'dinero') + .3, .5), GRm) },
+  cierre: { l: ['¿CUÁL DE LOS 3', 'TE FALTA?'], box: ['COMENTA "GUÍA"', 'guia', RDm],
+    art: (t, k) => pills(t, [['1 · PREPARAR', T[k] + .4], ['2 · LIMPIAR', T[k] + .7], ['3 · REVISAR', T[k] + 1]], 680, 170) },
+};

@@ -5,10 +5,14 @@ from sfx import *
 nm = lambda s: re.sub(r'[^a-z0-9]', '', unicodedata.normalize('NFD', s.lower()).encode('ascii', 'ignore').decode())
 def wi(k, w, n=0): h = [i for i, x in enumerate(S[k]['text'].split()) if nm(x) == nm(w)]; return h[n] if h else 0
 boxes = dict(re.findall(r"^\s*(\w+): \{.*?box: \['[^']*', '([^']*)'", open('story.js', encoding='utf-8').read(), re.M))
-add(0, thud(), 1.2); add(0, crack(), .6); add(.03, ding(1568), .45)
+add(0, thud(), 1.3); add(0, crack(), .7); add(.02, crackle(1.1), .5); add(.03, ding(1568), .45)  # hook: impact + arc buzz
 whooshes()
 for k in KEYS[1:]: add(S[k]['start'], pop(), .5)
 for k, w in boxes.items():
-    if k in S: add(W(k, wi(k, w)), thud(), .75); add(W(k, wi(k, w)) + .03, ding(1568), .3)
+    if k in S: add(W(k, wi(k, w)), clank() if k == KEYS[0] else thud(), .75); add(W(k, wi(k, w)) + .03, ding(1568), .3)
+# extra hits: lines like "  key: { hits: ['w1', 'w2'], ..." -> pop + tick on each word (list items, crosses, ticks)
+for k, ws in re.findall(r"^\s*(\w+): \{ hits: \[([^\]]*)\]", open('story.js', encoding='utf-8').read(), re.M):
+    for w in re.findall(r"'([^']*)'", ws):
+        if k in S: add(W(k, wi(k, w)) + .2, pop(), .7); add(W(k, wi(k, w)) + .22, ding(2349), .15)
 add(S[KEYS[-1]]['start'] + .05, sweep(.5), .3); add(S[KEYS[-1]]['end'] - .3, ding(2093), .6)
 write_mix(drops=(S[KEYS[1]]['start'],))

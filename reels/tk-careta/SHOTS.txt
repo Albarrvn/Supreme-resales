@@ -1,0 +1,11 @@
+hook | Si sueldas y no ves el charco, el problema puede que no seas tú. Es tu careta.
+intro | Mucha gente cree que no tiene pulso, cuando en verdad no está viendo nada.
+tono | Primero, el tono del lente. Más amperaje, más oscuro. Para electrodo, la mayoría usa entre diez y doce.
+tono_b | Muy oscuro y no ves el charco. Muy claro y te lastimas la vista. Busca el punto donde veas el charco claro.
+sucio | Segundo, el lente sucio. Chispas pegadas y polvo en el cubre lente, y todo se ve borroso.
+sucio_b | Ese plástico protector es barato. Cámbialo cuando no puedas ver a través de él.
+angulo | Tercero, tu cabeza. Si miras de lado, el electrodo te tapa el charco.
+angulo_b | Acomódate para mirar el charco de frente, un poco por detrás del arco.
+final | Cuando ves bien el charco, tu cordón cambia el mismo día.
+final_b | Antes de comprar otra máquina, o de pensar que no sirves pa' esto, revisa tu careta. Puede ser lo único que te falta.
+cierre | ¿Qué tono usas tú? Comenta tu número. Y si quieres la guía, comenta GUÍA.

@@ -1,0 +1,12 @@
+hook | Quince minutos al día. Eso es todo. Mira lo que pasa en un año.
+semana1 | Semana uno. El arco se te apaga, el electrodo se pega. Te frustras. Normal.
+semana1_b | Pero vuelves al otro día. Quince minutos. Sin excusas, aunque estés cansado.
+mes1 | Mes uno. Ya prendes a la primera. Haces líneas rectas, aunque todavía sale disparejo.
+mes3 | Mes tres. Las ondas empiezan a salir parejas. Ya sabes leer el charco.
+mes6 | Mes seis. Haces juntas en T y de solape, y la gente te pregunta cómo lo haces.
+ano1 | Un año. Cordones limpios, sin pensar. La mano ya sabe lo que hace sola.
+secreto | Y no fue talento. Fueron quince minutos, todos los días, sin saltarte uno.
+verdad | El que practica dos horas un sábado y después nada en un mes, se queda igual.
+verdad_b | Porque la mano aprende con repeticiones cortas y seguidas, no con un día largo de vez en cuando.
+final | La constancia le gana al talento. Siempre.
+cierre | Comenta YO si empiezas hoy. Y si quieres el plan de práctica, comenta GUÍA.

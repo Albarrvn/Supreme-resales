@@ -1,0 +1,11 @@
+hook | Dos soldadores con la misma máquina. Uno cobra el doble. Y no es por la mano.
+intro | Es por tres hábitos que el soldador promedio se brinca todos los días.
+uno | Uno: prepara la pieza antes de prender. Bisel, limpieza, y que la junta cierre bien.
+uno_b | El promedio quiere tapar con soldadura lo que no preparó. Y eso se nota.
+dos | Dos: limpia entre pasadas. Pica la escoria y cepilla, siempre.
+dos_b | Escoria atrapada adentro es una soldadura que puede fallar, aunque por fuera se vea bonita.
+tres | Tres: revisa tu trabajo antes de entregarlo. Mira el ancho, los bordes, y busca huequitos.
+tres_b | El promedio entrega y se va. El bueno entrega algo que no le van a devolver.
+final | Y el cliente no se acuerda de tu máquina. Se acuerda de si le tuvo que llamar a otro.
+final_b | Ninguno de estos tres hábitos cuesta dinero. Solo cuestan disciplina. Y eso cualquiera lo puede empezar mañana.
+cierre | ¿Cuál de los tres te falta? Comenta tu número. Y si quieres la guía completa, comenta GUÍA.
