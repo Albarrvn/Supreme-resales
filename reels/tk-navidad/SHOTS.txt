@@ -1,0 +1,12 @@
+hook | ¡Feliz Navidad, mano! Pero antes de abrir los regalos, escucha esto.
+regalo | El mejor regalo que te puedes dar este año no viene en una caja.
+oficio | Es un oficio. Algo que nadie te puede quitar, ni la economía, ni el jefe, ni nadie.
+manos | Tus manos valen. Con un electrodo y una máquina, tú construyes cosas que duran años.
+familia | Y esa familia que hoy está en la mesa, por ellos es que te levantas temprano.
+orgullo | Así que siéntete orgulloso. Lo que tú haces importa.
+gracias | Gracias por estar aquí este año, por cada like, cada comentario y cada compartida.
+gracias_b | Sin ustedes esta página no existe. Ustedes son la familia soldadora.
+nuevo | El año que viene vengo con más videos, más trucos y más contenido pa' que sigas mejorando.
+nuevo_b | Tú pones la práctica. Yo pongo el conocimiento. Trato hecho.
+final | ¡Feliz Navidad, familia! Disfruten, coman bien y descansen.
+cierre | Comenta qué te regalaron hoy. Y si quieres regalarte la guía, comenta GUÍA.
