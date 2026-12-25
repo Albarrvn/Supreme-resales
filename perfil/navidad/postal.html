@@ -1,0 +1,50 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:P;font-weight:800;src:url(poppins800.ttf)}@font-face{font-family:P;font-weight:900;src:url(poppins900.ttf)}
+:root{--bg:#0E2A22;--ink:#F4EDE0;--gold:#C9A45C;--red:#C2413A}
+*{margin:0;box-sizing:border-box}
+body{width:1080px;height:var(--h);background:var(--bg);color:var(--ink);font-family:P;overflow:hidden;position:relative}
+.frame{position:absolute;inset:36px;border:1.5px solid rgba(201,164,92,.45)}
+svg.deco{position:absolute;inset:0}
+main{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 120px;gap:var(--gap)}
+h1{font-weight:900;font-size:170px;letter-spacing:18px;line-height:1;margin-right:-18px}
+.script{font-family:"Liberation Serif",serif;font-style:italic;font-size:78px;color:var(--gold);line-height:1;margin-top:-6px}
+.rule{display:flex;align-items:center;gap:22px;color:var(--gold)}.rule i{width:120px;height:1.5px;background:var(--gold);opacity:.7}
+p{text-wrap:balance;font-weight:800;font-size:31px;line-height:1.6;opacity:.82;letter-spacing:.5px}
+p b{color:var(--gold);font-weight:800}
+.sig{font-weight:800;font-size:24px;letter-spacing:8px;color:var(--gold);margin-top:10px}
+.yr{font-weight:900;font-size:22px;letter-spacing:10px;opacity:.5}
+</style></head><body>
+<div class="frame"></div>
+<svg class="deco" id="deco"></svg>
+<main>
+  <svg width="220" height="250" viewBox="0 0 220 250">
+    <!-- tree as one continuous weld line, star = arc spark -->
+    <path d="M110 48 L70 100 L92 100 L50 155 L78 155 L28 215 L192 215 L142 155 L170 155 L128 100 L150 100 Z" fill="none" stroke="#C9A45C" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M110 215 L110 238" stroke="#C9A45C" stroke-width="3"/>
+    <g stroke="#F4EDE0" stroke-width="2.5" stroke-linecap="round"><path d="M110 8 L110 40 M94 24 L126 24 M99 13 L121 35 M121 13 L99 35"/></g>
+    <circle cx="96" cy="128" r="5" fill="#C2413A"/><circle cx="128" cy="168" r="5" fill="#C2413A"/><circle cx="84" cy="190" r="5" fill="#F4EDE0"/><circle cx="118" cy="82" r="4" fill="#F4EDE0"/><circle cx="148" cy="198" r="4" fill="#C2413A"/>
+  </svg>
+  <h1>GRACIAS</h1>
+  <div class="script">y Feliz Navidad</div>
+  <div class="rule"><i></i>✦<i></i></div>
+  <p>A cada uno de ustedes que vio, comentó y compartió este año: <b>esta página es de ustedes.</b><br>Que el 2027 les traiga salud, trabajo y&nbsp;cordones&nbsp;limpios.</p>
+  <div class="sig">@GAB.ALBARRAN</div>
+  <div class="yr">2026 · 2027</div>
+</main>
+<script>
+const H = +(new URLSearchParams(location.search).get('h') || 1350);
+document.documentElement.style.setProperty('--h', H + 'px'); document.body.style.setProperty('--gap', (H > 1500 ? 38 : 26) + 'px');
+const s = document.getElementById('deco'); s.setAttribute('viewBox', `0 0 1080 ${H}`); s.setAttribute('width', 1080); s.setAttribute('height', H);
+// hanging ornaments from the top frame edge: [x, string length, kind]
+let o = '';
+[[190, 150, 'c'], [300, 230, 's'], [800, 190, 'c'], [905, 110, 's']].forEach(([x, L, k], i) => {
+  const y = 36 + L * (H > 1500 ? 1.4 : 1);
+  o += `<path d="M${x} 36 L${x} ${y - 26}" stroke="#C9A45C" stroke-width="1.5" opacity=".7"/>`;
+  o += k === 'c' ? `<circle cx="${x}" cy="${y}" r="26" fill="none" stroke="#C9A45C" stroke-width="2.5"/><rect x="${x - 7}" y="${y - 34}" width="14" height="9" fill="#C9A45C"/><path d="M${x - 26} ${y} L${x + 26} ${y}" stroke="${i % 2 ? '#C2413A' : '#C9A45C'}" stroke-width="2"/>`
+    : `<path d="M${x} ${y - 26} L${x + 7} ${y - 7} L${x + 26} ${y} L${x + 7} ${y + 7} L${x} ${y + 26} L${x - 7} ${y + 7} L${x - 26} ${y} L${x - 7} ${y - 7} Z" fill="none" stroke="#F4EDE0" stroke-width="2"/>`;
+});
+// sparse snow
+for (let i = 0; i < 46; i++) { const r = Math.sin(i * 127.1) * 43758.5, q = r - Math.floor(r), r2 = Math.sin(i * 311.7) * 9631.3, q2 = r2 - Math.floor(r2);
+  o += `<circle cx="${60 + q * 960}" cy="${60 + q2 * (H - 120)}" r="${1.5 + (i % 3)}" fill="#F4EDE0" opacity="${.12 + (i % 4) * .05}"/>`; }
+s.innerHTML = o;
+</script></body></html>
