@@ -1,0 +1,11 @@
+hook | ¿Te tiembla la mano cuando sueldas? No es que no sirvas. Es que nadie te enseñó esto.
+normal | A todo el mundo le tiembla al principio. Hasta a los viejos del taller les pasó. No estás solo.
+uno | Primero, apóyate. Recuesta el codo o el antebrazo en la mesa o en tu pierna.
+dos | Segundo, usa las dos manos. Una agarra la pinza y la otra la guía.
+tres | Tercero, respira. Muchos aguantan la respiración y por eso tiemblan más.
+cuatro | Cuarto, ensaya en frío. Pasa el electrodo sin prender, de punta a punta, antes de soldar.
+cinco | Quinto, ponte cómodo. Si estás torcido, la mano se cansa y empieza a temblar.
+verdad | El pulso no es un don. Es posición, apoyo y repetición.
+verdad_b | El que suelda bonito no nació con la mano quieta. Aprendió a no pelear con su cuerpo.
+final | Prueba esto mañana, aunque sea en una pieza de práctica, y mira cómo cambia tu cordón.
+cierre | ¿Cuál de los cinco no sabías? Comenta tu número. Y si quieres la guía, comenta GUÍA.

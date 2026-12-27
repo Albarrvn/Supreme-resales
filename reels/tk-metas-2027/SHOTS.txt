@@ -1,0 +1,11 @@
+hook | Si vas a soldar en el 2027, no hagas propósitos. Haz estas cinco metas.
+uno | Uno. Domina una sola posición antes de saltar a otra. Plana primero, después horizontal. No brinques.
+dos | Dos. Practica quince minutos todos los días. No un sábado entero y después nada.
+tres | Tres. Toma fotos de tus cordones cada semana. En un año vas a ver la diferencia.
+cuatro | Cuatro. Aprende a leer un plano. El que lee planos no se queda de ayudante.
+cinco | Cinco. Busca una certificación. Ese papel te abre puertas que el talento solo no abre.
+verdad | Los propósitos se olvidan en febrero. Las metas se escriben y se miden.
+verdad_b | Escríbelas hoy en un papel, pégalas en la pared del taller, y míralas cada vez que prendas la máquina.
+final | El soldador que vas a ser en diciembre se construye desde enero.
+final_b | Nadie te lo va a regalar. Pero tampoco nadie te lo puede quitar.
+cierre | ¿Cuál de las cinco es la tuya? Comenta tu número. Y si quieres la guía, comenta GUÍA.

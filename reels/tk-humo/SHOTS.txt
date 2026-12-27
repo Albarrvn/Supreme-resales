@@ -1,0 +1,11 @@
+hook | Ese humo que sale cuando sueldas, te lo estás comiendo. Y te va a pasar factura.
+que | El humo de soldadura trae partículas de metal que se te meten en los pulmones.
+peor | Y en lugares cerrados, sin aire, es peor. Dolor de cabeza, mareo, tos.
+galva | Y si sueldas galvanizado, ojo. Ese recubrimiento suelta un humo blanco que te puede enfermar.
+uno | Primero, la cabeza fuera del humo. No te pongas encima del charco.
+dos | Segundo, ventila. Abre puertas, pon un abanico de lado, que se lleve el humo lejos de ti.
+tres | Tercero, usa un respirador con filtro. La mascarilla de papel no te protege de ese humo.
+cuatro | Cuarto, al galvanizado quítale la capa antes, con el esmeril, y siempre afuera.
+verdad | Tus pulmones no se cambian como un electrodo. Ni se compran en la ferretería.
+final | Si quieres soldar treinta años, tienes que cuidarte desde hoy.
+cierre | ¿Tú usas respirador cuando sueldas? Comenta sí o no. Y si quieres la guía, comenta GUÍA.

@@ -1,0 +1,12 @@
+hook | Si cobras barato pa' conseguir clientes, vas a trabajar el doble por la mitad.
+historia | El primer trabajo siempre da miedo cobrarlo. Uno piensa, mejor cobro poquito y así me llaman.
+problema | El problema es que el cliente que llega por barato, se va por barato. Y te recomienda como el barato.
+uno | Primero, suma tus materiales. Electrodos, disco, pintura, gasolina. Eso no es ganancia.
+dos | Segundo, ponle precio a tu hora. Tu tiempo vale, aunque estés empezando.
+tres | Tercero, cobra un depósito antes de empezar. Así cubres el material si el cliente desaparece.
+cuatro | Cuarto, toma fotos de cada trabajo terminado. Eso es tu portafolio y tu mejor publicidad.
+cinco | Quinto, no bajes el precio por pena. Si alguien regatea mucho, ese no es tu cliente.
+verdad | Un trabajo bien hecho a buen precio te trae tres clientes más.
+verdad_b | Un trabajo regalado te trae tres clientes más pidiendo lo mismo, regalado.
+final | Tu oficio vale. Cóbralo como lo que vale.
+cierre | ¿Cuánto cobraste en tu primer trabajo? Comenta. Y si quieres la guía, comenta GUÍA.
