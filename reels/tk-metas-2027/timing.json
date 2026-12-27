@@ -1,1 +1,83 @@
-{"fps": 30, "duration": 69.55, "shots": [{"key": "hook", "start": 0.15, "end": 5.75, "words": 14, "text": "Si vas a soldar en el 2027, no hagas prop\u00f3sitos. Haz estas cinco metas."}, {"key": "uno", "start": 6.05, "end": 12.45, "words": 16, "text": "Uno. Domina una sola posici\u00f3n antes de saltar a otra. Plana primero, despu\u00e9s horizontal. No brinques."}, {"key": "dos", "start": 12.75, "end": 18.35, "words": 14, "text": "Dos. Practica quince minutos todos los d\u00edas. No un s\u00e1bado entero y despu\u00e9s nada."}, {"key": "tres", "start": 18.65, "end": 25.05, "words": 16, "text": "Tres. Toma fotos de tus cordones cada semana. En un a\u00f1o vas a ver la diferencia."}, {"key": "cuatro", "start": 25.35, "end": 31.35, "words": 15, "text": "Cuatro. Aprende a leer un plano. El que lee planos no se queda de ayudante."}, {"key": "cinco", "start": 31.65, "end": 37.65, "words": 15, "text": "Cinco. Busca una certificaci\u00f3n. Ese papel te abre puertas que el talento solo no abre."}, {"key": "verdad", "start": 37.95, "end": 43.15, "words": 13, "text": "Los prop\u00f3sitos se olvidan en febrero. Las metas se escriben y se miden."}, {"key": "verdad_b", "start": 43.45, "end": 51.05, "words": 19, "text": "Escr\u00edbelas hoy en un papel, p\u00e9galas en la pared del taller, y m\u00edralas cada vez que prendas la m\u00e1quina."}, {"key": "final", "start": 51.35, "end": 56.15, "words": 12, "text": "El soldador que vas a ser en diciembre se construye desde enero."}, {"key": "final_b", "start": 56.45, "end": 61.65, "words": 13, "text": "Nadie te lo va a regalar. Pero tampoco nadie te lo puede quitar."}, {"key": "cierre", "start": 61.95, "end": 68.75, "words": 17, "text": "\u00bfCu\u00e1l de las cinco es la tuya? Comenta tu n\u00famero. Y si quieres la gu\u00eda, comenta GU\u00cdA."}]}
+{
+ "fps": 30,
+ "duration": 59.42,
+ "shots": [
+  {
+   "key": "hook",
+   "start": 0.15,
+   "end": 5.641,
+   "words": 14,
+   "text": "Si vas a soldar en el 2027, no hagas propósitos. Haz estas cinco metas."
+  },
+  {
+   "key": "uno",
+   "start": 5.919,
+   "end": 12.067,
+   "words": 16,
+   "text": "Uno. Domina una sola posición antes de saltar a otra. Plana primero, después horizontal. No brinques."
+  },
+  {
+   "key": "dos",
+   "start": 12.344,
+   "end": 17.78,
+   "words": 14,
+   "text": "Dos. Practica quince minutos todos los días. No un sábado entero y después nada."
+  },
+  {
+   "key": "tres",
+   "start": 18.057,
+   "end": 22.789,
+   "words": 16,
+   "text": "Tres. Toma fotos de tus cordones cada semana. En un año vas a ver la diferencia."
+  },
+  {
+   "key": "cuatro",
+   "start": 23.067,
+   "end": 27.928,
+   "words": 15,
+   "text": "Cuatro. Aprende a leer un plano. El que lee planos no se queda de ayudante."
+  },
+  {
+   "key": "cinco",
+   "start": 28.206,
+   "end": 33.409,
+   "words": 15,
+   "text": "Cinco. Busca una certificación. Ese papel te abre puertas que el talento solo no abre."
+  },
+  {
+   "key": "verdad",
+   "start": 33.687,
+   "end": 38.27,
+   "words": 13,
+   "text": "Los propósitos se olvidan en febrero. Las metas se escriben y se miden."
+  },
+  {
+   "key": "verdad_b",
+   "start": 38.548,
+   "end": 44.539,
+   "words": 19,
+   "text": "Escríbelas hoy en un papel, pégalas en la pared del taller, y míralas cada vez que prendas la máquina."
+  },
+  {
+   "key": "final",
+   "start": 44.817,
+   "end": 48.456,
+   "words": 12,
+   "text": "El soldador que vas a ser en diciembre se construye desde enero."
+  },
+  {
+   "key": "final_b",
+   "start": 48.733,
+   "end": 53.113,
+   "words": 13,
+   "text": "Nadie te lo va a regalar. Pero tampoco nadie te lo puede quitar."
+  },
+  {
+   "key": "cierre",
+   "start": 53.391,
+   "end": 58.669,
+   "words": 17,
+   "text": "¿Cuál de las cinco es la tuya? Comenta tu número. Y si quieres la guía, comenta GUÍA."
+  }
+ ]
+}

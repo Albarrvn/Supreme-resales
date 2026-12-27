@@ -398,7 +398,7 @@ function beadSide(x0, x1, y, p, h = 40) { if (p <= 0) return ''; const x = mix(x
 // plate + rod at angle a (deg from vertical, + leans toward travel) + angle label
 const ang = (t, p, a, label, y = 1100) => plateL(160, 920, y, 1) + dr(`M540 ${y} L540 ${y - 330}`, p, '#9AA3AB', 5) + rod(540, y - 5, a, 300, p) + hw(700, y - 330, label, 70, p, RDm);
 const STORY = {
-  hook: { l: ['¿ESCORIA ATRAPADA?'], box: ['MIRA EL ÁNGULO', 'angulo', RDm], art: t => section(540, 950, 1, PORES, 1) },
+  hook: { l: ['¿TU CORDÓN TIENE', 'ESCORIA ATRAPADA?'], box: ['MIRA EL ÁNGULO', 'angulo', RDm], art: t => section(540, 950, 1, PORES, 1) },
   dos: { hits: ['trabajo', 'avance'], l: ['2 ÁNGULOS,', 'NO UNO'], art: (t, k) => pills(t, [['TRABAJO', at(k, 'trabajo')], ['AVANCE', at(k, 'avance')]], 800, 200) },
   trabajo: { l: ['ÁNGULO', 'DE TRABAJO'], box: ['PLANA: 90°', 'noventa', BLm], art: (t, k) => ang(t, D(t, at(k, 'plana'), .5), 0, '90°') },
   trabajo_b: { l: ['JUNTA EN T'], size: 130, box: ['45°', 'cuarenta', GRm],

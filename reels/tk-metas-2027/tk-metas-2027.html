@@ -399,7 +399,7 @@ const clock = (x, y, p, t) => dr(`M${x + 150} ${y} a150 150 0 1 0 -300 0 a150 15
 const page = (x, y, p, w = 420, h = 520) => dr(`M${x - w / 2} ${y - h / 2} L${x + w / 2} ${y - h / 2} L${x + w / 2} ${y + h / 2} L${x - w / 2} ${y + h / 2} Z`, p, MK, 10);
 const STORY = {
   hook: { l: ['SOLDADOR 2027:', '5 METAS'], box: ['NO PROPÓSITOS', 'propositos', RDm], art: t => hw(540, 1000, '2027', 230, 1, MK) + ring(540, 930, 330, 1, RDm, 12) },
-  uno: { l: ['1. UNA POSICIÓN', 'A LA VEZ'], box: ['NO BRINQUES', 'brinques', RDm], art: (t, k) => pills(t, [['PLANA', at(k, 'plana')], ['HORIZONTAL', at(k, 'horizontal')]], 800, 200) + arrow(540, 860, 540, 950, D(t, at(k, 'despues'), .3), MK) },
+  uno: { l: ['1. UNA POSICIÓN', 'A LA VEZ'], box: ['NO BRINQUES', 'brinques', RDm], art: (t, k) => pills(t, [['PLANA', T[k] + .4], ['HORIZONTAL', at(k, 'horizontal')]], 800, 200) + arrow(540, 860, 540, 950, D(t, at(k, 'despues'), .3), MK) },
   dos: { l: ['2. 15 MINUTOS', 'DIARIOS'], box: ['NO UN SÁBADO ENTERO', 'sabado', RDm], art: (t, k) => clock(540, 930, D(t, T[k] + .2, .6), t) },
   tres: { l: ['3. FOTOS', 'CADA SEMANA'], box: ['VAS A VER LA DIFERENCIA', 'diferencia', GRm], art: (t, k) => phone(540, 930, D(t, T[k] + .2, .5), beadSide(450, 630, 950, D(t, at(k, 'cordones'), .8), 30)) },
   cuatro: { l: ['4. APRENDE', 'A LEER PLANOS'], box: ['NO TE QUEDAS DE AYUDANTE', 'ayudante', BLm],

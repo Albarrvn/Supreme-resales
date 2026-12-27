@@ -1,1 +1,83 @@
-window.TIMING={"fps": 30, "duration": 70.35, "shots": [{"key": "hook", "start": 0.15, "end": 6.95, "words": 17, "text": "\u00bfTe tiembla la mano cuando sueldas? No es que no sirvas. Es que nadie te ense\u00f1\u00f3 esto."}, {"key": "normal", "start": 7.25, "end": 14.85, "words": 19, "text": "A todo el mundo le tiembla al principio. Hasta a los viejos del taller les pas\u00f3. No est\u00e1s solo."}, {"key": "uno", "start": 15.15, "end": 21.15, "words": 15, "text": "Primero, ap\u00f3yate. Recuesta el codo o el antebrazo en la mesa o en tu pierna."}, {"key": "dos", "start": 21.45, "end": 27.05, "words": 14, "text": "Segundo, usa las dos manos. Una agarra la pinza y la otra la gu\u00eda."}, {"key": "tres", "start": 27.35, "end": 31.75, "words": 11, "text": "Tercero, respira. Muchos aguantan la respiraci\u00f3n y por eso tiemblan m\u00e1s."}, {"key": "cuatro", "start": 32.05, "end": 38.45, "words": 16, "text": "Cuarto, ensaya en fr\u00edo. Pasa el electrodo sin prender, de punta a punta, antes de soldar."}, {"key": "cinco", "start": 38.75, "end": 44.35, "words": 14, "text": "Quinto, ponte c\u00f3modo. Si est\u00e1s torcido, la mano se cansa y empieza a temblar."}, {"key": "verdad", "start": 44.65, "end": 49.05, "words": 11, "text": "El pulso no es un don. Es posici\u00f3n, apoyo y repetici\u00f3n."}, {"key": "verdad_b", "start": 49.35, "end": 56.15, "words": 17, "text": "El que suelda bonito no naci\u00f3 con la mano quieta. Aprendi\u00f3 a no pelear con su cuerpo."}, {"key": "final", "start": 56.45, "end": 62.85, "words": 16, "text": "Prueba esto ma\u00f1ana, aunque sea en una pieza de pr\u00e1ctica, y mira c\u00f3mo cambia tu cord\u00f3n."}, {"key": "cierre", "start": 63.15, "end": 69.55, "words": 16, "text": "\u00bfCu\u00e1l de los cinco no sab\u00edas? Comenta tu n\u00famero. Y si quieres la gu\u00eda, comenta GU\u00cdA."}]}
+window.TIMING={
+ "fps": 30,
+ "duration": 55.78,
+ "shots": [
+  {
+   "key": "hook",
+   "start": 0.15,
+   "end": 5.141,
+   "words": 17,
+   "text": "¿Te tiembla la mano cuando sueldas? No es que no sirvas. Es que nadie te enseñó esto."
+  },
+  {
+   "key": "normal",
+   "start": 5.419,
+   "end": 10.428,
+   "words": 19,
+   "text": "A todo el mundo le tiembla al principio. Hasta a los viejos del taller les pasó. No estás solo."
+  },
+  {
+   "key": "uno",
+   "start": 10.706,
+   "end": 15.372,
+   "words": 15,
+   "text": "Primero, apóyate. Recuesta el codo o el antebrazo en la mesa o en tu pierna."
+  },
+  {
+   "key": "dos",
+   "start": 15.65,
+   "end": 19.789,
+   "words": 14,
+   "text": "Segundo, usa las dos manos. Una agarra la pinza y la otra la guía."
+  },
+  {
+   "key": "tres",
+   "start": 20.067,
+   "end": 24.456,
+   "words": 11,
+   "text": "Tercero, respira. Muchos aguantan la respiración y por eso tiemblan más."
+  },
+  {
+   "key": "cuatro",
+   "start": 24.733,
+   "end": 30.141,
+   "words": 16,
+   "text": "Cuarto, ensaya en frío. Pasa el electrodo sin prender, de punta a punta, antes de soldar."
+  },
+  {
+   "key": "cinco",
+   "start": 30.419,
+   "end": 35.789,
+   "words": 14,
+   "text": "Quinto, ponte cómodo. Si estás torcido, la mano se cansa y empieza a temblar."
+  },
+  {
+   "key": "verdad",
+   "start": 36.067,
+   "end": 40.03,
+   "words": 11,
+   "text": "El pulso no es un don. Es posición, apoyo y repetición."
+  },
+  {
+   "key": "verdad_b",
+   "start": 40.307,
+   "end": 44.928,
+   "words": 17,
+   "text": "El que suelda bonito no nació con la mano quieta. Aprendió a no pelear con su cuerpo."
+  },
+  {
+   "key": "final",
+   "start": 45.206,
+   "end": 49.826,
+   "words": 16,
+   "text": "Prueba esto mañana, aunque sea en una pieza de práctica, y mira cómo cambia tu cordón."
+  },
+  {
+   "key": "cierre",
+   "start": 50.104,
+   "end": 55.03,
+   "words": 16,
+   "text": "¿Cuál de los cinco no sabías? Comenta tu número. Y si quieres la guía, comenta GUÍA."
+  }
+ ]
+}
