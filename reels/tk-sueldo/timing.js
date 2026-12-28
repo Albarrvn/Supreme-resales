@@ -1,1 +1,83 @@
-window.TIMING={"fps": 30, "duration": 78.75, "shots": [{"key": "hook", "start": 0.15, "end": 9.75, "words": 24, "text": "Esto es lo que gana un soldador en Estados Unidos, del m\u00e1s bajo al m\u00e1s alto. El \u00faltimo te va a volar la cabeza."}, {"key": "ayudante", "start": 10.05, "end": 16.85, "words": 17, "text": "Empiezas de ayudante. M\u00e1s o menos quince a dieciocho d\u00f3lares la hora. Cargas, limpias, esmerilas y aprendes."}, {"key": "estructural", "start": 17.15, "end": 23.55, "words": 16, "text": "Soldador estructural certificado. Veinte a treinta la hora. Vigas, columnas, edificios. Aqu\u00ed ya vives del oficio."}, {"key": "tuberia", "start": 23.85, "end": 32.25, "words": 21, "text": "Soldador de tuber\u00eda. Treinta y cinco a cincuenta la hora, y en proyectos grandes con horas extra se va m\u00e1s arriba."}, {"key": "inspector", "start": 32.55, "end": 38.95, "words": 16, "text": "Inspector certificado, el famoso CWI. Ochenta mil o m\u00e1s al a\u00f1o, revisando el trabajo de otros."}, {"key": "saturacion", "start": 39.25, "end": 47.25, "words": 20, "text": "Y el \u00faltimo: soldador de saturaci\u00f3n. Vive semanas en una c\u00e1mara bajo presi\u00f3n y suelda en el fondo del mar."}, {"key": "saturacion_b", "start": 47.55, "end": 54.35, "words": 17, "text": "Esos pueden llegar a doscientos mil al a\u00f1o. Pero es de los trabajos m\u00e1s peligrosos del mundo."}, {"key": "verdad", "start": 54.65, "end": 59.45, "words": 12, "text": "Ahora, la verdad: nadie salta al \u00faltimo. Todos empezaron cargando y esmerilando."}, {"key": "escalera", "start": 59.75, "end": 64.15, "words": 11, "text": "Cada certificaci\u00f3n es un escal\u00f3n. Y cada escal\u00f3n es m\u00e1s dinero."}, {"key": "final", "start": 64.45, "end": 70.05, "words": 14, "text": "El que se certifica, sube. El que no, se queda en el mismo sitio."}, {"key": "cierre", "start": 70.35, "end": 77.95, "words": 19, "text": "\u00bfEn qu\u00e9 escal\u00f3n est\u00e1s t\u00fa? Comenta tu n\u00famero del uno al cinco. Y si quieres la gu\u00eda, comenta GU\u00cdA."}]}
+window.TIMING={
+ "fps": 30,
+ "duration": 66.45,
+ "shots": [
+  {
+   "key": "hook",
+   "start": 0.15,
+   "end": 6.993,
+   "words": 24,
+   "text": "Esto es lo que gana un soldador en Estados Unidos, del más bajo al más alto. El último te va a volar la cabeza."
+  },
+  {
+   "key": "ayudante",
+   "start": 7.27,
+   "end": 13.465,
+   "words": 17,
+   "text": "Empiezas de ayudante. Más o menos quince a dieciocho dólares la hora. Cargas, limpias, esmerilas y aprendes."
+  },
+  {
+   "key": "estructural",
+   "start": 13.743,
+   "end": 20.474,
+   "words": 16,
+   "text": "Soldador estructural certificado. Veinte a treinta la hora. Vigas, columnas, edificios. Aquí ya vives del oficio."
+  },
+  {
+   "key": "tuberia",
+   "start": 20.752,
+   "end": 28.344,
+   "words": 21,
+   "text": "Soldador de tubería. Treinta y cinco a cincuenta la hora, y en proyectos grandes con horas extra se va más arriba."
+  },
+  {
+   "key": "inspector",
+   "start": 28.622,
+   "end": 33.993,
+   "words": 16,
+   "text": "Inspector certificado, el famoso CWI. Ochenta mil o más al año, revisando el trabajo de otros."
+  },
+  {
+   "key": "saturacion",
+   "start": 34.27,
+   "end": 40.335,
+   "words": 20,
+   "text": "Y el último: soldador de saturación. Vive semanas en una cámara bajo presión y suelda en el fondo del mar."
+  },
+  {
+   "key": "saturacion_b",
+   "start": 40.613,
+   "end": 45.363,
+   "words": 17,
+   "text": "Esos pueden llegar a doscientos mil al año. Pero es de los trabajos más peligrosos del mundo."
+  },
+  {
+   "key": "verdad",
+   "start": 45.641,
+   "end": 51.261,
+   "words": 12,
+   "text": "Ahora, la verdad: nadie salta al último. Todos empezaron cargando y esmerilando."
+  },
+  {
+   "key": "escalera",
+   "start": 51.539,
+   "end": 55.65,
+   "words": 11,
+   "text": "Cada certificación es un escalón. Y cada escalón es más dinero."
+  },
+  {
+   "key": "final",
+   "start": 55.928,
+   "end": 60.002,
+   "words": 14,
+   "text": "El que se certifica, sube. El que no, se queda en el mismo sitio."
+  },
+  {
+   "key": "cierre",
+   "start": 60.28,
+   "end": 65.696,
+   "words": 19,
+   "text": "¿En qué escalón estás tú? Comenta tu número del uno al cinco. Y si quieres la guía, comenta GUÍA."
+  }
+ ]
+}
