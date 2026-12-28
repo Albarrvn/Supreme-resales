@@ -1,0 +1,11 @@
+hook | Esto es lo que gana un soldador en Estados Unidos, del más bajo al más alto. El último te va a volar la cabeza.
+ayudante | Empiezas de ayudante. Más o menos quince a dieciocho dólares la hora. Cargas, limpias, esmerilas y aprendes.
+estructural | Soldador estructural certificado. Veinte a treinta la hora. Vigas, columnas, edificios. Aquí ya vives del oficio.
+tuberia | Soldador de tubería. Treinta y cinco a cincuenta la hora, y en proyectos grandes con horas extra se va más arriba.
+inspector | Inspector certificado, el famoso CWI. Ochenta mil o más al año, revisando el trabajo de otros.
+saturacion | Y el último: soldador de saturación. Vive semanas en una cámara bajo presión y suelda en el fondo del mar.
+saturacion_b | Esos pueden llegar a doscientos mil al año. Pero es de los trabajos más peligrosos del mundo.
+verdad | Ahora, la verdad: nadie salta al último. Todos empezaron cargando y esmerilando.
+escalera | Cada certificación es un escalón. Y cada escalón es más dinero.
+final | El que se certifica, sube. El que no, se queda en el mismo sitio.
+cierre | ¿En qué escalón estás tú? Comenta tu número del uno al cinco. Y si quieres la guía, comenta GUÍA.

@@ -1,0 +1,11 @@
+hook | Tu cordón sale malo y le echas la culpa a la máquina. Muchas veces el problema es esta pinza.
+culpa | Le subes amperaje, cambias electrodo, y sigue igual.
+que | Es la pinza de tierra. La que todo el mundo tira donde cae.
+circuito | La corriente sale por el electrodo, pasa por la pieza y vuelve por esa pinza. Si no vuelve bien, el arco sufre.
+uno | Primero: pínchala en metal limpio. Óxido y pintura no conducen.
+uno_b | Con mala tierra el arco brinca, el electrodo se pega y el cordón sale irregular.
+dos | Segundo: ponla cerca de donde vas a soldar, no al otro lado de la mesa.
+tres | Tercero: si el arco se te va de lado solo, eso se llama soplo magnético. Mueve la tierra de sitio y prueba otra vez.
+cuatro | Cuarto: revisa los dientes y el cable. Una pinza floja calienta y te roba corriente.
+final | Treinta segundos acomodando la tierra te ahorran una hora picando y esmerilando. Limpia, cerca y apretada.
+cierre | ¿Dónde tú pones la tierra? Comenta. Y si quieres la guía, comenta GUÍA.

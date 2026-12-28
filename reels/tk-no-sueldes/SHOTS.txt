@@ -1,0 +1,10 @@
+hook | No te metas a soldador. En serio. Si eres una de estas tres personas, este oficio no es pa' ti.
+uno | Uno: si quieres resultados en una semana. Aquí los primeros cordones salen feos. Los de todo el mundo.
+dos | Dos: si no aguantas calor, chispas y quemaduras chiquitas en los brazos. Eso es parte del día.
+tres | Tres: si te rindes cuando alguien te dice que está mal. El maestro te va a picar el cordón más de una vez.
+pero | Pero si leíste esto y dijiste: eso no me asusta...
+pero_b | Entonces sigue. Porque este es de los oficios que mejor pagan sin pasar cuatro años en la universidad.
+mundo | Se necesita en todos lados: construcción, barcos, tuberías, fábricas. Y un buen soldador difícilmente se queda sin trabajo.
+verdad | El soldador bueno no nació con pulso. Se quedó cuando otros se fueron.
+final | Así que si todavía estás aquí, ya sabes que no eres ninguna de las tres.
+cierre | ¿Cuál de las tres te tocó a ti? Comenta. Y si quieres la guía, comenta GUÍA.

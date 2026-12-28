@@ -1,0 +1,11 @@
+hook | ¿Un robot te va a quitar el trabajo de soldador? Mucha gente lo cree. Mira esto antes de rendirte.
+fabrica | Es verdad. En las fábricas de carros los robots sueldan miles de piezas iguales, todo el día, sin parar.
+pero | Pero un robot necesita la misma pieza, en el mismo sitio, una y otra vez.
+campo | Ahora llévalo a un puente, a una tubería en el monte, a un barco roto en el muelle.
+campo_b | Cada junta es distinta, con viento, mugre y posiciones raras. Ahí el robot no llega.
+mofle | Un robot no se mete debajo de un carro a soldar un mofle en un taller de Bayamón.
+falta | Y lo que viene es al revés: en Estados Unidos dicen que van a faltar cientos de miles de soldadores en los próximos años.
+quien | ¿Y quién programa, arregla y revisa esos robots? Un soldador que sabe.
+consejo | Así que no le tengas miedo al robot. Tenle miedo a quedarte sin aprender.
+final | El soldador que se prepara no compite con la máquina. La maneja.
+cierre | ¿Tú crees que un robot te puede reemplazar? Comenta sí o no. Y si quieres la guía, comenta GUÍA.
